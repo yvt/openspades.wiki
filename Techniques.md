@@ -5,8 +5,9 @@ Here's a list of techniques used in OpenSpades:
 * Local Illumination
  * [[Shadow Maps]] - `r_modelShadows` for dynamic models
  * [[Ray-traced Volumetric Light Scattering]] - `r_fogShadow`
-* [[Global Illumination]] - `r_radiosity` for extended computations
- * [[Ambient Occlusion]]
+* [[Global Illumination]] - `r_radiosity`
+ * [[Simple Ambient Occlusion]] - this is done even when `r_radiosity` is set to `0`
+ * Ray-traced [[Ambient Occlusion]]
  * [[Reflective Shadow Maps]]
 * Post Processing
  * [[Screen-Space Motion Blur]] - `r_cameraBlur`
