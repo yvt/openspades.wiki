@@ -16,7 +16,7 @@ How is it used to render a scene
 `GLRenderer` Implementation
 ---------------------------
 
-`GLRenderer` is an OpenGL implementation of `IRenderer` and supports all required function. `GLRenderer` is currently the only implementation of `IRenderer`.
+`GLRenderer` is an OpenGL 3.0 implementation of `IRenderer` and supports all required function. `GLRenderer` is currently the only implementation of `IRenderer`.
 
 * `BeginScene` just initializes the rendering
 * `EndScene` renders the scene in multiple passes:
@@ -28,14 +28,35 @@ How is it used to render a scene
 * `FrameDone` flushes 2D rendering command buffer.
 * `Flip` calls `Swap` of the OpenGL device.
 
+`GL1Renderer` Implementation
+----------------------------
+
+**NOTE: This is not implemented. There are no plans to implement this. Just an idea. **
+
+`GL1Renderer` will be an OpenGL 1.x implementation of `IRenderer` and will support all required function.
+
+`CLRenderer` Implementation
+----------------------------
+
+**NOTE: This is not implemented. There are no plans to implement this. Just an idea. **
+
+`CLRenderer` will be a OpenCL implementation (like GPU-accelerated VOXLAP) of `IRenderer` and will support all required function.
+
+`SWRenderer` Implementation
+----------------------------
+
+**NOTE: This is not implemented. There are no plans to implement this. Just an idea. **
+
+`SWRenderer` will be a software implementation (like VOXLAP) of `IRenderer` and will support all required function.
+
 SMP Renderer
 ------------
 
 When `cg_smp` is set to 1, multi-threaded rendering architecture is enabled. `Client` issues commands to `AsyncRenderer`, and `AsyncRenderer` sends the commands to `IRenderer` in a separate thread.
 
-This architecture is similar to one of id Software's Quake 3.
+This architecture is similar to `cg_smp` of id Software's Quake 3.
 
-Note that SMP renderer is unstable, difficult to trace errors, and there is some lag because of thread scheduling.
+Note that SMP renderer is unstable, difficult to trace errors, and there is some lag because of thread scheduling. Logging might not work correctly.
 
 Future Extensions
 -----------------
