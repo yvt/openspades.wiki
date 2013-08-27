@@ -31,21 +31,21 @@ How is it used to render a scene
 `GL1Renderer` Implementation
 ----------------------------
 
-**NOTE: This is not implemented. There are no plans to implement this. Just an idea. **
+NOTE: This is not implemented. There are no plans to implement this. Just an idea. 
 
 `GL1Renderer` will be an OpenGL 1.x implementation of `IRenderer` and will support all required function.
 
 `CLRenderer` Implementation
 ----------------------------
 
-**NOTE: This is not implemented. There are no plans to implement this. Just an idea. **
+NOTE: This is not implemented. There are no plans to implement this. Just an idea.
 
 `CLRenderer` will be a OpenCL implementation (like GPU-accelerated VOXLAP) of `IRenderer` and will support all required function.
 
 `SWRenderer` Implementation
 ----------------------------
 
-**NOTE: This is not implemented. There are no plans to implement this. Just an idea. **
+NOTE: This is not implemented. There are no plans to implement this. Just an idea. 
 
 `SWRenderer` will be a software implementation (like VOXLAP) of `IRenderer` and will support all required function.
 
