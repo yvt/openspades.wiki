@@ -5,4 +5,4 @@ TODO.
 Examples
 --------
 
-* [[2D Aim Down Sight Skin Example]]
+* [[Example: 2D Aim Down Sight]]
