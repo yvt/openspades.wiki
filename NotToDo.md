@@ -1,5 +1,4 @@
-
-Technically Impossible
-----------------------
+Protocol Restriction
+--------------------
 
 * todo
