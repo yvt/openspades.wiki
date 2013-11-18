@@ -1,8 +1,14 @@
 Welcome to the openspades wiki!
 
-* [[Techniques]]
+
+Development
+-----------
+* [[Modding]]
+* [[Internals]]
 * [[Renderer Interface]]
 * [[Renderer Profiling]]
 * [[NOTTODO]]
-* [[Internals]]
-* [[Modding]]
+
+Techincal Resources
+-------------------
+* [[Techniques]]
