@@ -2,7 +2,7 @@ Modding weapons can be done by editing script files and replacing the default mo
 
 Scripting
 ---------
-The script file loads the required model/sound files, renders models at the correct location, and plays gunshot sounds. There are two scripts for each weapons:
+The script file loads the required model/sound files, renders models at the correct location, and plays gunshot sounds. There are two scripts for each weapon:
 
 * Scripts/Skin/(Rifle|Shotgun|SMG)/ThirdPerson.as - this one is used for all players but the local player.
 * Scripts/Skin/(Rifle|Shotgun|SMG)/View.as - this one is for the first-person weapon.
