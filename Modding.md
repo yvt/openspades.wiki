@@ -1,6 +1,5 @@
-Reference
----------
-TODO.
+
+* [[Modding Weapons]]
 
 Examples
 --------
