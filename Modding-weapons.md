@@ -1,0 +1,20 @@
+Modding weapons can be done by editing script files and replacing the default model/sound files. 
+
+Scripting
+---------
+The script file loads the required model/sound files, renders models at the correct location, and plays gunshot sounds. There are two scripts for each weapons:
+
+* Scripts/Skin/(Rifle|Shotgun|SMG)/ThirdPerson.as - this one is used for all players but the local player.
+* Scripts/Skin/(Rifle|Shotgun|SMG)/View.as - this one is for the first-person weapon.
+
+It's recommended to include the script file in your Mods even when you didn't modify the script.
+
+Models
+------
+todo.
+
+Sounds
+------
+You can rewrite whole the sound logics to provide more sound diversity or reduce the number of sound files. However, you also have an option to stick to the original sound logics.
+
+todo: meanings of Fire.wav, FireFar.wav, FireLocal.wav, and FireStereo.wav
