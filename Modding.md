@@ -1,7 +1,7 @@
 * [[Modding Weapons]]
 
-Examples
---------
+Examples (Templates)
+--------------------
 
 * [[Example: 2D Aim Down Sight]]
 * [[Example: Reflex Sight]]
