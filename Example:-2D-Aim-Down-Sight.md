@@ -12,3 +12,4 @@ To try this, you need semi.png, smg.png, and shotgun.png from AoS 0.75.
 2. Copy `semi.png`, `smg.png`, and `shotgun.png` into the `Gfx` directory.
 3. Copy `Gfx` and `Scripts` folder into the `Resource` directory.
 
+Starting from 0.0.10, you can pack files to a zip file with the extension ".pak" for better file management.
