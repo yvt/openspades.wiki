@@ -7,7 +7,7 @@ This example shows how to simulate a reflex sight by modifying skin script files
 Restrictions
 ------------
 
-*  Doesn't cope with motion blur and particles.
+*  This doesn't cope with motion blur and particles.
 
 How to Try
 ----------
