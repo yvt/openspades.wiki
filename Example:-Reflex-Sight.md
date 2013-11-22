@@ -5,6 +5,8 @@
 
 This example shows how to simulate a reflex sight by modifying skin script files.
 
+EDIT (Nov 23, 2013): Instructions and files were fixed to work correctly.
+
 Restrictions
 ------------
 
@@ -16,8 +18,7 @@ How to Try
 0.0.9:
 
 1. Extract `reflexsight_0.0.9.zip`.
-2. Copy `semi.png`, `smg.png`, and `shotgun.png` into the `Gfx` directory.
-3. Copy `Gfx` and `Scripts` folder into the `Resource` directory.
+3. Copy `Gfx`, `Models`, and `Scripts` folder into the `Resource` directory.
 
 Starting from 0.0.10:
 
