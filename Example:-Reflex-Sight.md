@@ -18,7 +18,7 @@ How to Try
 0.0.9:
 
 1. Extract `reflexsight_0.0.9.zip`.
-3. Copy `Gfx`, `Models`, and `Scripts` folder into the `Resource` directory.
+3. Copy `Gfx`, `Models`, and `Scripts` folder into the `Resource` directory. (You don't have to extract/repack other *.pak files)
 
 Starting from 0.0.10:
 
