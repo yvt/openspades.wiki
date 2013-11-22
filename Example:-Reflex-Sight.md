@@ -1,7 +1,7 @@
 ![Image](http://yvt.jp/files/programs/osppaks/shot0285.jpg)
 
-http://yvt.jp/files/programs/osppaks/reflexsight_0.0.9.zip (for 0.0.9)
-http://yvt.jp/files/programs/osppaks/reflexsight.pak (for 0.0.10 and later)
+* http://yvt.jp/files/programs/osppaks/reflexsight_0.0.9.zip (for 0.0.9)
+* http://yvt.jp/files/programs/osppaks/reflexsight.pak (for 0.0.10 and later)
 
 This example shows how to simulate a reflex sight by modifying skin script files.
 
