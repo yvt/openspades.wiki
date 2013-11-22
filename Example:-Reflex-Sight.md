@@ -22,4 +22,4 @@ How to Try
 Starting from 0.0.10:
 
 1. Copy `reflexsight.pak` into the `Resource` directory.
-2. Done!
+2. Have a fun!
