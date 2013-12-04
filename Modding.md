@@ -1,3 +1,4 @@
+* [[Resource Loading Order]]
 * [[Modding Weapons]]
 
 Examples (Templates)
