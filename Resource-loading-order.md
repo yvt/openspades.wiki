@@ -1,20 +1,22 @@
 Prior to 0.0.10
 --------------
 
-1. OpenSpades first searches non-compressed files which are put directly in `Resources` directory.
-2. And then OpenSpades searches every pak files whose file name looks like `pak0123456789.pak`, in the order of the number.
-3. Finally OpenSpades searches every pak files whose file name _doesn't_ look like `pak0123456789.pak`, in alphabetic order.
-4. OpenSpades raises an error in case it cannot find the required file using the above methods.
+1. OpenSpades first searches non-compressed files which are put directly in the global `Resources` directory that is located near the executable file.
+2. Next, OpenSpades searches non-compressed files which are put directly in the user-specific `Resources` directory (in Windows, `%APPDATA%\OpenSpades\Resources`).
+3. And then OpenSpades searches every pak files whose file name looks like `pak0123456789.pak`, in the order of the number.
+4. Finally OpenSpades searches every pak files whose file name _doesn't_ look like `pak0123456789.pak`, in alphabetic order.
+5. OpenSpades raises an error in case it cannot find the required file using the above methods.
 
-This behavior is actually a bug and will be fixed in 0.0.10.
+This behavior is actually a bug and causes several problems.
 
 Starting from 0.0.10
 -------------------
 
-1. OpenSpades first searches non-compressed files which are put directly in `Resources` directory.
-2. And then OpenSpades searches every pak files whose file name _doesn't_ look like `pak0123456789.pak`, in alphabetic order.
-3. Finally OpenSpades searches every pak files whose file name looks like `pak0123456789.pak`, in the _reverse_ order of the number.
-4. OpenSpades raises an error in case it cannot find the required file using the above methods.
+1. Next, OpenSpades searches non-compressed files which are put directly in the user-specific `Resources` directory (in Windows, `%APPDATA%\OpenSpades\Resources`).
+2. OpenSpades first searches non-compressed files which are put directly in the global `Resources` directory that is located near the executable file.
+3. And then OpenSpades searches every pak files whose file name _doesn't_ look like `pak0123456789.pak`, in alphabetic order.
+4. Finally OpenSpades searches every pak files whose file name looks like `pak0123456789.pak`, in the _reverse_ order of the number.
+5. OpenSpades raises an error in case it cannot find the required file using the above methods.
 
 In this way,
 
@@ -25,5 +27,4 @@ Formats
 -------
 
 Currently OpenSpades uses the ZIP format for pak files, but other formats might be supported in the near future.
-
 
