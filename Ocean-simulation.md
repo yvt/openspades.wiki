@@ -30,3 +30,8 @@ Currently only the sky color is considered in simulating reflection. In this cas
 Refraction is approximated (not physically accurate at all). It only shifts rendered pixels of objects in the water.
 
 TODO: write detail
+
+Water 2
+-------
+
+You can enables _Water Renderer 2_ by setting `r_water` to `2`. In this mode reflection is simulated using a popular approximate method.
