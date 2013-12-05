@@ -2,7 +2,7 @@ File System
 -----------
 
 * **pak file** - pak file is used to put some resource files together for better file management.
-* **resources**, **resource files** - scripts, textures, and models which are loaded by OpenSpades as required.
+* **resources**, **resource files** - scripts, textures, and models which are loaded/created by OpenSpades as required.
 
 Internals
 ---------
