@@ -34,4 +34,4 @@ TODO: write detail
 Water 2
 -------
 
-You can enables _Water Renderer 2_ by setting `r_water` to `2`. In this mode reflection is simulated using a popular approximate method.
+You can enable _Water Renderer 2_ by setting `r_water` to `2`. In this mode reflection is simulated using a popular approximate method.
