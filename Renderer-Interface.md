@@ -1,12 +1,13 @@
 Rendering is done through an interface called `spades::client::IRenderer`.
 
-How is it used to render a scene
+How to render scene
 --------------------------------
 
 1. Setup a struct `SceneDefinition` and give it to `BeginScene`
-2. Add objects including:
+2. Add objects to the scene (this must be done for every frame since the renderer doesn't remember them over a frame):
   * Models
   * Dynamic Light
+  * Sprites
   * Debug Line
 3. Call `EndScene` to tell the renderer that we have nothing to add to the scene anymore
 4. Draw 2D images
@@ -16,12 +17,13 @@ How is it used to render a scene
 `GLRenderer` Implementation
 ---------------------------
 
-`GLRenderer` is an OpenGL 3.0 implementation of `IRenderer` and supports all required function. `GLRenderer` is currently the only implementation of `IRenderer`.
+`GLRenderer` is an OpenGL 2.0/3.0 implementation of `IRenderer` and supports all required function. `GLRenderer` is currently the only implementation of `IRenderer`. 
 
 * `BeginScene` just initializes the rendering
 * `EndScene` renders the scene in multiple passes:
   * Preparation
   * [[Shadow Maps]] Generation
+  * Ocean Reflection Pass
   * Sun-light Pass
   * Dynamic Light Pass
   * Post-process
