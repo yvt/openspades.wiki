@@ -19,13 +19,17 @@ OpenSpades is made of several important components. Here's a partial list of the
 * Abstract User Interfaces
  * [C++] **View** - (new in 0.0.10) an abstract object that is responsible for receiving input events and managing operations that is required to do in each frame. A view might delegate some events to the _subview_. Note that although some views let script handle events, views are not accessible from script.
  * [AS] **UI Framework** - simple GUI toolkit designed to work on the _renderer_ interface.
+ * [C++] <- AS **Font**
 * World Objects
+ * [C++] **World** - encapsulates the state of the game world.
  * [C++] <- AS **Game Map** - encapsulates the state of game map.
  * [C++] **Game Map Wrapper** - mediates the access to the game map for floating-block detection.
  * [C++] **Player** - encapsulates the behavior of a connected player.
 * Game Logic
+ * [C++] **Client**
  * [C++] **Network Client**
  * [C++] **Client Player** - encapsulates the visual of a connected player. If the player is Model of MVC, the client player would be View.
+ * [C++] **Local Entity** - Client-side object that has no corresponding in the server-side. This includes grenade smoke and tracers.
 
 Legends: [C++] = implemented using C++, <- AS = accessible from script
 
