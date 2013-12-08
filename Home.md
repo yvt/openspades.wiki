@@ -4,7 +4,7 @@ Welcome to the openspades wiki!
 Development
 -----------
 * [[Modding]]
-* [[Internals]]
+* [[Internals]] - Everything under the hood
 * [[Renderer Interface]]
 * [[Renderer Profiling]]
 * [[NOTTODO]]
