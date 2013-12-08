@@ -40,32 +40,35 @@ What happens when I play this game
 4. Core features (backtrace tracker, dispatch queue) are initialized.
 5. Read-write file systems to access non-compressed resources are initialized.
 6. Now writable file systems are ready, so we start recording output messages (`SPLog`) to the log file.
-7. -Pak- files are scanned, sorted, and registered as zip read-only file systems.
+7. _Pak_ files are scanned, sorted, and registered as zip read-only file systems.
 8. Script engine is initialized. All script-visible objects are registered to the script engine.
 9. FLTK is initialized.
-10. -Main window- is created and becomes visible.
+10. _Main window_ is created and becomes visible.
 11. OpenGL capability is checked by creating a small OpenGL renderable window.
 12. User clicks the connect button.
-13. A -runner- is created.
-14. The runner initializes SDL, -renderer-, and -audio device-. At this time, renderer only initializes 2D rendering subsystem.
-15. The runner creates -client- by passing the created renderer/audio device objects.
+13. A _runner_ is created.
+14. The runner initializes SDL, _renderer_, and _audio device_. At this time, renderer only initializes 2D rendering subsystem.
+15. The runner creates _client_ by passing the created renderer/audio device objects.
 16. The client loads some images to render the loading screen.
 17. The client initializes in-game UIs.
 18. The client draws the loading screen.
 19. The client asks the renderer for the full initialization.
-20. The client creates a -network client- and initiates the connection to the AoS server.
+20. The client creates a _network client_ and initiates the connection to the AoS server.
 21. During this, ENet library is initialized. And then ENet host object is created.
 22. After receiving the map data, the network client decompress and decode the map data.
-23. The network client creates a -world- object by passing the map.
+23. The network client creates a _world_ object by passing the map.
 24. The network client creates player objects and registers them to the world object.
 25. The network client gives the world object to the client.
 26. The client gives the map of the world object to the renderer and the audio device.
 27. The renderer initializes map-rendering subsystems.
 28. The renderer registers itself as a game map listener.
 29. The client creates the client player objects that correspond to the player objects.
-30. The limbo window and scoreboard is displayed.
-31. User selects a team and weapon.
-32. `ExistingPlayer` packet is sent.
+30. The client player invokes the skin script to create the skin renderer.
+31. The limbo window and scoreboard is displayed.
+32. User selects a team and weapon.
+33. `ExistingPlayer` packet is sent to the server.
+34. The server sends `CreatePlayer` and `StateData` packets which include the local player index. 
+35. The client player is created for the new local player.
 
 User Interfaces
 ---------------
