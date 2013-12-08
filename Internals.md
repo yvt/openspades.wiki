@@ -1,4 +1,4 @@
-Internal Components
+Components
 -------------------
 
 OpenSpades is made of several important components. Here's a partial list of them:
