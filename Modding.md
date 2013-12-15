@@ -1,6 +1,9 @@
+Here's some important topics:
+
 * [[Terminology]]
 * [[Resource Loading Order]]
 * [[Modding Weapons]]
+* [[License]]
 
 Examples (Templates)
 --------------------
