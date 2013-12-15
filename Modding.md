@@ -3,7 +3,7 @@ Here's some important topics:
 * [[Terminology]]
 * [[Resource Loading Order]]
 * [[Modding Weapons]]
-* [[License]]
+* [[Mod License Issue]]
 
 Examples (Templates)
 --------------------
