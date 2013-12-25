@@ -33,7 +33,7 @@ OpenSpades is made of several important components. Here's a partial list of the
 
 Legends: [C++] = implemented using C++, <- AS = accessible from script
 
-What happens when I play this game
+What happens when you play this game
 -----------------------------------------
 
 0.0.9:
