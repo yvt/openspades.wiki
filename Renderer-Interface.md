@@ -141,9 +141,12 @@ NOTE: This is not implemented. There are no plans to implement this. Just an ide
 `SWRenderer` Implementation
 ----------------------------
 
-NOTE: This is not implemented. There are no plans to implement this. Just an idea. 
+`SWRenderer` is a software implementation (similar to VOXLAP) of `IRenderer` and support fundamental features.
 
-`SWRenderer` will be a software implementation (like VOXLAP) of `IRenderer` and will support all required function.
+* Map
+* Models
+* 2D Images
+* Sprites
 
 SMP Renderer
 ------------
