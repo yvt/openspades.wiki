@@ -141,12 +141,24 @@ NOTE: This is not implemented. There are no plans to implement this. Just an ide
 `SWRenderer` Implementation
 ----------------------------
 
-`SWRenderer` is a software implementation (similar to VOXLAP) of `IRenderer` and support fundamental features.
+`SWRenderer` is a multi-threaded software implementation (similar to VOXLAP) of `IRenderer` and supports the following fundamental features.
 
 * Map
 * Models
 * 2D Images
 * Sprites
+
+Fast mode (`r_swUndersampling`) can be used to boost the performance up by reducing the ray tracing density (effectively lowering the screen resolution).
+
+### Performance
+
+* Intel Core i5 1.7GHz (Dual Core, HTT enabled)
+  * 30FPS @ 1280x720
+  * 55FPS @ 800x600
+* Intel Core 2 Duo 1.4GHz (Dual Core)
+  * 20FPS @ 800x600
+* AMD E-450 (Dual Core)
+  * 15FPS @ 800x600
 
 SMP Renderer
 ------------
