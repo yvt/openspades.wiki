@@ -152,12 +152,12 @@ Fast mode (`r_swUndersampling`) can be used to boost the performance up by reduc
 
 ### Performance
 
-* Intel Core i5 1.7GHz (Dual Core, HTT enabled)
+* Intel Core i5 1.7GHz (Dual Core, HTT enabled, Clang 3.3?, OS X)
   * 30FPS @ 1280x720
   * 55FPS @ 800x600
-* Intel Core 2 Duo 1.4GHz (Dual Core)
+* Intel Core 2 Duo 1.4GHz (Dual Core, Microsoft Visual C++ 2013, Windows 8)
   * 20FPS @ 800x600
-* AMD E-450 (Dual Core)
+* AMD E-450 (Dual Core, Microsoft Visual C++ 2013, Windows 7)
   * 15FPS @ 800x600
 
 SMP Renderer
