@@ -7,10 +7,13 @@ This example shows how to simulate a reflex sight by modifying skin script files
 
 EDIT (Nov 23, 2013): Instructions and files were fixed to work correctly.
 
+EDIT (Dec 30, 2013): [[Improved version available.|Example: reflex sight 2]]
+
 Restrictions
 ------------
 
-*  This doesn't cope with motion blur and particles.
+* This doesn't cope with motion blur and particles.
+* Currently this doesn't work with the software renderer.
 
 How to Try
 ----------
