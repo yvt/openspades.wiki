@@ -1,5 +1,6 @@
 Welcome to the openspades wiki!
 
+* [[Problem Reporting]]
 
 Development
 -----------
