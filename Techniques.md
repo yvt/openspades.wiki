@@ -2,6 +2,7 @@ Here's a list of techniques used in OpenSpades:
 
 * [[Ocean Simulation]] - `r_water`
 * [[Soft Sprite]] - `r_softSprite`
+* [[Enhanced Blending]]
 * Local Illumination
  * [[Shadow Maps]] - `r_modelShadows` for dynamic models
   * Cascaded Shadow Maps - [MSDN](http://tinyurl.com/CSMIsMyLife)
