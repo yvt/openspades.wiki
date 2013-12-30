@@ -10,3 +10,4 @@ Examples (Templates)
 
 * [[Example: 2D Aim Down Sight]]
 * [[Example: Reflex Sight]]
+* [[Example: Reflex Sight 2]]
