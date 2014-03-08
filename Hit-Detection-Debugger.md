@@ -1,7 +1,4 @@
 
-Hit Detection Debugger
-========================
-
 **Hit Detection Debugger** is a feature that allows you to capture every time you fire a weapon, which direction bullets went and which body parts of enemies were hit.
 
 Captured image looks like this, and is saved to `[USER RESOURCE DIRECTORY]/HitTestDebugger`.
