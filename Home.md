@@ -2,6 +2,12 @@ Welcome to the openspades wiki!
 
 * [[Problem Reporting]]
 
+Playing Manual
+----------------
+
+* (something useful come here)
+* [[Hit Detection Debugger]]
+
 Development
 -----------
 * [[Modding]]
