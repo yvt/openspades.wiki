@@ -5,7 +5,7 @@ When font rendering subsystem has to render a character, it first searches built
 Create Fallback Font
 ---------------------
 
-Currently convenient way to create fallback fonts is not provided. Instead you have to compile an conversion software called `BdfToOSFont`. Because of the complexity of BDF format, this software doesn't handle BDF font files in a correct way, so you're likely to have to modify the source code for successful conversion.
+Currently convenient way to create fallback fonts is not provided. Instead you have to compile an conversion software called `BdfToOSFont`. Because of the complexity of BDF format, this software doesn't handle BDF font files in a correct way, so you're likely to have to modify the source code before compiling it, for successful conversion.
 
 ### See also
 
