@@ -13,10 +13,12 @@ Note: if you modified script files, make sure to add your credits to them.
 
 Models
 ------
-todo.
+
+OpenSpades uses KV6 format, so you can use SLAB6 or any software with an ability to export KV6 to create models to be used in OpenSpades.
 
 Sounds
 ------
+
 You can rewrite whole the sound logics to provide more sound diversity or reduce the number of sound files. However, you also have an option to stick to the original sound logics.
 
 Here's purpose of sound files in the original sound logic:
@@ -29,5 +31,3 @@ Here's purpose of sound files in the original sound logic:
   * *FireStereo.wav* - gives an illusion of a wide and open field. _Stereophonic_ thus _not spatialized._
  
 Note: "spatialized" refers to 3D positioned sounds. Non-spatialized sounds aren't positioned at all, so if all sounds are non-spatialized, player cannot know where a gun shot came from. Stereophonic sound files never can be spatialized.
-
-todo: meanings of Fire.wav, FireFar.wav, FireLocal.wav, and FireStereo.wav
