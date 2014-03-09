@@ -9,7 +9,7 @@ An AngelScript script file loads the required model/sound files, renders models 
 
 Include the script file in your Mods even when you didn't modify the script, or your Mods are likely to break in the future version of OpenSpades.
 
-Note: if you modified script files, make sure to add your credit to them.
+Note: if you modified script files, make sure to add your credits to them.
 
 Models
 ------
