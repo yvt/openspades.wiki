@@ -7,7 +7,9 @@ An AngelScript script file loads the required model/sound files, renders models 
 * Scripts/Skin/(Rifle|Shotgun|SMG)/ThirdPerson.as - this one is used for all players but the local player.
 * Scripts/Skin/(Rifle|Shotgun|SMG)/View.as - this one is for the first-person weapon.
 
-It's recommended to include the script file in your Mods even when you didn't modify the script.
+Include the script file in your Mods even when you didn't modify the script, or your Mods are likely to break in the future version of OpenSpades.
+
+Note: if you modified script files, make sure to add your credit to them.
 
 Models
 ------
