@@ -8,9 +8,12 @@ Playing Manual
 * (something useful come here)
 * [[Hit Detection Debugger]]
 
+Modding
+------
+* [[Modding]]
+
 Development
 -----------
-* [[Modding]]
 * [[Internals]] - Everything under the hood
 * [[Renderer Interface]]
   * [[Renderer Profiling]]
