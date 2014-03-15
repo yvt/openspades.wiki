@@ -2,7 +2,9 @@
 
 http://yvt.jp/files/programs/osppaks/pngsight.zip
 
-This example shows how to emulate 2D aim down sight by modifying skin script files. Prior to 0.0.9, this kind of modification required you to modify the source code and recompile OpenSpades. Using the new scripting feature introduced in 0.09, recompilation is no longer needed.
+This example shows how to emulate 2D aim down sight by modifying skin script files. Prior to 0.0.9, this kind of modification required you to modify the source code and recompile OpenSpades. Using the new scripting feature introduced in 0.0.9, recompilation is no longer needed.
+
+**Updated Version Available** [[Example: 2D Aim Down Sight 2]]
 
 How to Try
 ----------
