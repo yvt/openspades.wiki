@@ -5,6 +5,7 @@ Here's some important topics:
 * [[Modding Weapons]]
 * [[Custom Fallback Fonts]]
 * [[License|Mod License]]
+* [[Troubleshooting|Mod Troubleshooting]]
 
 Examples (Templates)
 --------------------
