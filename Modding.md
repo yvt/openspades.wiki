@@ -10,6 +10,6 @@ Here's some important topics:
 Examples (Templates)
 --------------------
 
-* [[Example: 2D Aim Down Sight]]
+* [[Example: 2D Aim Down Sight 2]]
 * [[Example: Reflex Sight]]
 * [[Example: Reflex Sight 2]]
