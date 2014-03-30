@@ -4,7 +4,7 @@
 
 This example shows how to simulate a reflex sight by modifying skin script files.
 
-[Improved Version Available](Example: reflex sight 3)
+[Improved Version Available](https://github.com/yvt/openspades/wiki/Example:-reflex-sight-3)
 
 Restrictions
 ------------
