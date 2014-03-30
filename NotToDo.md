@@ -1,3 +1,10 @@
+Decision
+-----------
+
+* Too many library dependencies
+  * No more external shared library dependency, except when there's a strong need
+  * Additional rarely-used library ends up as larger Windows distribution file, most part of which are never used
+
 Protocol Restriction
 --------------------
 
