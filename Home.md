@@ -7,6 +7,7 @@ Playing Manual
 
 * (something useful come here)
 * [[Hit Detection Debugger]]
+* [[Playing FAQ]]
 
 Modding
 ------
