@@ -1,9 +1,8 @@
-
-Changing Config Variables
+Updating Config Variables
 ----
 
 * Startup Configuration Window's "Advanced" tab
-* Type `/VARIABLE_NAME VALUE` in the chat window
+* Or, type `/VARIABLE_NAME VALUE` in the chat window
 
 Variables
 ----
