@@ -1,3 +1,4 @@
+
 Errors
 ----
 
@@ -8,7 +9,8 @@ Performance
 
 ### Framerate drops when firing SMG.
 
-`/r_cameraBlur 0` or disable Post-Effects → Custom → Camera Blur.
+* `/r_cameraBlur 0` or disable Post-Effects → Custom → Camera Blur.
+* Disable "Hit Detection Debugger", which takes screenshot every time you fire a weapon.
 
 Sound
 ----
@@ -23,5 +25,4 @@ Misc
 ### Eureka! I found a bug!
 
 [REport here](https://github.com/yvt/openspades/issues).
-
 
