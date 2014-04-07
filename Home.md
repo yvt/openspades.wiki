@@ -13,6 +13,7 @@ Playing Manual
 Modding
 ------
 * [[Modding]]
+* [[Translation]]
 
 Development
 -----------
