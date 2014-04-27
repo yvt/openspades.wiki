@@ -1,8 +1,18 @@
-
 Errors
 ----
 
 
+Installation
+-----
+
+### `libpng12.so.0: undefined symbol: _png_set_longjmp_fn`
+
+>Compile SD2L_image with `--disable-png-shared`. 
+>Like this:
+>```bash
+>./configure --disable-png-shared && make && sudo make install
+>```
+-- #252
 
 Performance
 -----
@@ -25,4 +35,3 @@ Misc
 ### Eureka! I found a bug!
 
 [REport here](https://github.com/yvt/openspades/issues).
-
