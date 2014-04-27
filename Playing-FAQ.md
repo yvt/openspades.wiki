@@ -34,4 +34,4 @@ Misc
 
 ### Eureka! I found a bug!
 
-[REport here](https://github.com/yvt/openspades/issues).
+[Report here](https://github.com/yvt/openspades/issues).
