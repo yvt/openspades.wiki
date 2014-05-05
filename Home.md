@@ -6,6 +6,7 @@ Playing Manual
 ----------------
 
 * (something useful come here)
+* [[Directories]]
 * [[Hit Detection Debugger]]
 * [[Config Variables]]
 * [[Playing FAQ]]
