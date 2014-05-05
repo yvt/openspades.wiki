@@ -1,4 +1,3 @@
-
 User Resource Directory
 -----------------------
 
@@ -11,15 +10,16 @@ This directory is used to store user-specific data files and derived files. Deri
 
 This directory is guaranteed to be owned and writable by a user.
 
-Machine Global Resource Directory
+Installation Global Resource Directory
 ----------------------
 
 * `WHERE_OPENSPADES_EXE_LOCATED_IN\Resources` in Windows
 * `OpenSpades.app/Contents/Resources` in OS X
 * `/usr/local/share/games/openspades/Resources` in Linux
 
-This resource directory might be shared between all users using your computer. Therefore
-this usually contains _pak_ files from the official release.
+This resource directory might be shared between all users using your installation of OpenSpades.
+Therefore this usually contains _pak_ files from the official release and should be replaced every time
+OpenSpades is upgraded.
 
 OpenSpades will not create nor overwrite any files in this directory.
 
