@@ -6,7 +6,7 @@ Playing Manual
 ----------------
 
 * (something useful come here)
-* [[Directories]]
+* **[[Directories]]** - "Where did screenshots go?" "Where's log file?" Check this out.
 * [[Hit Detection Debugger]]
 * [[Config Variables]]
 * [[Playing FAQ]]
