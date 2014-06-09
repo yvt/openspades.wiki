@@ -31,3 +31,10 @@ Here's purpose of sound files in the original sound logic:
   * *FireStereo.wav* - gives an illusion of a wide and open field. _Stereophonic_ thus _not spatialized._
  
 Note: "spatialized" refers to 3D positioned sounds. Non-spatialized sounds aren't positioned at all, so if all sounds are non-spatialized, player cannot know where a gun shot came from. Stereophonic sound files never can be spatialized.
+
+Package
+----
+
+Files can be packaged to ".pak" file for easier installation.
+
+Note: Future version might checksum official paks (pak000-Base.pak and so on) for anti-cheating.
