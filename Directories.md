@@ -1,7 +1,8 @@
 User Resource Directory
 -----------------------
 
-* `C:\Users\USER_NAME_HERE\AppData\Roaming\OpenSpades\Resources` in Windows Vista and later
+* `%APPDATA%\OpenSpades\Resources` in Windows
+  * `C:\Users\USER_NAME_HERE\AppData\Roaming\OpenSpades\Resources` in Windows Vista and later
 * `~/Library/Application Support/OpenSpades/Resources` in OS X
 * `$XDG_DATA_HOME/openspades/Resources` in Linux
 
@@ -22,6 +23,5 @@ Therefore this usually contains _pak_ files from the official release and should
 OpenSpades is upgraded.
 
 OpenSpades will not create nor overwrite any files in this directory.
-
 
 
