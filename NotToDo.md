@@ -5,9 +5,10 @@ Decision
   * No more external shared library dependency, except when there's a strong need
   * Additional rarely-used library ends up as larger Windows distribution file, most part of which are never used, and longer start-up time
 * Support for more image formats
+* Emphasizing features and customizability over quality and design.
 * No polygon model
 
-Protocol Restriction
+Protocol Restriction (.75/.76β Compatible Mode)
 --------------------
 
 * Show friendlies health / block count
@@ -22,4 +23,3 @@ Technology Restriction
   * use sprite instead
 * Non-cubic voxel
   * Not supported by KV6, VXL nor VOXLAP
-
