@@ -21,5 +21,6 @@ Technology Restriction
 * Translucent voxel
   * requires costly order independent transparency or volumetric rendering
   * use sprite instead
+  * Possibly could use http://www.iquilezles.org/www/articles/volumesort/volumesort.htm , as the voxels are aligned to a grid, and ordered in a grid.
 * Non-cubic voxel
   * Not supported by KV6, VXL nor VOXLAP
