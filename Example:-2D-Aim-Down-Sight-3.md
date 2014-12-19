@@ -9,6 +9,6 @@ Pictures semi.png, smg.png and shotgun.png not included however, due to GPL lice
 
 To try this, you need semi.png, smg.png, and shotgun.png from AoS 0.75, and OpenSpades 0.0.12 or later.
 
-1. Copy pngsight-5.pak into `Resources`.
+1. Copy pngsight-6.pak into `Resources`.
 2. Create `Gfx` directory in `Resources`.
 2. Copy `semi.png`, `smg.png`, and `shotgun.png` into the `Gfx` directory.
