@@ -1,6 +1,15 @@
 Errors
 ----
 
+(to be added)
+
+Graphics
+-----
+
+### Screen is off center
+
+This problem might be caused by HiDPI scaling of a modern version of Windows.
+Right click `OpenSpades.exe`, go to `Properties`, and click the `Compatibility` tab, in which you can find the checkbox to disable the HiDPI scaling.
 
 Installation
 -----
