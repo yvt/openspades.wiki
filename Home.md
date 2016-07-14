@@ -25,6 +25,6 @@ Development
 * [[Map Formats]]
 * [[NOTTODO]]
 
-Techincal Resources
+Technical Resources
 -------------------
 * [[Techniques]]
