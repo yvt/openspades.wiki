@@ -14,7 +14,7 @@ Playing Manual
 * (something useful come here)
 * **[[Directories]]** - "Where did screenshots go?" "Where's log file?" "Where should I install `.pak`s?" Check this out.
 * [[Hit Detection Debugger]]
-* [[Config Variables]]
+* [[Config Variables]] - advanced settings
 * [[Playing FAQ]]
 
 Modding
