@@ -4,7 +4,7 @@ http://yvt.jp/files/programs/osppaks/pngsight-5.pak
 
 This example shows how to emulate 2D aim down sight by modifying skin script files. Prior to 0.0.9, this kind of modification required you to modify the source code and recompile OpenSpades. Using the new scripting feature introduced in 0.0.9, recompilation is no longer needed.
 
-If semi.png, smg.png and shotgun.png were included this pak would be a complete mod as well as an example, because it would contain all of required scripts, sounds, images, and models. A complete mod is unlikely to cease working in the future version of OpenSpades.
+This pak can be made complete by adding `semi.png`, `smg.png` and `shotgun.png`, because the created pak would contain all of required scripts, sounds, images, and models. The created pak is unlikely to break in the future version of OpenSpades.
 
 Note: sound files included in this pak are intended for testing purpose.
 
