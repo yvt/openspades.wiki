@@ -2,6 +2,12 @@ Welcome to the openspades wiki!
 
 * [[Problem Reporting]]
 
+Links
+-----
+
+* [OpenSpades forum on buildandshoot.com](http://buildandshoot.com/viewforum.php?f=57)
+* [Roadmap](https://trello.com/b/3rfpvODj/openspades) by yvt
+
 Playing Manual
 ----------------
 
