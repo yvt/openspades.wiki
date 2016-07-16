@@ -48,15 +48,15 @@ Create a new directory inside `Resources/Locales/` with you language code. (e.g.
   * Edit the file anytime you want and submit the translation when finished.
 
 # Uploading the changes to your fork
-1. Add the changed file
+ * Add the changed file
 
 > `git add Resources/Locales/*LANGUAGE*/openspades.po`
 
-2. Commit
+ * Commit
 
 > `git commit -m "Add Klingon language"`
 
-3. Upload to your fork
+ * 3. Upload to your fork
 
 > `git push`
 
