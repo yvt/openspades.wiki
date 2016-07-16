@@ -18,9 +18,8 @@ Optionally, if you wish to get into advanced Git, then read [The Git Documentati
 # Forking the repository
 You can skip this step if you wish to clone the repository directly, but I recommend to fork it first so you can submit the pull request using the GitHub website interface, which I find easier to do. 
 
-Go to the [OpenSpades repository](https://github.com/yvt/openspades) page and **click "fork"** at the upper right corner.
-
-Now you've successfully forked the *repository*. 
+ * Go to the [OpenSpades repository](https://github.com/yvt/openspades) page and **click "fork"** at the upper right corner.
+ * Now you've successfully forked the *repository*. 
 
 **Note:** You can delete the fork later, after you're finished with the translations.
 
@@ -57,7 +56,7 @@ Create a new directory inside `Resources/Locales/` with you language code. (e.g.
 
 > `git commit -m "Add Klingon language"`
 
-3. Upload to our fork
+3. Upload to your fork
 
 > `git push`
 
@@ -65,9 +64,10 @@ Create a new directory inside `Resources/Locales/` with you language code. (e.g.
 If you haven't, please read [Forking tutorial](https://guides.github.com/activities/forking/)
  1. Navigate to your forked repository inside GitHub.
  2. GitHub will say you can submit a pull request
- 3. Submit it
+ 3. Submit the pull request
  4. Wait for it to be approved
+ 5. After the pull request is approved, you can delete the forked repository if you wish.
 
 That's it :+1: 
 
-**Note** (update-pot.sh still has to be explained)
+**Note:** (update-pot.sh still has to be explained)
