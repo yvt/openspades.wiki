@@ -1,0 +1,12 @@
+ * You always can open the advanced startup window by pressing Space during splash screen
+ * To change locale, you must go to advanced settings and change `core_locale` to the desired locale.
+
+Available locales:
+* **de** - German
+* **ja** - Japanese
+* **ko** - Korean
+* **pl-pl** - Polish (from Poland)
+* **pt-br** - Portuguese (Brazilian)
+* **ru** - Russian
+
+(stub)
