@@ -6,8 +6,8 @@ Available locales:
 * **de** - German
 * **ja** - Japanese
 * **ko** - Korean
-* **pl-pl** - Polish (from Poland)
-* **pt-br** - Portuguese (Brazilian)
+* **pl_pl** - Polish (from Poland)
+* **pt_br** - Portuguese (Brazilian)
 * **ru** - Russian
 
 (stub)
