@@ -16,7 +16,7 @@ Playing Manual
 * [[Hit Detection Debugger]]
 * [[Config Variables]] - advanced settings
 * [[Playing FAQ]]
-* [[Tricks]]
+* [[Quirks]]
 
 Modding
 ------
