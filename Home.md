@@ -26,6 +26,7 @@ Modding
 Development
 -----------
 * [[Building]] - How to build openspades
+* [[Snapshots]] - Grab a development snapshot to help testing
 * [[Internals]] - Everything under the hood
 * [[Renderer Interface]]
   * [[Renderer Profiling]]
