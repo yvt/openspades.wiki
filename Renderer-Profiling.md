@@ -1,4 +1,4 @@
-OpenSpades 0.0.6 has an integrated profile mechanisms to find a bottleneck of the graphics render pipeline (that is, to find what makes OpenSpades run slowly).
+OpenSpades 0.0.6 has an integrated profile mechanism to find a bottleneck of the graphics render pipeline (that is, to find what makes OpenSpades run slowly).
 Profile output looks like:
 
 	EndScene - 46.757ms (46.642ms w/o glFinish)
