@@ -2,28 +2,49 @@ Updating Config Variables
 ----
 
 * Startup Configuration Window's "Advanced" tab
-* Or, type `/VARIABLE_NAME VALUE` in the chat window
+* You can change a variable anytime during the gameplay by typing `/VARIABLE_NAME VALUE` in the chat window (this is an unsafe operation; some variables don't support run-time update and it might lead to an unexpected result or application crash.) 
 
 Variables
 ----
+
+### `cg_centerMessage`
+
+(stub)
+
+### `cg_manualFocus` (0.0.13 and later)
+
+Enables the realistic depth of field mode. Not suitable for the normal gameplay.
+
+The default operation of this mode is autofocus. The focus can be controlled via mouse wheel. Press the mouse wheel to turn it back to autofocus.
+
+### `cg_playerNames`
+
+(not to be confused with `cg_playerName`)
+
+(stub)
 
 ### `cg_smp`
 
 When this is set to non-zero value, rendering is done in another thread through *SMP Renderer*. This might improve performance especially on multi-core system, but you might experience increased input latency.
 
-SMP Renderer is somewhat instable, so use it at your own risk.
+SMP Renderer is somewhat instable, so use it at your own risk. It actually can be even slower on some systems.
 
 ### `core_numDispatchQueueThreads`
 
-Controls the maximum number of background operation can be done on the same time. Here's a example of "background operations":
+Controls the maximum number of parallelism for background tasks including:
 
-* Ambient Occlusion Rendering
-* Ragdoll Physics
-* Ocean Water Simulation
+* Environmental lighting (radiosity and ambient occlusion)
+* Ragdoll physics
+* Ocean water simulation
+* Software rendering?
+
+It accepts a non-zero integer or `auto`, which indicates (stub).
+
+Defaults to `auto`. 
 
 ### `r_blitFramebuffer`
 
-Uses `GL_EXT_framebuffer_blit` for faster post-processing.
+Uses `GL_EXT_framebuffer_blit` for possibly faster post-processing.
 
 ### `r_colorBits`
 
@@ -33,20 +54,40 @@ Not implemented
 
 Enables more accurate ragdoll physics sacrificing some CPU time.
 
+### `r_debugTiming`
+
+(sub)
+
 ### `r_depthBits`
 
 Not implemented
 
+### `r_hdrAutoExposure`
+
+(stub)
+
+### `r_hdrGamma`
+
+(stub)
+
 ### `r_highPrec`
 
-Uses 30-bit color framebuffer for better gradient quality. Not supported by some older video cards.
+- `0`: 24-bit color framebuffers are used as render targets.
+- `1` (default): 30-bit color framebuffers are used as render targets for smoother gradients. Not supported by some older video cards. 
+
+Ignored if `r_hdr` is not zero, in which case 48-bit FP color framebuffers are always used.
 
 ### `r_ignoreGLErrors`
 
 Skips OpenGL error detection. Setting this to `1` may improve performance.
 
-### `cg_manualFocus` (0.0.13 and later)
+### `r_radiosity`
 
-Enables the realistic depth of field mode. Not suitable for the normal gameplay.
+- `0`: Cheap ambient lighting.
+- `1`: Enables global illumination (environmental lighting). Requires more than 256MB of VRAM.
+- `2`: Enables global illumination with extra precision. Requires more than 512MB of VRAM.
 
-The default operation of this mode is autofocus. The focus can be controlled via mouse wheel. Press the mouse wheel to turn it back to autofocus.
+### `r_shadowMapSize`
+
+Specifies the size of shadow maps. Must be a power of two.
+
