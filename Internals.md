@@ -1,6 +1,8 @@
 Components
 -------------------
 
+TODO: A block diagram for this would be really cool.
+
 OpenSpades is made of several important components. Here's a partial list of them:
 
 * Core
