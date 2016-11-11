@@ -12,7 +12,7 @@ Resource Search Order
 Suppose the program wants to load a texture from the path `Textures/SomeTexture.png`...
 
 1. OpenSpades searches loose files in the user-specific `Resources` directory.
-    - `C:\Users\myusername\AppData\OpenSpades\Resources\Textures\SomeTexture.png`
+    - `C:\Users\myusername\AppData\Roaming\OpenSpades\Resources\Textures\SomeTexture.png`
     - `/home/myusername/.local/openspades/Resources/Textures/SomeTexture.png` FIXME: needs verification
 2. OpenSpades searches loose files in the global `Resources` directory that is located near the executable file.
     - `E:\Downloads\OpenSpades-0.0.42\Resources\Textures\SomeTexture.png`
