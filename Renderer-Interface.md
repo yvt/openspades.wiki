@@ -124,20 +124,6 @@ This should not be called between BeginScene and EndScene.
 * `FrameDone` flushes 2D rendering command buffer.
 * `Flip` calls `Swap` of the OpenGL device.
 
-`GL1Renderer` Implementation
-----------------------------
-
-NOTE: This is not implemented. There are no plans to implement this. Just an idea. 
-
-`GL1Renderer` will be an OpenGL 1.x implementation of `IRenderer` and will support all required function.
-
-`CLRenderer` Implementation
-----------------------------
-
-NOTE: This is not implemented. There are no plans to implement this. Just an idea.
-
-`CLRenderer` will be a OpenCL implementation (like GPU-accelerated VOXLAP) of `IRenderer` and will support all required function.
-
 `SWRenderer` Implementation
 ----------------------------
 
@@ -167,9 +153,4 @@ When `cg_smp` is set to 1, multi-threaded rendering architecture is enabled. `Cl
 
 This architecture is similar to `cg_smp` of id Software's Quake 3.
 
-Note that SMP renderer is unstable, difficult to trace errors, and there is some lag because of thread scheduling. Logging might not work correctly.
-
-Future Extensions
------------------
-
-CPU/GPU Ray-tracing renderer might be added (something like VOXLAP) in the future.
+Note that SMP renderer is unstable, difficult to trace errors, and there is some lag because of thread scheduling. Logging facility might not work expectedly.
