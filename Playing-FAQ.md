@@ -37,10 +37,3 @@ Sound
 ### I'm using third-party MOD and I always hear gunshots in the center.
 
 It means all sound files of the weapon are stereophonic and cannot be spatialized, that is, cannot be used for 3D sounds. 
-
-Misc
-----
-
-### Eureka! I found a bug!
-
-[Report here](https://github.com/yvt/openspades/issues).
