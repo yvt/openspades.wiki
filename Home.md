@@ -1,4 +1,4 @@
-Welcome to the openspades wiki!
+Welcome to the OpenSpades wiki!
 
 * [[Problem Reporting]]
 
