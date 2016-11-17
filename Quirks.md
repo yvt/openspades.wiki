@@ -1,6 +1,12 @@
- * You always can open the advanced startup window by pressing Space during splash screen
- * To change a value while in-game, type /VARIABLE_NAME VALUE in the chat window
- * To change locale, you must go to advanced settings and change `core_locale` to the desired locale.
+# OpenSpades quirks
+## Splash screen
+ You always can open the [[Advanced Startup Windows]] by pressing **Space key** during splash screen.
+
+## Chat Window
+ To change a setting value while in-game, type **`/VARIABLE_NAME VALUE`** in the [[Chat Window]]
+
+## Localization
+ Altough a bit hidden, OpenSpades has multi-lingual support. The setting is called **`core_locale`**.
 
 Available locales:
 * **de** - German
@@ -10,4 +16,6 @@ Available locales:
 * **pt_br** - Portuguese (Brazilian)
 * **ru** - Russian
 
-(stub)
+**Note:** If you set a invalid locale to `core_locale` or leave it blank, it will default back to english language.
+
+To change the `core_locale` you must either change from the [[Advanced Startup Window]] or in-game, using the [[Chat Window]]. If you change it in-game, a restart will be required.
