@@ -5,7 +5,7 @@ Welcome to the OpenSpades wiki!
 Links
 -----
 
-* [OpenSpades thread on Build and Shoot forum](http://buildandshoot.com/viewforum.php?f=57)
+* [OpenSpades thread](http://buildandshoot.com/viewforum.php?f=57)  on Build and Shoot forums
 * [Roadmap](https://trello.com/b/3rfpvODj/openspades) by yvt (seems a bit abandoned, but a good resource nevertheless)
 
 Playing Manual
