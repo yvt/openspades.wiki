@@ -4,6 +4,18 @@ Updating Config Variables
 * Startup Configuration Window's "Advanced" tab
 * You can change a variable anytime during the gameplay by typing `/VARIABLE_NAME VALUE` in the chat window (this is an unsafe operation; some variables don't support run-time update and it might lead to an unexpected result or application crash.) 
 
+Resetting Config
+----------------
+
+Currently, the only way to reset settings is to delete the config file `SPConfig.cfg`. This list shows common locations of the config file:
+
+- `%APPDATA%\OpenSpades\Resources` in Windows
+  - `C:\Users\yourusername\AppData\Roaming\OpenSpades\Resources` in Windows Vista and later
+- `~/Library/Application Support/OpenSpades/Resources` in OS X
+- `$XDG_DATA_HOME/openspades/Resources` in Linux
+
+(excerpted from [[Directories]])
+
 Variables
 ----
 
@@ -90,4 +102,3 @@ Skips OpenGL error detection. Setting this to `1` may improve performance.
 ### `r_shadowMapSize`
 
 Specifies the size of shadow maps. Must be a power of two.
-
