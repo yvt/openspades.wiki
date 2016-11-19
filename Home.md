@@ -1,27 +1,34 @@
 Welcome to the OpenSpades wiki!
 
-* [[Problem Reporting]]
+Questions and Issues
+---------------------
+* [[Problem Reporting]] - Guide for reporting problems
+* [[Frequently Asked Questions]] - Self-explanatory
+* [[How to Ask Questions]] - Read this, in case you still have doubts on anything
+
+**Note:** This wiki can be edited by anyone, you can add information or improve it if you wish.
 
 External Links
------
+---------------
 
 * [OpenSpades thread](http://buildandshoot.com/viewforum.php?f=57)  on Build and Shoot forums
 * [Roadmap](https://trello.com/b/3rfpvODj/openspades) by yvt (seems a bit abandoned, but a good resource nevertheless)
 
 OpenSpades Manual
-----------------
+------------------
 * **[[Directories]]** - "Where did screenshots go?" "Where's log file?" "Where should I install `.pak`s?" Check this out.
 * [[Config Variables]] - Information about each advanced setting
 * [[Common Issues]] - Guide to solve common issues
 * [[Quirks]] - Get inside OpenSpades quirks, like directory locations and other hidden information
+* [[Getting Started]] - Totally lost? read this quick intro
 
 Modding
-------
-* [[Modding]]
-* [[Translation]]
+--------
+* [[Modding]] - Very useful information for modders
+* [[Translation]] - Learn here how to publish a translation
 
 For Developers
------------
+---------------
 * [[Building]] - How to build openspades
 * [[Snapshots]] - Grab a development snapshot to help testing
 * [[Quick Intro]] - A quick intro inside OpenSpades code
@@ -33,5 +40,5 @@ For Developers
 * [[NOTTODO]]
 
 Technical Resources
--------------------
+--------------------
 * [[Techniques]]
