@@ -1,6 +1,6 @@
 # OpenSpades quirks
 ## Splash screen
- You always can open the [[Advanced Startup Windows]] by pressing **Space key** during splash screen.
+ You always can open the [[Advanced Startup Window]] by pressing **Space key** during splash screen.
 
 ## Chat Window
  To change a setting value while in-game, type **`/VARIABLE_NAME VALUE`** in the [[Chat Window]]
