@@ -32,7 +32,7 @@ For Developers
  * [[Building]] - How to build openspades
  * [[Snapshots]] - Grab a development snapshot to help testing
  * [[Quick Intro]] - A quick intro inside OpenSpades code
-* [[Internals]] - Everything under the hood
+ * [[Internals]] - Everything under the hood
  * [[Renderer Interface]]
    * [[Renderer Profiling]]
  * [[Audio Interface]]
