@@ -43,6 +43,7 @@ Technical Resources
 --------------------
  * [[Techniques]]
 
-# Misc.
+OpenSpades history
+-------------------
  * [[OpenSpades changelog]]
  * [[OpenSpades version list]]
