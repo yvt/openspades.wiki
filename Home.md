@@ -2,7 +2,7 @@ Welcome to the OpenSpades wiki!
 
 * [[Problem Reporting]]
 
-Links
+External Links
 -----
 
 * [OpenSpades thread](http://buildandshoot.com/viewforum.php?f=57)  on Build and Shoot forums
@@ -10,20 +10,17 @@ Links
 
 OpenSpades Manual
 ----------------
-
-* (something useful come here)
 * **[[Directories]]** - "Where did screenshots go?" "Where's log file?" "Where should I install `.pak`s?" Check this out.
-* [[Hit Detection Debugger]]
-* [[Config Variables]] - advanced settings
-* [[Playing FAQ]]
-* [[Quirks]]
+* [[Config Variables]] - Information about each advanced setting
+* [[Common Issues] - Guide to solve common issues
+* [[Quirks]] - Get inside OpenSpades quirks, like directory locations and other hidden information
 
 Modding
 ------
 * [[Modding]]
 * [[Translation]]
 
-Development
+For Developers
 -----------
 * [[Building]] - How to build openspades
 * [[Snapshots]] - Grab a development snapshot to help testing
