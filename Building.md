@@ -26,7 +26,7 @@ This page will show you how to build OpenSpades
    * Press `generate` button
  * Open `openspades\openspades.msvc\OpenSpades.sln` in Visual Studio 2015
  * Build the solution
- * Copy all `.dll files` `from Source/Externals/lib` to the build output directory.
+ * Copy all `.dll files` from `Source/Externals/lib` to the build output directory.
  * Download [Windows release of OpenSpades](https://github.com/yvt/openspades/releases), extract it, and copy `openal32.dll` and `YSRSpades.dll` to the build output directory.
 
 **Note:** If you messed up the CMake process, open again the CMake gui, go to `File` and select `Delete cache`.
