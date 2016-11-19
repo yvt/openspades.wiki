@@ -4,7 +4,8 @@ This page will show you how to build OpenSpades
  * If you wish just to download the latest dev snapshot, you can go to the [[Snapshots]] page
  * Compiling OpenSpades can take quite some time depending on you computer settings
    * You computer may be slowed down during the build procces
-   * It is recommended to spare 30 minutes and leave the computer alone in case its too demanding of your computer
+   * If this happens, its recommended to leave it alone during the build proccess.
+
 # Windows (7, 8, 8.1, 10)
 ## Visual Studio 2013
 ## Visual Studio 2015
