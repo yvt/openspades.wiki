@@ -13,10 +13,10 @@ If you wish just to download the latest dev snapshot, you can go to the [[Snapsh
    * Extract it inside `Sources/Externals`, merging the `lib` and `include` folders
  * Run CMake
    * Open CMake GUI
-   * Set the source dir as your root of the source code (e.g `E:\openspades`)
-   * Set the binaries to be built inside Root/openspades.msvc (eg. `E:\openspades\openspades.msvc`)
-     * If it asks to create the openspades.msvc folder, confirm.
+   * Set the source directory as your root of the source code (e.g `E:\openspades`)
+   * Set the build directory as Root/openspades.msvc (eg. `E:\openspades\openspades.msvc`).
    * Press `configure` button
+     * If it asks to create the openspades.msvc folder, confirm
      * Set the compiler as Visual Studio 14 (2015) 
      * Make sure its not the 64bit one
    * Press `generate` button
