@@ -8,3 +8,4 @@ This page will show you how to build OpenSpades
 ## (generic)
 
 (stub)
+TODO: Raspberry
