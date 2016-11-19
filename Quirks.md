@@ -26,5 +26,5 @@ Available locales:
 
 To change the `core_locale` you must either change from the [[Advanced Startup Window]] or in-game, using the [[Chat Window]]. If you change it in-game, a restart will be required.
 
-# Hit detection debugger
+## Hit detection debugger
 See [[Hit Detection Debugger]].
