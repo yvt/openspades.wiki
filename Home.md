@@ -11,8 +11,8 @@ Questions and Issues
 External Links
 ---------------
 
- * [OpenSpades thread](http://buildandshoot.com/viewforum.php?f=57)  on Build and Shoot forums
- * [Roadmap](https://trello.com/b/3rfpvODj/openspades) by yvt (seems a bit abandoned, but a good resource nevertheless)
+ * [OpenSpades thread](http://buildandshoot.com/viewforum.php?f=57)  on Build and Shoot forums (currently at maintenance)
+ * [OpenSpades trello / Roadmap](https://trello.com/b/3rfpvODj/openspades) by yvt (good resource for finding about changes in previous and next versions)
 
 OpenSpades Manual
 ------------------
