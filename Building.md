@@ -21,7 +21,7 @@ This page will show you how to build OpenSpades
    * Press `configure` button
      * If it asks to create the openspades.msvc folder, confirm
      * Set the compiler as Visual Studio 14 (2015) 
-     * Make sure its not the 64bit one
+     * Make sure its not the 64-bit one
    * Press `generate` button
  * Open `openspades\openspades.msvc\OpenSpades.sln` in Visual Studio 2015
  * Build the solution as `Debug Win32`
