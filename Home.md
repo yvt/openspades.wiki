@@ -21,6 +21,7 @@ OpenSpades Manual
  * [[Common Issues]] - Guide to solve common issues
  * [[Quirks]] - Get inside OpenSpades quirks, like directory locations and other hidden information
  * [[Getting Started]] - Totally lost? read this quick intro
+ * [[GUIs]] - Detailed information about all graphical user interfaces (0.1.0)
 
 Modding
 --------
