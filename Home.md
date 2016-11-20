@@ -16,8 +16,9 @@ External Links
 
 OpenSpades Manual
 ------------------
- * **[[Directories]]** - "Where did screenshots go?" "Where's log file?" "Where should I install `.pak`s?" Check this out.
+ * **[[Directories]]** - "Where did screenshots go?" "Where's log file?" "Where should I install `.pak`s?"
  * [[Config Variables]] - Information about each advanced setting (0.1.0)
+ * [[Settings]] - Information about each available setting
  * [[Common Issues]] - Guide to solve common issues
  * [[Quirks]] - Get inside OpenSpades quirks, like directory locations and other hidden information
  * [[Getting Started]] - Totally lost? read this quick intro
