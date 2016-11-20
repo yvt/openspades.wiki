@@ -7,7 +7,6 @@ This page will show you how to build OpenSpades
    * If this happens, its recommended to leave it alone during the build proccess.
 
 # Windows (7, 8, 8.1, 10)
-## Visual Studio 2013
 ## Visual Studio 2015
  * If you haven't already, install [CMake for Windows](https://cmake.org/download/)
  * Download the [latest source code](https://github.com/yvt/openspades/archive/master.zip)
@@ -25,18 +24,15 @@ This page will show you how to build OpenSpades
      * Make sure its not the 64bit one
    * Press `generate` button
  * Open `openspades\openspades.msvc\OpenSpades.sln` in Visual Studio 2015
- * Build the solution
+ * Build the solution as `Debug Win32`
+   * The build output will be at `openspades\openspades.msvc\bin\Debug`
  * Copy all `.dll files` from `Source/Externals/lib` to the build output directory.
  * Download [Windows release of OpenSpades](https://github.com/yvt/openspades/releases), extract it, and copy `openal32.dll` and `YSRSpades.dll` to the build output directory.
+ * Copy the `openspades\Resources` folder to the build output directory
+ * **(?) OPTIONAL:** Merge the nonfree pak in there too
+   
 
 **Note:** If you messed up the CMake process, open again the CMake gui, go to `File` and select `Delete cache`.
 
 **Note 2:** Having trouble? Watch [this video](#)
 
-# Macintosh
-# GNU/Linux
-## Ubuntu
-## (generic)
-
-(stub)
-TODO: Raspberry
