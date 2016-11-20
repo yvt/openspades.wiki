@@ -17,12 +17,12 @@ External Links
 OpenSpades Manual
 ------------------
  * **[[Directories]]** - "Where did screenshots go?" "Where's log file?" "Where should I install `.pak`s?" Check this out.
- * [[Config Variables]] - Information about each advanced setting
+ * [[Config Variables]] - Information about each advanced setting (0.1.0)
  * [[Common Issues]] - Guide to solve common issues
  * [[Quirks]] - Get inside OpenSpades quirks, like directory locations and other hidden information
  * [[Getting Started]] - Totally lost? read this quick intro
  * [[GUIs]] - Detailed information about all graphical user interfaces (0.1.0)
- * [[Command-line flags]] - ???
+ * [[Command-line arguments]] - ???
 
 Modding
 --------
