@@ -37,7 +37,7 @@ Source: [here](https://github.com/yvt/openspades/issues/454)
 
 **Note**: cg_Minimap_* variables are weirdly mapped to uppercase on the first letter, for some reason.
 
-## Variable list
+## Variable list (0.1.0)
 
 ### `cg_centerMessage`
 
