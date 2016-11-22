@@ -1,5 +1,5 @@
 # What are config variables?
-Config variables, short for **Configuration Variables**, are all setting that OpenSpades uses.
+Config variables, short for **Configuration Variables**, are all settings that OpenSpades uses.
 
 Some of them may be not avaiable to change via GUI or break the game if changed incorrectly, that's why it's recommended to read this guide first before changing them.
 
