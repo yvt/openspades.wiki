@@ -1,11 +1,18 @@
-Updating Config Variables
-----
+# What are config variables?
+Config variables, short for **Configuration Variables**, are all setting that OpenSpades uses.
 
-* Startup Configuration Window's "Advanced" tab
-* You can change a variable anytime during the gameplay by typing `/VARIABLE_NAME VALUE` in the chat window (this is an unsafe operation; some variables don't support run-time update and it might lead to an unexpected result or application crash.) 
+Some of them may be not avaiable to change via GUI or break the game if changed incorrectly, that's why it's recommended to read this guide first before changing them.
 
-Resetting Config
-----------------
+## How to update config variables?
+Config. Variables can be changed by 3 ways.
+
+ * [[Startup Configuration Window]]'s "Advanced" tab
+ * Anytime during gameplay, by typing `/VARIABLE_NAME VALUE` in the chat window 
+   * This is an unsafe operation; some variables don't support run-time update and it might lead to an unexpected result or application crash
+ * Directly editing the `SPConfig.cfg` file (not recommended)
+   * See [[Directories]] to find it.
+
+## How to reset all settings?
 
 Currently, the only way to reset settings is to delete the config file `SPConfig.cfg`. This list shows common locations of the config file:
 
@@ -16,10 +23,9 @@ Currently, the only way to reset settings is to delete the config file `SPConfig
 
 (excerpted from [[Directories]])
 
-**Note:** There is also [an GitHub issue](https://github.com/yvt/openspades/issues/360) to fix that in a next version. (maybe 0.1.0?)
+**Note:** There is also [an GitHub issue](https://github.com/yvt/openspades/issues/360) to provide a GUI for that in a next version. (maybe 0.1.0?)
 
-Trivia
----
+## Trivia
 Each advanced setting has a prefix, which is based on the *Quake 3 - Arena* settings scheme.
  * **r_:** **r**enderer related
  * **s_:** **s**ound related
@@ -31,8 +37,7 @@ Source: [here](https://github.com/yvt/openspades/issues/454)
 
 **Note**: cg_Minimap_* variables are weirdly mapped to uppercase on the first letter, for some reason.
 
-Variables
-----
+## Variable list
 
 ### `cg_centerMessage`
 
