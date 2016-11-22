@@ -1,4 +1,9 @@
+# Welcome
 Welcome to the OpenSpades wiki!
+
+ * Currently, this Wiki is for the latest development version only (0.1.0)
+ * In case you are looking for obscure information of older versions, please ask a question in the [Issue Tracker](https://github.com/yvt/openspades/issues).
+   * See also: [[How to Ask Questions]]
 
 Questions and Issues
 ---------------------
