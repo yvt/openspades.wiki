@@ -16,6 +16,21 @@ Currently, the only way to reset settings is to delete the config file `SPConfig
 
 (excerpted from [[Directories]])
 
+**Note:** There is also [an GitHub issue](https://github.com/yvt/openspades/issues/360) to fix that in a next version. (maybe 0.1.0?)
+
+Trivia
+---
+Each advanced setting has a prefix, which is based on the *Quake 3 - Arena* settings scheme.
+ * **r_:** **r**enderer related
+ * **s_:** **s**ound related
+ * **cg_:** **c**lient **g**ame logic related
+ * **cl_:** OpenSpades **cl**ient related
+ * **core_:** OpenSpades **core** code related
+
+Source: [here](https://github.com/yvt/openspades/issues/454)
+
+**Note**: cg_Minimap_* variables are weirdly mapped to uppercase on the first letter, for some reason.
+
 Variables
 ----
 
