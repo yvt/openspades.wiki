@@ -1,0 +1,5 @@
+This wiki is in the middle of a update process to match the latest changes of OpenSpades 0.1.0
+
+It may contain outdated, incorrect or incomplete information.
+
+Please contact the repository owner via email or ask a question in the issue tracker if there is a obscure information you are looking for that can't be found neither in the source code nor in this wiki.
