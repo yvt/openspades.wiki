@@ -1,4 +1,4 @@
-# Welcome
+## Welcome
 Welcome to the OpenSpades wiki! 
 
 This wiki contains latest information about 0.1.0 and some historical information too.
