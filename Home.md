@@ -44,5 +44,6 @@ This wiki contains latest information about 0.1.0 and some historical informatio
  * [[Techniques]]
 
 ## OpenSpades history
+ * [[Release notes for 0.1.0]
  * [[OpenSpades changelog]]
  * [[OpenSpades version list]]
