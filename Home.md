@@ -17,10 +17,11 @@ This wiki contains latest information about 0.1.0 and some historical informatio
 ## OpenSpades Manual
  * **[[Getting Started]]** - First time? read this quick intro
  * [[Directories]] - "Where did screenshots go?" "Where's log file?" "Where should I install `.pak`s?"
- * [[Config Variables]] - Information about each advanced setting (0.1.0)
+ * [[Config Variables]] - Information about each advanced setting
  * [[Settings]] - Information about each available setting
+ * [[Localization]] - Information about the localization system
  * [[Common Issues]] - Guide to solve common issues
- * [[GUIs]] - Detailed information about all graphical user interfaces (0.1.0)
+ * [[GUIs]] - Detailed information about all graphical user interfaces
  * [[Command-line arguments]] - ???
  * [[Quirks]] - Get inside OpenSpades quirks, this page contains information that don't fit anywhere else for now.
 
