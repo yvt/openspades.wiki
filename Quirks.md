@@ -6,25 +6,32 @@ Index:
  * Hit detection debugger
 
 ## Splash screen
- You always can open the [[Advanced Startup Window]] by pressing **Space key** during splash screen.
+You always can open the [[Startup Window]] by pressing **Space key** during the [[Splash Screen]].
 
 ## Chat Window
- To change a setting value while in-game, type **`/VARIABLE_NAME VALUE`** in the [[Chat Window]]
+To change a setting value while in-game, type **`/VARIABLE_NAME VALUE`** in the [[Chat Window]]
 
 ## Localization
- Altough a bit hidden, OpenSpades has multi-lingual support. The setting is called **`core_locale`**.
+Starting from 0.1.0, OpenSpades got a language selection GUI inside the [[Startup Window]]
 
-Available locales:
-* **de** - German
-* **ja** - Japanese
-* **ko** - Korean
-* **pl_pl** - Polish (from Poland)
-* **pt_br** - Portuguese (Brazilian)
-* **ru** - Russian
+It's also possible to change the language by setting `core_locale` manually.
 
-**Note:** If you set a invalid locale to `core_locale` or leave it blank, it will default back to english language.
+These are the available locales for 0.1.0:
 
-To change the `core_locale` you must either change from the [[Advanced Startup Window]] or in-game, using the [[Chat Window]]. If you change it in-game, a restart will be required.
+| Identifier | Locale                 |
+| ---------- | ---------------------- |
+| **de**     | German                 |
+| **ja**     | Japanese               |
+| **ko**     | Korean                 |
+| **pl_pl**  | Polish (from Poland)   |
+| **pt_br**  | Portuguese (Brazilian) |
+| **ru**     | Russian                |
+
+Setting an invalid locale to `core_locale` or leaving it blank will make OpenSpades default back to english language.
+
+Known previous bugs:
+ * **0.0.12b**: Setting an invalid `core_locale` will crash OpenSpades (#468)
+ * **0.0.12b**: Translations that could be plural always stay in singular form (#469)
 
 ## Hit detection debugger
 See [[Hit Detection Debugger]].
