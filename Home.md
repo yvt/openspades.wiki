@@ -22,7 +22,7 @@ This wiki contains latest information about 0.1.0 and some historical informatio
  * [[Localization]] - Information about the localization system
  * [[Common Issues]] - Guide to solve common issues
  * [[GUIs]] - Detailed information about all graphical user interfaces
- * [[Command-line arguments]] - Detailed information about all the command-line arguments of OpenSpades
+ * [[Command-line arguments]] - Self-explanatory.
  * [[Quirks]] - Temporary page for information that don't fit elsewhere for now
 
 ## Modding
