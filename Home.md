@@ -18,12 +18,12 @@ This wiki contains latest information about 0.1.0 and some historical informatio
  * **[[Getting Started]]** - First time? read this quick intro
  * [[Directories]] - "Where did screenshots go?" "Where's log file?" "Where should I install `.pak`s?"
  * [[Config Variables]] - Information about each advanced setting
- * [[Settings]] - Information about each available setting
+ * [[Settings]] - Information about each available setting that can be changed via GUI
  * [[Localization]] - Information about the localization system
  * [[Common Issues]] - Guide to solve common issues
  * [[GUIs]] - Detailed information about all graphical user interfaces
- * [[Command-line arguments]] - ???
- * [[Quirks]] - Get inside OpenSpades quirks, this page contains information that don't fit anywhere else for now.
+ * [[Command-line arguments]] - Detailed information about all the command-line arguments of OpenSpades
+ * [[Quirks]] - Temporary page for information that don't fit elsewhere for now
 
 ## Modding
  * [[Modding]] - Very useful information for modders
