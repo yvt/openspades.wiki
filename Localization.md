@@ -25,4 +25,4 @@ Setting an invalid locale to `core_locale` or leaving it blank will make OpenSpa
  * **0.0.12b**: Translations that could be plural always stay in singular form (#469)
 
 ## Historical information
-Prior to 0.1.0, languages could only be changed by manually setting the `core_locale`, making it a obscure feature.
+Prior to 0.1.0, languages could only be changed by manually setting the `core_locale`, making it an obscure feature.
