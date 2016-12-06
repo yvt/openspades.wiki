@@ -20,9 +20,6 @@ These are the locales available for 0.1.0:
 ## Extra information
 Setting an invalid locale to `core_locale` or leaving it blank will make OpenSpades default to english language.
 
-## Known bugs
- * Setting the language as _"System Default"_ via GUI crashes on Windows 10 (#476)
-
 ## Known previous bugs
  * **0.0.12b**: Setting an invalid `core_locale` will crash OpenSpades (#468)
  * **0.0.12b**: Translations that could be plural always stay in singular form (#469)
