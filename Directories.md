@@ -1,5 +1,5 @@
 ## User Resource Directory
-The [[User Resource Directory]] (a.k.a. **the config directory**) is used to store _user-specific_ files, such as **`SystemMessages.log`**, **screenshots**, and **_sceneshots_**.
+The [[User Resource Directory]] (a.k.a. **the config folder**) is used to store _user-specific_ files, such as **`SystemMessages.log`**, **screenshots**, and **_sceneshots_**.
 
 These are the locations for each operating system:
 
