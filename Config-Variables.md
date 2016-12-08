@@ -3,6 +3,11 @@ Config variables, short for **Configuration Variables**, are all settings that O
 
 Some of them may be not avaiable to change via GUI or break the game if changed incorrectly, that's why it's recommended to read this guide first before changing them.
 
+## Where are config variables stored?
+Config variables are located in the file `SPConfig.cfg`, inside the [[User Resource Directory]].
+
+The `SPConfig.cfg` file can't be edited if there is any instance of OpenSpades running, because OpenSpades locks the file.
+
 ## How to update config variables?
 Config variables can be changed by 3 ways.
 
@@ -31,10 +36,8 @@ Each advanced setting has a prefix, which is based on the *Quake 3 - Arena* sett
 
 Source: [here](https://github.com/yvt/openspades/issues/454)
 
-**Note**: cg_Minimap_* variables are weirdly mapped to uppercase on the first letter, for some reason.
-
 ## Variable list (0.1.0)
-This is the variable list for 0.1.0:
+This is the variable list for 0.1.0: (oudated)
  * cg_Minimap_Player_Color
  * cg_Minimap_Player_Icon
  * cg_alerts
@@ -168,6 +171,9 @@ This is the variable list for 0.1.0:
  * s_ysrDebug
  * s_ysrDriver
  * s_ysrNumThreads
+
+
+**Note:** Information below might be outdated, incomplete or incorrect.
 
 ### `cg_centerMessage`
 
