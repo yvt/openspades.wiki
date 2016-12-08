@@ -1,29 +1,25 @@
-# What are config variables?
+## What are config variables?
 Config variables, short for **Configuration Variables**, are all settings that OpenSpades uses.
 
 Some of them may be not avaiable to change via GUI or break the game if changed incorrectly, that's why it's recommended to read this guide first before changing them.
 
 ## How to update config variables?
-Config. Variables can be changed by 3 ways.
+Config variables can be changed by 3 ways.
 
- * [[Startup Configuration Window]]'s "Advanced" tab
+ * [[Startup Window]]'s "Advanced" tab
  * Anytime during gameplay, by typing `/VARIABLE_NAME VALUE` in the chat window 
    * This is an unsafe operation; some variables don't support run-time update and it might lead to an unexpected result or application crash
  * Directly editing the `SPConfig.cfg` file (not recommended)
    * See [[Directories]] to find it.
+   * This file can't be edited if OpenSpades is running
 
 ## How to reset all settings?
+Since 0.1.0, there's a button to reset all settings in the [[Startup Window]] "General" tab.
 
-Currently, the only way to reset settings is to delete the config file `SPConfig.cfg`. This list shows common locations of the config file:
-
-- `%APPDATA%\OpenSpades\Resources` in Windows
-  - `C:\Users\yourusername\AppData\Roaming\OpenSpades\Resources` in Windows Vista and later
-- `~/Library/Application Support/OpenSpades/Resources` in OS X
-- `$XDG_DATA_HOME/openspades/Resources` in Linux
-
-(excerpted from [[Directories]])
-
-**Note:** There is also [an GitHub issue](https://github.com/yvt/openspades/issues/360) to provide a GUI for that in a next version. (maybe 0.1.0?)
+In previous versions, you need to:
+ 1. Close any instances of OpenSpades
+ 2. Go to the [[User Resource Directory]]
+ 3. Delete `SPConfig.cfg`
 
 ## Trivia
 Each advanced setting has a prefix, which is based on the *Quake 3 - Arena* settings scheme.
@@ -222,7 +218,7 @@ Enables more accurate ragdoll physics sacrificing some CPU time.
 
 ### `r_debugTiming`
 
-(sub)
+(stub)
 
 ### `r_depthBits`
 
