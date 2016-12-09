@@ -1,11 +1,9 @@
 ## Description
-The __User Resource Directory__, also known as the __config folder__, is used to store _user-specific_ files such as `SystemMessages.log`, screenshots, and sceneshots.
+This directory is used to store _user-specific_ files.
 
-Some of the files in this directory are can only be read and write by OpenSpades while there is any instance of it running.
+It can be accessed either via [[Startup Window]] _"General"_ tab or one of the locations below.
 
 ## Location
-These are the locations for each operating system:
-
 | Operating system | Location                                             |
 | ---------------- | ---------------------------------------------------- | 
 | Windows          | `%APPDATA%\OpenSpades\Resources`                     |                 
@@ -13,11 +11,6 @@ These are the locations for each operating system:
 | GNU/Linux        | `$XDG_DATA_HOME/openspades/Resources`                |
 
 This directory is guaranteed to be owned and writable by a user.
-
-## How to access the User Resource Directory?
-Since 0.1.0, it's possible to access the User Resource Directory using the [[Startup Window]] "General" tab.
-
-In previous versions, you need to manually open the location for your operating system, as listed above.
 
 ## Structure
 This is the *(incomplete)* structure of the User Resource Directory, as of 0.1.0:
