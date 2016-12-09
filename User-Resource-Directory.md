@@ -1,5 +1,5 @@
 ## Description
-The __User Resource Directory__, also known as the __config folder__, is used to store _user-specific_ files, such as `SystemMessages.log`, screenshots, and sceneshots.
+The __User Resource Directory__, also known as the __config folder__, is used to store _user-specific_ files such as `SystemMessages.log`, screenshots, and sceneshots.
 
 Some of the files in this directory are can only be read and write by OpenSpades while there is any instance of it running.
 
