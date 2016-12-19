@@ -26,27 +26,28 @@ This page will show you how to build OpenSpades
  * Download the [latest source code](https://github.com/yvt/openspades/archive/master.zip)
  * Add external sources and dependencies to OpenSpades
    * Navigate to `Sources/Externals/`
-   * Download [the external source code](https://www.dropbox.com/s/pfvk8tns1qgkxpr/OpenSpades-Externals-Windows-VS2015.rar?dl=1)
+   * Download [the external source code](https://dl.dropboxusercontent.com/u/37804131/openspades/OpenSpades-Externals-Windows-VS2015-3.zip)
    * Extract it inside `Sources/Externals`, merging the `lib` and `include` folders
  * Run CMake
    * Open CMake GUI
    * Set the source directory as your root of the source code (e.g `E:\openspades`)
-   * Set the build directory as Root/openspades.msvc (eg. `E:\openspades\openspades.msvc`).
+   * Set the build directory as Root/openspades.msvc (eg. `E:\openspades\OpenSpades.msvc`).
     * Press `configure` button
-     * If it asks to create the openspades.msvc folder, confirm
+     * If it asks to create the OpenSpades.msvc folder, confirm
      * Set the compiler as Visual Studio 14 (2015) 
      * Make sure its not the 64-bit one
    * Press `generate` button
  * Open `openspades\openspades.msvc\OpenSpades.sln` in Visual Studio 2015
- * Build the solution as `Debug Win32`
-   * The build output will be at `openspades\openspades.msvc\bin\Debug`
+ * Build the solution. The recommended build type is `MinSizeRel` or `Release` for non-developers.
+   * The build output will be at `openspades\openspades.msvc\bin\BUILD_TYPE`
  * Copy all `.dll files` from `Source/Externals/lib` to the build output directory.
- * Download [Windows release of OpenSpades](https://github.com/yvt/openspades/releases), extract it, and copy `openal32.dll` and `YSRSpades.dll` to the build output directory.
- * Copy the `openspades\Resources` folder to the build output directory
- * **(?) OPTIONAL:** Merge the nonfree pak in there too
+ * To get audio working, download a [Windows release of OpenSpades](https://github.com/yvt/openspades/releases), extract it, and copy the following dlls to the build output directory:
+   * For OpenAL audio: `openal32.dll` 
+   * For YSR audio: `YSRSpades.dll`, `libgcc_s_dw2-1.dll`, `libstdc++-6.dll`, `pthreadGC2.dll`
+ * **OPTIONAL:** Download the [Non-free pak](https://github.com/yvt/openspades-paks/releases/download/r32/OpenSpadesDevPackage-r32.zip) and copy it to the `Resources` folder inside your build output directory, which is probably `E:/Projects/openspades/openspades.msvc/bin/BUILD_TYPE/Resources`. You can also copy the paks contained in `Official Mods/` folder of OpenSpades 0.0.12b to add more fonts and improve localization support of your build.
    
 
 **Note:** If you messed up the CMake process, open again the CMake gui, go to `File` and select `Delete cache`.
 
-**Note 2:** Having trouble? Watch [this video](#)
+**Note 2:** Having trouble? Watch [this video](#) (stub))
 
