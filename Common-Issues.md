@@ -1,7 +1,16 @@
 Errors
 ----
 
-(to be added)
+### Cannot open OpenSpades on macOS
+
+Due to recent changes in the security system of Mac OS X, you might see the message that says "it can't opened because it is from an unidentified developer" when you try to launch OpenSpades by double clicking the application icon. This can be circumvented by right-clicking the icon, and then clicking "Open".
+
+<img width="439" alt="screen shot 2016-07-14 at 4 44 42 pm" src="https://cloud.githubusercontent.com/assets/5253988/16831944/d337410e-49e2-11e6-94aa-69fd9c6df2c3.png">
+
+Another option will pop up. Click "Open" to launch OpenSpades.
+
+<img width="532" alt="screen shot 2016-07-14 at 4 44 54 pm" src="https://cloud.githubusercontent.com/assets/5253988/16831952/db3008be-49e2-11e6-8a9d-a6911d88a475.png">
+
 
 Graphics
 -----
