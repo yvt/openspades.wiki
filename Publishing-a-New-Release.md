@@ -18,7 +18,7 @@
 
 1. Follow the building steps as written in `README.md`. Build the project with the *Release* build configuration.
 2. Copy `COPYING-*` from the previous release of OpenSpades to the same directory as the built application bundle (`OpenSpades.app`) is located.
-3. Zip `OpenSpades.app` and `COPYING-*` and rename it to `OpenSpades-x.y.z-Mac.zip`.
+3. Zip `OpenSpades.app` and `COPYING-*` and rename it to `OpenSpades-x.y.z-OSX.zip`.
 
 ### References
 
