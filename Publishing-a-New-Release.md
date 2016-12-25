@@ -1,10 +1,8 @@
-Publishing a New Release
-========================
 
 1. Replace each version number in `CMakeLists.txt`, `OpenSpades.h`, and `XSpades/XSpades-Info.plist` with the new one.
 2. Create a new git commit with the following commit message: "Bump version to x.y.z" (x.y.z is the version you want to publish)
 
-Making a Windows binary package:
+### Making a Windows binary package
 
 1. Follow the building steps as written in `README.md`. Before building the generated solution, change the build configuration to *RelWithDebugInfo*, and open the property dialog of the project *OpenSpades*, go to *Configuration Properties → General*, and change *Platform Toolset* to *Visual Studio 20xx - Windows XP (v1xx_xp)*.
 2. Create a directory named `OpenSpades-x.y.z-Windows` and copy following files to it.
@@ -16,7 +14,7 @@ Making a Windows binary package:
 3. Zip `OpenSpades-x.y.z-Windows` using whatever zip archiver you have. Make sure the root of the created zip archive contains a single directory named `OpenSpades-x.y.z-Windows`, not the contents of it.
 4. Store `openspades.pdb` along with `OpenSpades-x.y.z-Windows.zip`. You'll need it to analyze core dump files sent by users.
 
-Making a macOS binary package:
+### Making a macOS binary package
 
 1. Follow the building steps as written in `README.md`. Build the project with the *Release* build configuration.
 2. Copy `COPYING-*` from the previous release of OpenSpades to the same directory as the built application bundle (`OpenSpades.app`) is located.
