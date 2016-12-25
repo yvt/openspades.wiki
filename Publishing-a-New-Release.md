@@ -11,7 +11,7 @@ Making a Windows binary package:
     * `openspades.exe` and `Resources` from the build directory. `openspades.exe` should be renamed to `OpenSpades.exe`.
     * All `*.dll` files from `Sources/Externals/lib`.
     * MSVC runtime DLL(s) (`msvcp140.dll` in case of MSVC 14).
-    * `COPYING-*`, `YSRSpades.dll`, `pthreadGC2.dll`, and `libgcc_s_dw2-1.dll` from the previous release of OpenSpades.
+    * `COPYING-*`, `YSRSpades.dll`, `pthreadGC2.dll`, `libstdc++-6.dll`, `openal32.dll`, and `libgcc_s_dw2-1.dll` from the previous release of OpenSpades.
     * The contents of `Nonfree` and `Official Mods` from the non-free pak, to `Resources`.
 3. Zip `OpenSpades-x.y.z-Windows` using whatever zip archiver you have. Make sure the root of the created zip archive contains a single directory named `OpenSpades-x.y.z-Windows`, not the contents of it.
 4. Store `openspades.pdb` along with `OpenSpades-x.y.z-Windows.zip`. You'll need it to analyze core dump files sent by users.
