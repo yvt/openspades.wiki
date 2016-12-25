@@ -21,3 +21,7 @@ Making a macOS binary package:
 1. Follow the building steps as written in `README.md`. Build the project with the *Release* build configuration.
 2. Copy `COPYING-*` from the previous release of OpenSpades to the same directory as the built application bundle (`OpenSpades.app`) is located.
 3. Zip `OpenSpades.app` and `COPYING-*` and rename it to `OpenSpades-x.y.z-Mac.zip`.
+
+### References
+
+- [Introducing the Universal CRT](https://blogs.msdn.microsoft.com/vcblog/2015/03/03/introducing-the-universal-crt/)
