@@ -1,6 +1,8 @@
 ## Description
 This directory is used to store _user-specific_ files.
 
+![](https://dl.dropboxusercontent.com/u/37804131/github/Screen%20Shot%202016-12-26%20at%2018.49.32.png)
+
 It can be accessed either via [[Startup Window]] _"General"_ tab or one of the locations below.
 
 ## Location
