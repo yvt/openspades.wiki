@@ -69,13 +69,13 @@ Contains the version number of the currently running OpenSpades client software.
 
 **Operating System Name** contains a human-readable ASCII encoded string, and does NOT end with a null character, The value of the field is not formally defined but it's usually one of "Linux", "Mac OS X", "Windows 2000", "Windows XP", "Windows XPx64", "Windows Vista", "Windows 7", "Windows 8", "Windows 8.1", [TODO: what about windows 10?], "Unknown OS".
 
-Example: OpenSpades 0.1.0 running on macOS would send `6F 00 01 00 4d 61 63 20 4f 53 20 58`.
+Example: OpenSpades 0.1.0 running on macOS would send the byte sequence `6f 00 01 00 4d 61 63 20 4f 53 20 58` (excluding the packet type byte).
 
 ### Type: ChatMessageString
 
 In the original client (AoS 0.75β) the chat text was encoded using CP437 ([code page 437](https://en.wikipedia.org/wiki/Code_page_437)). OpenSpades extends this by supporting [UTF-8](https://en.wikipedia.org/wiki/UTF-8).
 
-UTF-8 encoded strings are distinguished by the prefix byte `ff`. For example, the text `ほげ` will be encoded to `ff e3 81 bb e3 81 92`. A string without the prefix shall be decoded as a CP437 string.
+UTF-8 encoded strings are distinguished by the prefix byte `0xff`. For example, the text `ほげ` will be encoded to the byte sequence `ff e3 81 bb e3 81 92`. A string without the prefix shall be decoded as a CP437 string.
 
-The OpenSpades client will send a UTF-8 string only in the circumstances where the string cannot encoded with CP437 and the user has not disabled this behavior by setting `cg_unicode` to `0`. In other cases the string will be encoded with CP437, and all characters unrepresentable in CP437 will be replaced with U+00A0, which will be encoded to `ff` with CP437.
+The OpenSpades client will send a UTF-8 string only in the circumstances where the string cannot encoded with CP437 and the user has not disabled this behavior by setting `cg_unicode` to `0`. In other cases the string will be encoded with CP437, and all characters unrepresentable in CP437 will be replaced with U+00A0, which will be encoded to `0xff` with CP437.
 
