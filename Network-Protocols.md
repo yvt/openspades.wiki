@@ -17,7 +17,7 @@ C2S variant:
     |  Text ...                  |
     +----------------------------+
 
-**Text** is a null-terminated string of the type *ChatMessageString*.
+**Text** is a string of the type *ChatMessageString*.
 
 There are no further differences from the original protocol.
 
@@ -31,7 +31,7 @@ S2C variant:
     |  Text ...                  |
     +----------------------------+
 
-**Text** is a null-terminated string of the type *ChatMessageString*.
+**Text** is a string of the type *ChatMessageString*.
 
 If **Message Type** is `2` and **Text** starts with `N% `, `!% `, or `%% `, then it will be handled specially by the OpenSpades client. This behavior can be disabled by the user by setting `cg_serverAlert` to `0`.
 
@@ -75,6 +75,7 @@ Example: OpenSpades 0.1.0 running on macOS would send `6F 00 01 00 4d 61 63 20 4
 
 In the original client (AoS 0.75β) the chat text was encoded using CP437 ([code page 437](https://en.wikipedia.org/wiki/Code_page_437)). OpenSpades extends this by supporting [UTF-8](https://en.wikipedia.org/wiki/UTF-8).
 
-UTF-8 encoded strings are distinguished by the prefix `\xff`. For example, the text `ほげ` will be encoded to `ff e3 81 bb e3 81 92`. A string without the prefix shall be decoded as a CP437 string.
+UTF-8 encoded strings are distinguished by the prefix byte `ff`. For example, the text `ほげ` will be encoded to `ff e3 81 bb e3 81 92`. A string without the prefix shall be decoded as a CP437 string.
 
-The OpenSpades client will send a UTF-8 string only in the circumstances where the string cannot encoded with CP437 and the user has not disabled this behavior by setting `cg_unicode` to `0`. In other cases the string will be encoded with CP437, and all characters unrepresentable in CP437 will be replaced with `\xff` (that corresponds to U+00A0 Non-breaking space).
+The OpenSpades client will send a UTF-8 string only in the circumstances where the string cannot encoded with CP437 and the user has not disabled this behavior by setting `cg_unicode` to `0`. In other cases the string will be encoded with CP437, and all characters unrepresentable in CP437 will be replaced with U+00A0, which will be encoded to `ff` with CP437.
+
