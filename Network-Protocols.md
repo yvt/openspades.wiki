@@ -39,6 +39,13 @@ If **Message Type** is `2` and **Text** starts with `N% `, `!% `, or `%% `, then
 - `!% `: Displays a "Error" alert accompanied with a sound.
 - `%% `: Displays a "Warning" alert accompanied with a sound.
 
+The following code snippet from buildandsplat.py shows how to send a global alert message in a pyspades script.
+
+```python
+def report_stat(self):
+    self.send_chat("N% " + self.get_stat_message())
+```
+
 There are no further differences from the original protocol.
 
 ### 33: Version Get [S2C]
