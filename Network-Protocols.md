@@ -77,5 +77,5 @@ In the original client (AoS 0.75β) the chat text was encoded using CP437 ([code
 
 UTF-8 encoded strings are distinguished by the prefix byte `0xff`. For example, the text `ほげ` will be encoded to the byte sequence `ff e3 81 bb e3 81 92`. A string without the prefix shall be decoded as a CP437 string.
 
-The OpenSpades client will send a UTF-8 string only in the circumstances where the string cannot encoded with CP437 and the user has not disabled this behavior by setting `cg_unicode` to `0`. In other cases the string will be encoded with CP437, and all characters unrepresentable in CP437 will be replaced with U+00A0, which will be encoded to `0xff` with CP437.
+The OpenSpades client will send a UTF-8 string only in the circumstances where the string cannot encoded with CP437 and the user has not disabled this behavior by setting `cg_unicode` to `0`. In other cases the string will be encoded with CP437, and all characters unrepresentable in CP437 will be replaced with U+00A0, which will be encoded to `0xff` in CP437.
 
