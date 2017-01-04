@@ -74,7 +74,7 @@ The OpenSpades client will send back a *Version Send* upon receiving this packet
 
 Contains the version number of the currently running OpenSpades client software.
 
-**Operating System Name** contains a human-readable ASCII encoded string, and does NOT end with a null character, The value of the field is not formally defined but it's usually one of "Linux", "Mac OS X", "Windows 2000", "Windows XP", "Windows XPx64", "Windows Vista", "Windows 7", "Windows 8", "Windows 8.1", [TODO: what about windows 10?], "Unknown OS".
+**Operating System Name** contains a human-readable ASCII encoded string, and does NOT end with a null character, The value of the field is not formally defined but it's usually one of `Linux`, `Mac OS X`, `Windows 2000`, `Windows XP`, `Windows XPx64`, `Windows Vista`, `Windows 7`, `Windows 8`, `Windows 8.1`, `Windows 10` (since OpenSpades 0.1.1), `Unknown OS`.
 
 Example: OpenSpades 0.1.0 running on macOS would send the byte sequence `6f 00 01 00 4d 61 63 20 4f 53 20 58` (excluding the packet type byte).
 
