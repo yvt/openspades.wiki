@@ -32,7 +32,7 @@ This wiki contains latest information about 0.1.0 and some historical informatio
 ## For Developers
  * [[Building]] - How to build openspades
  * [[Network Protocols]] - Protocols unique to OpenSpades
- * [[Snapshots]] - Grab a development snapshot to help testing
+ * [[Master Server List]] - Information about the master list
  * [[Quick Intro]] - A quick intro inside OpenSpades code
  * [[Scripts]] - Discover what each script does
  * [[Internals]] - Everything under the hood
