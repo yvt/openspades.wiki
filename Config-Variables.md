@@ -178,6 +178,8 @@ This is the variable list for 0.1.1: (although a bit outdated)
 
 **Note:** Information below might be outdated, incomplete or incorrect.
 
+-----
+
 #### `cg_Minimap_Player_Color` 
 If enabled, assigns a unique color to every player. 
 
@@ -193,6 +195,8 @@ Default value is **unknown**.
 
 Related pull request: [#339](https://github.com/yvt/openspades/pull/339)
 
+-----
+
 #### `cg_Minimap_Player_Icon`
 If enabled, other players weapons can be seem by 3 different icons in the *minimap*
 
@@ -204,10 +208,14 @@ Default value is **unknown**.
 
 Related pull request: [#339](https://github.com/yvt/openspades/pull/339)
 
+-----
+
 ### `cg_centerMessage`
 Currently, it is unknown what exactly it does.
 
 Default value is `2`.
+
+-----
 
 ### `cg_manualFocus` (0.1.0 and later)
 
@@ -215,19 +223,23 @@ Enables the realistic depth of field mode. Not suitable for the normal gameplay.
 
 The default operation of this mode is autofocus. The focus can be controlled via mouse wheel. Press the mouse wheel to turn it back to autofocus.
 
-### `cg_playerNames`
+-----
+
+#### `cg_playerNames`
 
 (not to be confused with `cg_playerName`)
 
 (stub)
 
-### `cg_smp`
+#### `cg_smp`
 
 When this is set to non-zero value, rendering is done in another thread through *SMP Renderer*. This might improve performance especially on multi-core system, but you might experience increased input latency.
 
 SMP Renderer is somewhat instable, so use it at your own risk. It actually can be even slower on some systems.
 
-### `core_numDispatchQueueThreads`
+-----
+
+#### `core_numDispatchQueueThreads`
 
 Controls the maximum number of parallelism for background tasks including:
 
@@ -238,16 +250,19 @@ Controls the maximum number of parallelism for background tasks including:
 
 It accepts a non-zero integer or `auto`, which indicates (stub).
 
-Defaults to `auto`. 
+Default value is `auto`. 
 
 ### `r_blitFramebuffer`
 
 Uses `GL_EXT_framebuffer_blit` for possibly faster post-processing.
 
+-----
+
 ### `r_colorBits`
 
 Not implemented
 
+-----
 ### `r_corpseLineCollision`
 
 Enables more accurate ragdoll physics sacrificing some CPU time.
