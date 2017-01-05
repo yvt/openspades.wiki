@@ -226,9 +226,9 @@ Enables more accurate ragdoll physics sacrificing some CPU time.
 
 (stub)
 
-### `r_depthBits`
+### `r_depthPrepass`
 
-Not implemented
+Enables depth prepass. Reduces overdraw at cost of draw calls. 
 
 ### `r_hdrAutoExposure`
 
