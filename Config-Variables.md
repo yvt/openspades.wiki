@@ -218,7 +218,6 @@ Default value is `2`.
 -----
 
 ### `cg_manualFocus` (0.1.0 and later)
-
 Enables the realistic depth of field mode. Not suitable for the normal gameplay.
 
 The default operation of this mode is autofocus. The focus can be controlled via mouse wheel. Press the mouse wheel to turn it back to autofocus.
@@ -226,13 +225,13 @@ The default operation of this mode is autofocus. The focus can be controlled via
 -----
 
 #### `cg_playerNames`
-
 (not to be confused with `cg_playerName`)
 
 (stub)
 
-#### `cg_smp`
+-----
 
+#### `cg_smp`
 When this is set to non-zero value, rendering is done in another thread through *SMP Renderer*. This might improve performance especially on multi-core system, but you might experience increased input latency.
 
 SMP Renderer is somewhat instable, so use it at your own risk. It actually can be even slower on some systems.
@@ -240,7 +239,6 @@ SMP Renderer is somewhat instable, so use it at your own risk. It actually can b
 -----
 
 #### `core_numDispatchQueueThreads`
-
 Controls the maximum number of parallelism for background tasks including:
 
 * Environmental lighting (radiosity and ambient occlusion)
@@ -252,23 +250,23 @@ It accepts a non-zero integer or `auto`, which indicates (stub).
 
 Default value is `auto`. 
 
-### `r_blitFramebuffer`
+-----
 
+### `r_blitFramebuffer`
 Uses `GL_EXT_framebuffer_blit` for possibly faster post-processing.
 
 -----
 
 ### `r_colorBits`
-
 Not implemented
 
 -----
-### `r_corpseLineCollision`
 
+### `r_corpseLineCollision`
 Enables more accurate ragdoll physics sacrificing some CPU time.
 
+-----
 ### `r_debugTiming`
-
 (stub)
 
 ### `r_depthPrepass`
