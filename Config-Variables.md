@@ -196,11 +196,18 @@ Related pull request: [#339](https://github.com/yvt/openspades/pull/339)
 #### `cg_Minimap_Player_Icon`
 If enabled, other players weapons can be seem by 3 different icons in the *minimap*
 
+Possible values:
+ * Disabled: `0`
+ * Enabled: `1`
+
+Default value is **unknown**.
 
 Related pull request: [#339](https://github.com/yvt/openspades/pull/339)
-### `cg_centerMessage`
 
-(stub)
+### `cg_centerMessage`
+Currently, it is unknown what exactly it does.
+
+Default value is `2`.
 
 ### `cg_manualFocus` (0.1.0 and later)
 
