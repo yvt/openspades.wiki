@@ -1,7 +1,7 @@
 ## Welcome
 Welcome to the OpenSpades wiki! 
 
-This wiki contains latest information about 0.1.0 and some historical information too.
+This wiki contains latest information about 0.1.0+ and some historical information too.
 
 ## Questions and Issues
  * [[Problem Reporting]] - Guide for reporting problems
