@@ -36,6 +36,9 @@ Each advanced setting has a prefix, which is based on the *Quake 3 - Arena* sett
 
 Source: [here](https://github.com/yvt/openspades/issues/454)
 
+## Variable list (historical)
+There is a [historical config. variables list](https://sites.google.com/a/yvt.jp/openspades/manual) with much more complete information than this one has currently, if you're looking for a reliable source, try it first.
+
 ## Variable list (0.1.1)
 This is the variable list for 0.1.1: (although a bit outdated)
  * [cg_Minimap_Player_Color](#cg_minimap_player_color)
