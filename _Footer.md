@@ -1,4 +1,4 @@
-This wiki is in the middle of an update process to match the latest changes of OpenSpades 0.1.0
+This wiki is in the middle of an update process to match the latest changes of OpenSpades 0.1.1
 
 It may contain outdated, incorrect or incomplete information.
 
