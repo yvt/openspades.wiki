@@ -178,22 +178,26 @@ This is the variable list for 0.1.1: (although a bit outdated)
 
 **Note:** Information below might be outdated, incomplete or incorrect.
 
-### cg_Minimap_Player_Color 
+#### `cg_Minimap_Player_Color` 
 If enabled, assigns a unique color to every player. 
 
 The colors can be seen in the scoreboard. (TODO: confirm if in the map too)
 
 Currently, it's only possible to enable this setting using the [[Startup Window]] "Advanced" tab.
-An GUI option [might be added](#) in 0.1.1.
 
 Possible values:
- * Disabled: 0
- * Enabled: 1
+ * Disabled: `0`
+ * Enabled: `1`
 
 Default value is **unknown**.
 
 Related pull request: [#339](https://github.com/yvt/openspades/pull/339)
 
+#### `cg_Minimap_Player_Icon`
+If enabled, other players weapons can be seem by 3 different icons in the *minimap*
+
+
+Related pull request: [#339](https://github.com/yvt/openspades/pull/339)
 ### `cg_centerMessage`
 
 (stub)
