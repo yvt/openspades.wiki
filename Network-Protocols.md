@@ -110,7 +110,28 @@ Enhanced variant: (since 0.1.*TBD*)
 
 The format of **Payload** differs from one property to another. **Property ID** is one of following values:
 
-- todo
+- `0`: Application Name and Version
+- `1`: User Locale
+
+Property IDs contained in a *Version Send* must match those in the corresponding *Version Get* packet. If the client does not support a specified property ID, an empty payload will be returned (and therefore **Payload Length** will be zero).
+
+### Version Info Payload `0`: Application Name and Version
+
+    +--------------------+
+    |  Major version (8) |
+    +--------------------+
+    |  Minor version (8) |
+    +--------------------+
+    |  Revision (8)      |
+    +--------------------+--+
+    |  Application Name ... |
+    +-----------------------+
+
+TODO
+
+### Version Info Payload `1`: User Locale
+
+TODO
 
 ### Type: ChatMessageString
 
