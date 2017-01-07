@@ -106,7 +106,6 @@ This is the variable list for 0.1.1: (although a bit outdated)
  * cg_serverAlert
  * cg_serverlistSort
  * cg_shake
- * cg_smp
  * cg_stats
  * cg_switchToolByWheel
  * cg_thirdperson
@@ -231,13 +230,6 @@ The default operation of this mode is autofocus. The focus can be controlled via
 
 -----
 
-#### `cg_smp`
-When this is set to non-zero value, rendering is done in another thread through *SMP Renderer*. This might improve performance especially on multi-core system, but you might experience increased input latency.
-
-SMP Renderer is somewhat instable, so use it at your own risk. It actually can be even slower on some systems.
-
------
-
 #### `core_numDispatchQueueThreads`
 Controls the maximum number of parallelism for background tasks including:
 
@@ -269,6 +261,7 @@ Enables more accurate ragdoll physics sacrificing some CPU time.
 ### `r_debugTiming`
 (stub)
 
+-----
 ### `r_depthPrepass`
 
 Enables depth prepass. Reduces overdraw at cost of draw calls. 
