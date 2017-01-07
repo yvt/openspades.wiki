@@ -30,3 +30,10 @@ Technical Restrictions
     * Or any cheap OIT
 * Non-cubic voxel
   * Not supported by KV6, VXL nor VOXLAP
+
+Other Restrictions
+------------------
+
+* Adding an anti-cheat system like VAC or PunkBuster
+  * Commercial solutions cost too much for a nonprofit project.
+  * They're inapplicable to open-source projects.
