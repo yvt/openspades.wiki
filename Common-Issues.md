@@ -11,6 +11,12 @@ Another option will pop up. Click "Open" to launch OpenSpades.
 
 <img width="532" alt="screen shot 2016-07-14 at 4 44 54 pm" src="https://cloud.githubusercontent.com/assets/5253988/16831952/db3008be-49e2-11e6-8a9d-a6911d88a475.png">
 
+### Bad allocation
+Bad allocation errors occur when OpenSpades is unable to reserve enough memory for itself.
+
+![bad allocation](https://cloud.githubusercontent.com/assets/24988211/21752404/1fabfd9a-d5cf-11e6-99bb-58ff4cd034fc.png)
+
+This usually happens if you have too many programs open or your system has insufficient memory to load OpenSpades.
 
 Graphics
 -----
