@@ -182,7 +182,7 @@ This is the variable list for 0.1.1: (although a bit outdated)
 #### `cg_Minimap_Player_Color` 
 If enabled, assigns a unique color to every player. 
 
-The colors can be seen in the scoreboard. (TODO: confirm if in the map too)
+The colors can be seen in the scoreboard and in the map.
 
 Currently, it's only possible to enable this setting using the [[Startup Window]] "Advanced" tab.
 
