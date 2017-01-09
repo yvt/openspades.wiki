@@ -18,6 +18,8 @@ Bad allocation errors occur when OpenSpades is unable to reserve enough memory f
 
 This usually happens if you have too many programs open or your system has insufficient memory to load OpenSpades.
 
+Moving `font-unifont.pak` out of the `Resource` folder (or simply deleting it) might solve this problem, but some special characters will be no longer visible after doing that.
+
 Graphics
 -----
 
@@ -41,14 +43,7 @@ Installation
 Performance
 -----
 
-### Framerate drops when firing SMG.
+### Drastic reduction in frame-rate while firing SMG
 
 * `/r_cameraBlur 0` or disable Post-Effects → Custom → Camera Blur.
 * Disable "Hit Detection Debugger", which takes screenshot every time you fire a weapon.
-
-Sound
-----
-
-### I'm using third-party MOD and I always hear gunshots in the center.
-
-It means all sound files of the weapon are stereophonic and cannot be spatialized, that is, cannot be used for 3D sounds. 
