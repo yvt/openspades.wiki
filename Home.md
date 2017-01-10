@@ -11,7 +11,7 @@ This wiki contains latest information about 0.1.0+ and some historical informati
 **Note:** This wiki can be edited by anyone, you can add information or improve it if you wish.
 
 ## External Links
- * ~~[OpenSpades thread](http://buildandshoot.com/viewforum.php?f=57) on Build and Shoot forums~~ **(currently at maintenance)**
+ * ~~[OpenSpades thread](http://buildandshoot.com/viewforum.php?f=57) on Build and Shoot forums~~ **(currently offline)**
  * [OpenSpades Trello Board](https://trello.com/b/3rfpvODj/openspades) - Contains the roadmap and changelogs.
 
 ## OpenSpades Manual
