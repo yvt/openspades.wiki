@@ -21,7 +21,7 @@ To do this, follow these steps:
  2. Navigate to `Resources/Locales/`
  3. Create a new folder with your language code. (e.g. `Resources/Locales/de`)
  4. Copy `Resources/Locales/pot/openspades.pot` inside your new folder
- 5. Change the extension of your newly copied file to `.po` (for Windows users, see [this]())
+ 5. Change the extension of your newly copied file to `.po`
 
 If you are a Windows user and the file extension is hidden, you'll have to [make it visible](https://support.microsoft.com/en-us/kb/865219) to be able to rename the file to `openspades.po`
 
