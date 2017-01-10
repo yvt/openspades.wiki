@@ -5,7 +5,7 @@
 
 # GUI list (OpenSpades 0.1.0)
  * [[Splash Screen]]
- * [[Advanced Startup Window]]
+ * [[Startup Window]]
  * [[Main Window]]
    * [[Server Browser]]
  * [[Credits]]
