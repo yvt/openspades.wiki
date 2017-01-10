@@ -46,7 +46,7 @@ Translation with *Poedit* is very simple.
  4. Submit a pull request
  5. Wait for it to be approved
 
-## Missing information (404: Not found)
+### Missing information (404: Not found)
 This page has a bit of missing information that needs to be added someday, however, those are not crucial.
  * `lang.json`
  * `update-pot.sh`
