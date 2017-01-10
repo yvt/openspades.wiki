@@ -10,7 +10,7 @@ These GitHub guides for starters are also very useful:
 After completing the requirements, it's necessary that you fork this repository and then `clone` it in your computer.
 
 ## Adding a new translation
-In case you want to translate a language that is not already present in OpenSpades, follow the instructions below.<br>You can see the list of available translations [here](https://github.com/yvt/openspades/wiki/Localization#available-locales).
+In case you want to translate a language that is not already present in OpenSpades, follow the instructions below.<br>You can see the list of languages that were already added [in this wiki page](https://github.com/yvt/openspades/wiki/Localization#available-locales).
 
 First you have to create `.po` file derived from the OpenSpades `.pot` file. 
  * The `.pot` file is called a template file, and contains the translatable texts. 
