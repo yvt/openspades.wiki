@@ -41,7 +41,7 @@ Translation with *Poedit* is very simple.
 ## Submitting changes
  1. Navigate to the root of your clone
  2. Commit your changes either via GUI or using command-line. e.g.:
-   1. `git add Resources/Locales/de/openspades.po`
+   1. `git add Resources/Locales/tlh/openspades.po`
    2. `git commit -m "Add Klingon language"`
    3. `git push`
  3. Go to your fork inside the GitHub website
