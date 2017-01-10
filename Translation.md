@@ -36,7 +36,7 @@ Translation with *Poedit* is very simple.
  4. Start translating right away
  5. When finished, submit you changes to us :)
 
-**Tip**: You can make *Poedit** show the untranslated entries first inside the *View* menu.
+**Tip**: You can make *Poedit* show the untranslated entries first inside the *View* menu.
 
 ## Submitting changes
  1. Navigate to the root of your clone
