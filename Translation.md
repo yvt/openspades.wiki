@@ -1,73 +1,56 @@
-# Getting started
-Before getting started with translation, it's recommended to install a `.po` file editor (e.g. [Poedit](http://www.poedit.net/index.php)). This helps you write a translation file in the correct format and make it easier to see what is not yet translated and what is already translated.
+## Requirements
+Before getting started with translation, it's recommended to install a `.po` file editor (e.g. [Poedit](http://www.poedit.net/index.php)). This helps you write a translation file in the correct syntax and make it easier to see what is not yet translated and what is already translated.
 
-First you have to create `.po` file from the OpenSpades `.pot` file. 
+Basic GitHub worflow knowledge is also necessary, please read this [simple guide](https://guides.github.com/introduction/flow/) if you aren't used to Git and GitHub yet.<br>Having a GitHub account is also necessary, please create one if you haven't already.
+
+These GitHub guides for starters are also very useful:
+ 1. https://guides.github.com/activities/hello-world/
+ 2. https://guides.github.com/activities/forking/
+
+After completing the requirements, it's necessary that you fork this repository and then `clone` it in your computer.
+
+## Adding a new translation
+In case you want to translate a language that is not already present in OpenSpades, follow the instructions below.<br>You can see the list of available translations [here](https://github.com/yvt/openspades/wiki/Localization#available-locales).
+
+First you have to create `.po` file derived from the OpenSpades `.pot` file. 
  * The `.pot` file is called a template file, and contains the translatable texts. 
  * The generated `.po` file will contain your translation.
 
-Then, you can start your translation and when done, submit it to the GitHub repository using a pull request
+To do this, follow these steps:
+ 1. Clone the repository if you haven't already
+ 2. Navigate to `Resources/Locales/`
+ 3. Create a new folder with your language code. (e.g. `Resources/Locales/de`)
+ 4. Copy `Resources/Locales/pot/openspades.pot` inside your new folder
+ 5. Change the extension of your newly copied file to `.po` (for Windows users, see [this]())
 
-**Note:** If you don't have yet, register a GitHub account so you can submit your pull request.
+If you are a Windows user and the file extension is hidden, you'll have to [make it visible](https://support.microsoft.com/en-us/kb/865219) to be able to rename the file to `openspades.po`
 
-**Note 2:** If you don't have any Git/GitHub experience, read those first:
- 1. https://guides.github.com/activities/hello-world/
- 2. https://guides.github.com/activities/forking/
- 
-Optionally, if you wish to get into advanced Git, then read [The Git Documentation](https://git-scm.com/doc) (takes some time)
+## Translating
+Translation with *Poedit* is very simple.
+ 1. Navigate to you clone and the navigate to `Resources/Locales/*LANGUAGE*`
+ 2. Open the `openspades.po` file with Poedit
+ 3. Ensure the `openspades.po` file is up to date with the latest `openspades.pot`
+   1. In the manu bar, open the *Catalog* menu
+   2. Click *Update from POT file* 
+   3. Select `Resources/Locales/pot/openspades.pot` as the POT file
+ 4. Start translating right away
+ 5. When finished, submit you changes to us :)
 
-# Forking the repository
-You can skip this step if you wish to clone the repository directly, but I recommend to fork it first so you can submit the pull request using the GitHub website interface, which I find easier to do. 
+**Tip**: You can make *Poedit** show the untranslated entries first inside the *View* menu.
 
- * Go to the [OpenSpades repository](https://github.com/yvt/openspades) page and **click "fork"** at the upper right corner.
- * Now you've successfully forked the *repository*. 
+## Submitting changes
+ 1. Navigate to the root of your clone
+ 2. Commit your changes either via GUI or using command-line
+   * e.g.: `git add Resources/Locales/de/openspades.po`, `git commit -m "Add Klingon language"`, `git push`
+ 3. Go to your fork inside the GitHub website
+ 4. Submit a pull request
+ 5. Wait for it to be approved
 
-**Note:** You can delete the fork later, after you're finished with the translations.
+## Missing information (404: Not found)
+This page has a bit of missing information that needs to be added someday, however, those are not crucial.
+ * `lang.json`
+ * `update-pot.sh`
 
-# Cloning your fork
-If you don't have it yet, [install git](https://git-scm.com/downloads).
-
-Then, clone your fork at a directory of your choice. 
-> `git clone https://github.com/*yourUsername*/openspades.git`
-
-# Finding the `.pot`
-Now that you cloned the repository into your computer:
- 1. Navigate to the cloned repository folder
- 2. Go to `Resources/Locales/Pot/`
- 3. There you'll find the `openspades.pot` file :smile: 
-
-# Translating
-Create a new directory inside `Resources/Locales/` with you language code. (e.g. `en`, `pt_BR`)
-
- * If you are using [Poedit](http://www.poedit.net/index.php)
-  * Open the `.pot` file with Poedit
-  * Save the generated `.po` in the newly created directory. (e.g. `en`, `pt_BR`)
-  * Edit the file anytime you want and submit the translation when finished.
- * If you are using a common text editor (e.g. Notepad++, Geany, Gedit, Vim, Emacs)
-  * Copy the `.pot` file to your newly created directory (e.g. `en`, `pt_BR`)
-  * Change the extension from `.pot` to `.po`
-  * Edit the file anytime you want and submit the translation when finished.
-
-# Uploading the changes to your fork
- * Add the changed file
-
-> `git add Resources/Locales/*LANGUAGE*/openspades.po`
-
- * Commit
-
-> `git commit -m "Add Klingon language"`
-
- * 3. Upload to your fork
-
-> `git push`
-
-# Submitting a pull request
-If you haven't, please read [Forking tutorial](https://guides.github.com/activities/forking/)
- 1. Navigate to your forked repository inside GitHub.
- 2. GitHub will say you can submit a pull request
- 3. Submit the pull request
- 4. Wait for it to be approved
- 5. After the pull request is approved, you can delete the forked repository if you wish.
-
-That's it :+1: 
-
-**Note:** (update-pot.sh still has to be explained)
+### See also:
+ * [[Localization]]
+ * [[Global Resource Directory]]
