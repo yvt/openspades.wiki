@@ -3,7 +3,7 @@ Starting from 0.1.0, OpenSpades got a language selection GUI inside the [[Startu
 
 To change OpenSpades language via graphical interface, it's necessary to [enable the Startup Window] if it hasn't been already, and then go to _"General"_ tab and select the language from there.
 
-It's also possible to change the language by setting `core_locale` [manually].
+It's also possible to change the language by setting `core_locale` [manually](https://github.com/yvt/openspades/wiki/Config-Variables#how-to-update-config-variables).
 
 ## Available locales
 These are the locales available for OpenSpades:
