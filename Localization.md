@@ -6,16 +6,17 @@ To change OpenSpades language via graphical interface, it's necessary to [enable
 It's also possible to change the language by setting `core_locale` [manually].
 
 ## Available locales
-These are the locales available for 0.1.0:
+These are the locales available for OpenSpades:
 
-| Identifier | Locale                 |
-| ---------- | ---------------------- |
-| **de**     | German                 |
-| **ja**     | Japanese               |
-| **ko**     | Korean                 |
-| **pl_pl**  | Polish (from Poland)   |
-| **pt_br**  | Portuguese (Brazilian) |
-| **ru**     | Russian                |
+| Identifier | Locale                 | Since Version |
+| ---------- | ---------------------- | ------------- |
+| **de**     | German                 | ???           |
+| **ja**     | Japanese               | ???           |
+| **ko**     | Korean                 | ???           |
+| **pl_pl**  | Polish (from Poland)   | ???           |
+| **pt_br**  | Portuguese (Brazilian) | 0.1.0         |
+| **ru**     | Russian                | ???           |
+| **nl**     | Ducth                  | 0.1.1         |
 
 ## Extra information
 Setting an invalid locale to `core_locale` or leaving it blank will make OpenSpades default to english language.
