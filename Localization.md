@@ -16,7 +16,7 @@ These are the locales available for OpenSpades:
 | **pl_pl**  | Polish (from Poland)   | ???           |
 | **pt_br**  | Portuguese (Brazilian) | 0.1.0         |
 | **ru**     | Russian                | ???           |
-| **nl**     | Ducth                  | 0.1.1         |
+| **nl**     | Dutch                  | 0.1.1         |
 
 ## Extra information
 Setting an invalid locale to `core_locale` or leaving it blank will make OpenSpades default to english language.
