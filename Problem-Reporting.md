@@ -20,4 +20,4 @@ Common relevant information include:
  * In case  its a *renderer* related issue, your graphics card.
  * And if your OpenSpades crashed, the [[Crash Dump]] of it.
 
-Suggestions on how to solve the problem are also very welcome or why you think it's happening might be very helpful.
+Suggestions on how to solve the problem or why you think the problem is happening might be very helpful.
