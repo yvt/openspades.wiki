@@ -13,13 +13,13 @@ These are the locales available for OpenSpades:
 | **es_es**  | Spanish                | 0.1.1         |
 | **de**     | German                 | *0.0.12b*     |
 | **fr_fr**  | French (from France)   | 0.1.1         |
-| **ja**     | Japanese               | *0.0.12b*     |
+| **ja**     | Japanese               | *0.0.11*     |
 | **ko**     | Korean                 | *0.0.12b*     |
 | **nl**     | Dutch                  | 0.1.1         |
 | **pt_br**  | Portuguese (Brazilian) | 0.1.0         |
 | **pl_pl**  | Polish (from Poland)   | 0.1.0         |
 | **pt_pt**  | Portuguese (Portugal)  | 0.1.0         |
-| **ru**     | Russian                | *0.0.12b*     |
+| **ru**     | Russian                | *0.0.11*     |
 
 ## Extra information
 Setting an invalid locale to `core_locale` or leaving it blank will make OpenSpades default to english language.
