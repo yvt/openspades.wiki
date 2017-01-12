@@ -10,6 +10,7 @@ These are the locales available for OpenSpades:
 
 | Identifier | Locale                 | Since Version |
 | ---------- | ---------------------- | ------------- |
+| **es_es**  | Spanish                | 0.1.1         |
 | **de**     | German                 | *0.0.12b*     |
 | **fr_fr**  | French (from France)   | 0.1.1         |
 | **ja**     | Japanese               | *0.0.12b*     |
