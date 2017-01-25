@@ -112,10 +112,11 @@ The format of **Payload** differs from one property to another. **Property ID** 
 
 - `0`: Application Name and Version
 - `1`: User Locale
+- `2`: Client Feature Flags 1
 
 Property IDs contained in a *Version Send* must match those in the corresponding *Version Get* packet. If the client does not support a specified property ID, an empty payload will be returned (and therefore **Payload Length** will be zero).
 
-### Version Info Payload `0`: Application Name and Version
+### Version Info Payload `0`: Application Name and Version (since 0.1.*TBD*)
 
     +--------------------+
     |  Major version (8) |
@@ -129,9 +130,23 @@ Property IDs contained in a *Version Send* must match those in the corresponding
 
 TODO
 
-### Version Info Payload `1`: User Locale
+### Version Info Payload `1`: User Locale (since 0.1.*TBD*)
 
 TODO
+
+### Version Info Payload `2`: Client Feature Flags 1 (since 0.1.*TBD*)
+
+    +--------------+----------------------+
+    | Reserved (7) | Supports Unicode (1) |
+    +--------------+----------------------+
+    |             Reserved (8)            |
+    +-------------------------------------+
+    |             Reserved (8)            |
+    +-------------------------------------+
+    |             Reserved (8)            |
+    +-------------------------------------+
+
+**Supports Unicode** is a flag indicating whether the client supports sending/receiving UTF-8 encoded strings (see Type: ChatMessageString). (`0`=not supported, `1`=supported) OpenSpades returns `1` for this unless the Unicode support disabled by a user.
 
 ### Type: ChatMessageString
 
