@@ -40,9 +40,9 @@ Source: [here](https://github.com/yvt/openspades/issues/454)
 There is a [historical config. variables list](https://sites.google.com/a/yvt.jp/openspades/manual) with much more complete information than this one has currently, if you're looking for a reliable source, try it first.
 
 ## Variable list (0.1.1)
-This is the variable list for 0.1.1: (although a bit outdated)
+(Last update: 2017-01-26)
+
  * [cg_Minimap_Player_Color](#cg_minimap_player_color)
- * [cg_Minimap_Player_Icon](#cg_minimap_player_icon)
  * cg_alerts
  * cg_animations
  * cg_autoFocusSpeed
@@ -55,6 +55,7 @@ This is the variable list for 0.1.1: (although a bit outdated)
  * cg_debugHitTest
  * cg_depthOfFieldAmount
  * cg_ejectBrass
+ * cg_environmentalAudio
  * cg_fov
  * cg_hideHud
  * cg_hitIndicator
@@ -91,6 +92,8 @@ This is the variable list for 0.1.1: (although a bit outdated)
  * cg_killfeedHeight
  * cg_lastQuickConnectHost
  * cg_manualFocus
+ * cg_minimapPlayerColor
+ * cg_minimapPlayerIcon
  * cg_minimapSize
  * cg_mouseExpPower
  * cg_mouseSensitivity
@@ -106,6 +109,7 @@ This is the variable list for 0.1.1: (although a bit outdated)
  * cg_serverAlert
  * cg_serverlistSort
  * cg_shake
+ * cg_smp
  * cg_stats
  * cg_switchToolByWheel
  * cg_thirdperson
@@ -117,18 +121,23 @@ This is the variable list for 0.1.1: (although a bit outdated)
  * core_jpegQuality
  * core_locale
  * core_numDispatchQueueThreads
- * core_win32BeginPeriod
  * r_allowSoftwareRendering
  * r_blitFramebuffer
  * r_bloom
  * r_cameraBlur
- * r_colorBits
  * r_colorCorrection
  * r_corpseLineCollision
  * r_debugTiming
- * r_depthBits
+ * r_debugTimingAverage
+ * r_debugTimingFillGap
+ * r_debugTimingFlush
+ * r_debugTimingGPUTime
+ * r_debugTimingOutputBarScale
+ * r_debugTimingOutputLog
+ * r_debugTimingOutputScreen
  * r_depthOfField
  * r_depthOfFieldMaxCoc
+ * r_depthPrepass
  * r_dlights
  * r_exposureValue
  * r_fogShadow
@@ -156,6 +165,7 @@ This is the variable list for 0.1.1: (although a bit outdated)
  * r_sparseShadowMaps
  * r_srgb
  * r_srgb2D
+ * r_ssao
  * r_swNumThreads
  * r_swStatistics
  * r_swUndersampling
@@ -173,7 +183,6 @@ This is the variable list for 0.1.1: (although a bit outdated)
  * s_ysrDebug
  * s_ysrDriver
  * s_ysrNumThreads
-
 
 **Note:** Information below might be outdated, incomplete or incorrect.
 
@@ -196,27 +205,14 @@ Related pull request: [#339](https://github.com/yvt/openspades/pull/339)
 
 -----
 
-#### `cg_Minimap_Player_Icon`
-If enabled, other players weapons can be seem by 3 different icons in the *minimap*
-
-Possible values:
- * Disabled: `0`
- * Enabled: `1`
-
-Default value is **unknown**.
-
-Related pull request: [#339](https://github.com/yvt/openspades/pull/339)
-
------
-
-### `cg_centerMessage`
+#### `cg_centerMessage`
 Currently, it is unknown what exactly it does.
 
 Default value is `2`.
 
 -----
 
-### `cg_manualFocus` (0.1.0 and later)
+#### `cg_manualFocus` (0.1.0 and later)
 Enables the realistic depth of field mode. Not suitable for the normal gameplay.
 
 The default operation of this mode is autofocus. The focus can be controlled via mouse wheel. Press the mouse wheel to turn it back to autofocus.
@@ -244,53 +240,60 @@ Default value is `auto`.
 
 -----
 
-### `r_blitFramebuffer`
+#### `r_blitFramebuffer`
 Uses `GL_EXT_framebuffer_blit` for possibly faster post-processing.
 
 -----
 
-### `r_colorBits`
+#### `r_colorBits`
 Not implemented
 
 -----
 
-### `r_corpseLineCollision`
+#### `r_corpseLineCollision`
 Enables more accurate ragdoll physics sacrificing some CPU time.
 
 -----
-### `r_debugTiming`
+
+#### `r_debugTiming`
 (stub)
 
 -----
-### `r_depthPrepass`
 
+#### `r_depthPrepass`
 Enables depth prepass. Reduces overdraw at cost of draw calls. 
 
-### `r_hdrAutoExposure`
+-----
 
+#### `r_hdrAutoExposure`
 (stub)
 
-### `r_hdrGamma`
+-----
 
+#### `r_hdrGamma`
 (stub)
 
-### `r_highPrec`
+-----
 
+#### `r_highPrec`
 - `0`: 24-bit color framebuffers are used as render targets.
 - `1` (default): 30-bit color framebuffers are used as render targets for smoother gradients. Not supported by some older video cards. 
 
 Ignored if `r_hdr` is not zero, in which case 48-bit FP color framebuffers are always used.
 
-### `r_ignoreGLErrors`
+-----
 
+#### `r_ignoreGLErrors`
 Skips OpenGL error detection. Setting this to `1` may improve performance.
 
-### `r_radiosity`
+-----
 
+#### `r_radiosity`
 - `0`: Cheap ambient lighting.
 - `1`: Enables global illumination (environmental lighting). Requires more than 256MB of VRAM.
 - `2`: Enables global illumination with extra precision. Requires more than 512MB of VRAM.
 
-### `r_shadowMapSize`
+-----
 
+#### `r_shadowMapSize`
 Specifies the size of shadow maps. Must be a power of two.
