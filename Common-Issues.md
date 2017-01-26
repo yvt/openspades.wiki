@@ -20,6 +20,12 @@ This usually happens if you have too many programs open or your system has insuf
 
 Moving `font-unifont.pak` out of the `Resource` folder (or simply deleting it) might solve this problem, but some special characters will be no longer visible after doing that.
 
+Incorrect behavior
+-----
+
+### Some keys don't work in-game (Linux)
+If some of your keys don't work in-game, please close OpenSpades and relaunch it with the *English (US)* keyboard layout.
+
 Graphics
 -----
 
