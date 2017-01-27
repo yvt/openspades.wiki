@@ -100,9 +100,9 @@ Enhanced variant: (since 0.1.*TBD*)
 
 **Chunks** is a sequence of one or more *chunks*. The structure of each chunk is shown below:
 
-    +--------------------+
-    |  Property ID (8)   |
-    +--------------------++
+    +---------------------+
+    |  Property ID (8)    |
+    +---------------------+
     |  Payload Length (8) |
     +---------------------+------+
     |  Payload ...               |
@@ -128,25 +128,29 @@ Property IDs contained in a *Version Send* must match those in the corresponding
     |  Application Name ... |
     +-----------------------+
 
-TODO
+**Application Name** is an ASCII-encoded string containing the product name of the game client. This will be `OpenSpades` in the case of the OpenSpades client.
 
 ### Version Info Payload `1`: User Locale (since 0.1.*TBD*)
 
-TODO
+    +-------------+
+    |  Locale...  |
+    +-------------+
+
+**Locale** is an ASCII-encoded string containing a locale identifier defined by ISO 15897, but not including an encoding nor locale variant modifier, thus it follows this format: `[language[_territory]]`. Examples include `ja_JP` and `en_US`.
 
 ### Version Info Payload `2`: Client Feature Flags 1 (since 0.1.*TBD*)
 
-    +--------------+----------------------+
-    | Reserved (7) | Supports Unicode (1) |
-    +--------------+----------------------+
-    |             Reserved (8)            |
-    +-------------------------------------+
-    |             Reserved (8)            |
-    +-------------------------------------+
-    |             Reserved (8)            |
-    +-------------------------------------+
+    +--------------+----+
+    | Reserved (7) | SU |
+    +-------------------+
+    |   Reserved (8)    |
+    +-------------------+
+    |   Reserved (8)    |
+    +-------------------+
+    |   Reserved (8)    |
+    +-------------------+
 
-**Supports Unicode** is a flag indicating whether the client supports sending/receiving UTF-8 encoded strings (see Type: ChatMessageString). (`0`=not supported, `1`=supported) OpenSpades returns `1` for this unless the Unicode support disabled by a user.
+**SU** (Supports Unicode) is a flag indicating whether the client supports sending/receiving UTF-8 encoded strings (see Type: ChatMessageString). (`0`=not supported, `1`=supported) OpenSpades returns `1` for this unless the Unicode support disabled by a user.
 
 ### Type: ChatMessageString
 
