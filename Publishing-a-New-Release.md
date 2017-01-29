@@ -1,5 +1,5 @@
 
-1. Replace each version number in `CMakeLists.txt`, `OpenSpades.h`, and `XSpades/XSpades-Info.plist` with the new one.
+1. Replace each version number in `CMakeLists.txt`, `OpenSpades.h`, `Resources/PackageInfo.json`, `XSpades/PackageInfo.json`, and `XSpades/XSpades-Info.plist` with the new one.
 2. Create a new git commit with the following commit message: "Bump version to x.y.z" (x.y.z is the version you want to publish)
 
 ### Making a Windows binary package
@@ -19,6 +19,10 @@
 1. Follow the building steps as written in `README.md`. Build the project with the *Release* build configuration.
 2. Copy `COPYING-*` from the previous release of OpenSpades to the same directory as the built application bundle (`OpenSpades.app`) is located.
 3. Zip `OpenSpades.app` and `COPYING-*` and rename it to `OpenSpades-x.y.z-OSX.zip`.
+
+### After publishing a new release
+
+Register a new version to [openspades.yvt.jp/api/version.json](https://github.com/yvt/openspades/blob/gh-pages/api/version.json).
 
 ### References
 
