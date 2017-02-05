@@ -1,3 +1,5 @@
+**EDIT:** OpenSpades now uses a translation platform named **Crowdin** Please visit [this page](https://crowdin.com/project/openspades) to get started.
+
 ## Requirements
 Before getting started with translation, it's recommended to install a `.po` file editor (e.g. [Poedit](http://www.poedit.net/index.php)). This helps you write a translation file in the correct syntax and make it easier to see what is not yet translated and what is already translated.
 
