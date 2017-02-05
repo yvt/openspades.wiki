@@ -1,6 +1,6 @@
 ---
 
-**EDIT:** OpenSpades now uses a translation platform named **Crowdin** Please visit [this page](https://crowdin.com/project/openspades) to get started.
+**EDIT:** OpenSpades now uses a translation platform named **Crowdin**. Please visit [this page](https://crowdin.com/project/openspades) to get started.
 
 ----
 
