@@ -17,7 +17,7 @@ C2S variant:
     |  Text ...                  |
     +----------------------------+
 
-**Text** is a string of the type *ChatMessageString*.
+**Text** is a string of the type *StringEx*.
 
 There are no further differences from the original protocol.
 
@@ -31,7 +31,7 @@ S2C variant:
     |  Text ...                  |
     +----------------------------+
 
-**Text** is a string of the type *ChatMessageString*.
+**Text** is a string of the type *StringEx*.
 
 If **Message Type** is `2` and **Text** starts with `N% `, `!% `, or `%% `, then it will be handled specially by the OpenSpades client. This behavior can be disabled by the user by setting `cg_serverAlert` to `0`.
 
@@ -136,7 +136,7 @@ Property IDs contained in a *Version Send* must match those in the corresponding
     |  Locale...  |
     +-------------+
 
-**Locale** is an ASCII-encoded string containing a locale identifier defined by ISO 15897, but not including an encoding nor locale variant modifier, thus it follows this format: `[language[_territory]]`. Examples include `ja_JP` and `en_US`.
+**Locale** is an ASCII-encoded string containing a locale identifier defined by ISO 15897, but not including an encoding nor locale variant modifier, thus it follows this format: `[language[_territory]]`. Examples include `ja_JP`, `en`, and `en_us`.
 
 ### Version Info Payload `2`: Client Feature Flags 1 (since 0.1.*TBD*)
 
@@ -150,9 +150,9 @@ Property IDs contained in a *Version Send* must match those in the corresponding
     |   Reserved (8)    |
     +-------------------+
 
-**SU** (Supports Unicode) is a flag indicating whether the client supports sending/receiving UTF-8 encoded strings (see Type: ChatMessageString). (`0`=not supported, `1`=supported) OpenSpades returns `1` for this unless the Unicode support disabled by a user.
+**SU** (Supports Unicode) is a flag indicating whether the client supports sending/receiving UTF-8 encoded strings (see Type: StringEx). (`0`=not supported, `1`=supported) OpenSpades returns `1` for this unless the Unicode support disabled by a user.
 
-### Type: ChatMessageString
+### Type: StringEx
 
 In the original client (AoS 0.75β) the chat text was encoded using CP437 ([code page 437](https://en.wikipedia.org/wiki/Code_page_437)). OpenSpades extends this by supporting [UTF-8](https://en.wikipedia.org/wiki/UTF-8).
 
