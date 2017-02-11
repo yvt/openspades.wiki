@@ -58,7 +58,7 @@ Simple variant:
 
 The OpenSpades client will send back a *Version Send* of simple variant upon receiving this packet.
 
-Enhanced variant: (since 0.1.*TBD*)
+Enhanced variant: (since 0.1.1)
 
     +-----------------------+
     |  Property IDs (8) ... |
@@ -90,7 +90,7 @@ Contains the version number of the currently running OpenSpades client software.
 
 Example: OpenSpades 0.1.0 running on macOS would send the byte sequence `6f 00 01 00 4d 61 63 20 4f 53 20 58` (excluding the packet type byte).
 
-Enhanced variant: (since 0.1.*TBD*)
+Enhanced variant: (since 0.1.1)
 
     +--------------------+
     |  Magic? 'x' (8)    |
@@ -116,7 +116,7 @@ The format of **Payload** differs from one property to another. **Property ID** 
 
 Property IDs contained in a *Version Send* must match those in the corresponding *Version Get* packet. If the client does not support a specified property ID, an empty payload will be returned (and therefore **Payload Length** will be zero).
 
-### Version Info Payload `0`: Application Name and Version (since 0.1.*TBD*)
+### Version Info Payload `0`: Application Name and Version (since 0.1.1)
 
     +--------------------+
     |  Major version (8) |
@@ -130,7 +130,7 @@ Property IDs contained in a *Version Send* must match those in the corresponding
 
 **Application Name** is an ASCII-encoded string containing the product name of the game client. This will be `OpenSpades` in the case of the OpenSpades client.
 
-### Version Info Payload `1`: User Locale (since 0.1.*TBD*)
+### Version Info Payload `1`: User Locale (since 0.1.1)
 
     +-------------+
     |  Locale...  |
@@ -138,7 +138,7 @@ Property IDs contained in a *Version Send* must match those in the corresponding
 
 **Locale** is an ASCII-encoded string containing a locale identifier defined by ISO 15897, but not including an encoding nor locale variant modifier, thus it follows this format: `[language[_territory]]`. Examples include `ja_JP`, `en`, and `en_us`.
 
-### Version Info Payload `2`: Client Feature Flags 1 (since 0.1.*TBD*)
+### Version Info Payload `2`: Client Feature Flags 1 (since 0.1.1)
 
     +--------------+----+
     | Reserved (7) | SU |
