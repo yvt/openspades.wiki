@@ -146,7 +146,7 @@ Property IDs contained in a *Version Send* must match those in the corresponding
     |  Locale...  |
     +-------------+
 
-**Locale** is an ASCII-encoded string containing a locale identifier defined by ISO 15897, but not including an encoding nor locale variant modifier, thus it follows this format: `[language[_territory]]`. Examples include `ja_jp`, `en`, and `en_us`.
+**Locale** is an ASCII-encoded string containing a locale identifier defined by ISO 15897, but not including an encoding nor locale variant modifier, thus it follows this format: `[language[_territory]]`. Examples include `ja_JP`, `en`, and `en_us`.
 
 ### Version Info Payload `2`: Client Feature Flags 1 (since 0.1.1)
 
