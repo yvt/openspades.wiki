@@ -1,3 +1,11 @@
+Since 0.1.1
+-----------
+
+OpenSpades 0.1.1 comes with a much improved CPU/GPU time profiler which can be enabled by toggling `r_debugTiming` to `1`.
+
+0.0.6-0.1.0
+-----------
+
 OpenSpades 0.0.6 has an integrated profile mechanism to find a bottleneck of the graphics render pipeline (that is, to find what makes OpenSpades run slowly).
 Profile output looks like:
 
