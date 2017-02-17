@@ -39,12 +39,11 @@ Profile output looks like:
 	    Lens Flare - 0.052ms (0.011ms w/o glFinish)
 	  Copying to WM-given Framebuffer - 2.231ms (0.630ms w/o glFinish)
 
-How to enable it?
------------------
+### How to enable it?
+
 Set `r_debugTiming` to `1`. Remember to set it to `0` when you no longer need it.
 
-How is it measured?
--------------------
+### How is it measured?
 
 1. glFinish
 2. Record the current time to A
