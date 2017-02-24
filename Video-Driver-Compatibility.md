@@ -4,13 +4,13 @@ All issues listed here were reported by Windows users unless otherwise noted.
 - Mobility Radeon HD 3470 - Some 2D elements are not rendered ([#579](https://github.com/yvt/openspades/issues/579))
 - Mobility Radeon HD 3650 - Some 2D elements are not rendered ([#113](https://github.com/yvt/openspades/issues/113))
 - Mobility Radeon HD 4100 - Some 2D elements are not rendered ([#113](https://github.com/yvt/openspades/issues/113))
-- **Mac** GeForce 6?0M GTX ― `r_occlusionQuery` instability ([#106](https://github.com/yvt/openspades/issues/106))
+- [**Mac**] GeForce 6?0M GTX ― `r_occlusionQuery` instability ([#106](https://github.com/yvt/openspades/issues/106))
 - Radeon HD 7850 ― `r_occlusionQuery` instability ([#106](https://github.com/yvt/openspades/issues/106))
-- **Linux** HD Graphics ???? (Haswell) - X session locks up ([#325](https://github.com/yvt/openspades/issues/325))
+- [**Linux**] HD Graphics ???? (Haswell) - X session locks up ([#325](https://github.com/yvt/openspades/issues/325))
 
 Fixed Issues
 ------------
 
-- **Mac** Radeon M295X - Particles below the water surface can be seen through ([#541](https://github.com/yvt/openspades/issues/541)), fixed in [put version here]
-- **Windows, Mac** Intel HD Graphics 4000 - Graphics Issue with Post Filter "Low" ([#114](https://github.com/yvt/openspades/issues/114)), fixed in [put version here]
+- [**Mac**] Radeon M295X - Particles below the water surface can be seen through ([#541](https://github.com/yvt/openspades/issues/541)), fixed in [put version here]
+- [**Windows, Mac**] Intel HD Graphics 4000 - Graphics Issue with Post Filter "Low" ([#114](https://github.com/yvt/openspades/issues/114)), fixed in [put version here]
   - Turned out to be caused by an incorrect usage of OpenGL API.
