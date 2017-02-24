@@ -44,6 +44,7 @@ This wiki contains latest information about 0.1.0+ and some historical informati
 
 ## Technical Resources
  * [[Techniques]]
+ * [[Video Driver Compatibility]]
 
 ## OpenSpades history
  * [[OpenSpades changelog]]
