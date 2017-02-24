@@ -2,11 +2,11 @@
 All issues listed here were reported by Windows users unless otherwise noted.
 
 - Mobility Radeon HD 3470 - Some 2D elements are not rendered ([#579](https://github.com/yvt/openspades/issues/579))
-- Mobility Radeon HD 3650 - Some 2D elements are not rendered ([#113](https://github.com/yvt/openspades/issues/113))
-- Mobility Radeon HD 4100 - Some 2D elements are not rendered ([#113](https://github.com/yvt/openspades/issues/113))
-- [**Mac**] GeForce 6?0M GTX ― `r_occlusionQuery` instability ([#106](https://github.com/yvt/openspades/issues/106))
-- Radeon HD 7850 ― `r_occlusionQuery` instability ([#106](https://github.com/yvt/openspades/issues/106))
-- [**Linux**] HD Graphics ???? (Haswell) - X session locks up ([#325](https://github.com/yvt/openspades/issues/325))
+- Mobility Radeon HD 3650 - Some 2D elements are not rendered ([#113](https://github.com/yvt/openspades/issues/113)) (seen in 0.0.10)
+- Mobility Radeon HD 4100 - Some 2D elements are not rendered ([#113](https://github.com/yvt/openspades/issues/113)) (seen in 0.0.10)
+- [**Mac**] GeForce 6?0M GTX ― `r_occlusionQuery` instability ([#106](https://github.com/yvt/openspades/issues/106)) (seen in 0.0.?)
+- Radeon HD 7850 ― `r_occlusionQuery` instability ([#106](https://github.com/yvt/openspades/issues/106)) (seen in 0.0.?)
+- [**Linux**] HD Graphics ???? (Haswell) - X session locks up ([#325](https://github.com/yvt/openspades/issues/325)) (seen in 0.0.?)
 
 Fixed Issues
 ------------
