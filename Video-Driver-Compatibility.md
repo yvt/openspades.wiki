@@ -11,6 +11,8 @@ All issues listed here were reported by Windows users unless otherwise noted.
 Fixed Issues
 ------------
 
+- Radeon HD 7850 - Water colour varies depending on the camera direction ([#116](https://github.com/yvt/openspades/issues/116))
+    - Obviously caused by a bug in the video driver's shader compiler
 - [**Mac**] Radeon M295X - Particles below the water surface can be seen through ([#541](https://github.com/yvt/openspades/issues/541)), fixed in [put version here]
 - [**Windows, Mac**] Intel HD Graphics 4000 - Graphics Issue with Post Filter "Low" ([#114](https://github.com/yvt/openspades/issues/114)), fixed in [put version here]
   - Turned out to be caused by an incorrect usage of OpenGL API.
