@@ -1,4 +1,5 @@
 
+- Mobility Radeon HD 3470 - Some 2D elements are not rendered (#579)
 - Mobility Radeon HD 3650 - Some 2D elements are not rendered (#113)
 - Mobility Radeon HD 4100 - Some 2D elements are not rendered (#113)
 - GeForce 6?0M GTX ― `r_occlusionQuery` instability (#106)
