@@ -17,5 +17,7 @@ Fixed Issues
 - [**Mac**] Radeon M295X - Particles below the water surface can be seen through ([#541](https://github.com/yvt/openspades/issues/541)), fixed in [put version here]
     - Caused by reading a depth buffer that is bound to the current framebuffer (depth write is disabled though).
     - Solved by using another framebuffer with the same color attachment but without the depth buffer.
+- Intel HD Graphics (1st Gen?) - Application crash ([#398](https://github.com/yvt/openspades/issues/398)), fixed in [put version here]
+    - Some old video drivers don't support `glGetStringi` but OpenSpades still tried to use it, leading to crash.
 - [**Windows, Mac**] Intel HD Graphics 4000 - Graphics Issue with Post Filter "Low" ([#114](https://github.com/yvt/openspades/issues/114)), fixed in [put version here]
     - The alpha channel was messed up
