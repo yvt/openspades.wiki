@@ -31,6 +31,8 @@ The following example shows a `PackageInfo.json` without an update channel infor
 }
 ```
 
+In this case, a message like "automatic update check is unavailable" will be shown to users.
+
 Version
 -------
 
