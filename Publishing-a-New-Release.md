@@ -25,7 +25,7 @@
 ### After publishing a new release
 
 1. Register a new version to [openspades.yvt.jp/api/version.json](https://github.com/yvt/openspades/blob/gh-pages/api/version.json).
-2. Replace version numbers in `Resources/PackageInfo.json`, `XSpades/PackageInfo.json` with `[y, y, y, 0]` and `"pre-y.y.y"` and create a new git commit with some message. (TODO: what message?)
+2. Replace version numbers in `Resources/PackageInfo.json`, `XSpades/PackageInfo.json` with `[y, y, y, 0]` and `"pre-y.y.y"` (y.y.y is the next version with the revision number incremented) and create a new git commit with some message. (TODO: what message?)
 
 ### References
 
