@@ -1,6 +1,6 @@
-`PackageInfo.json` includes some information about OpenSpades package (not just a program!) and is used during automatic update check.
+`PackageInfo.json` includes some information about OpenSpades package (not just a program!) and is used during automatic update check introduced in 0.1.1.
 
-This file is mandatory and OpenSpades fails to launch without one
+This file is mandatory since 0.1.1 and OpenSpades fails to launch without one
 
 Example
 -------
