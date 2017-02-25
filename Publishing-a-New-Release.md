@@ -5,7 +5,7 @@
 
 ### Making a Windows binary package
 
-1. Follow the building steps as written in `README.md`. Before building the generated solution, change the build configuration to *RelWithDebugInfo*, and open the property dialog of the project *OpenSpades*, go to *Configuration Properties → General*, and change *Platform Toolset* to *Visual Studio 20xx - Windows XP (v1xx_xp)*. FIXME: changing platform toolset causes compilation fail, so maybe you shouldn't do it
+1. Follow the building steps as written in `README.md`. Before building the generated solution, change the build configuration to *RelWithDebugInfo*, and open the property dialog of the project *OpenSpades*, go to *Configuration Properties → General*, and change *Platform Toolset* to *Visual Studio 20xx - Windows XP (v1xx_xp)*. FIXME: changing platform toolset causes compilation to fail, so maybe you shouldn't do it
 2. Create a directory named `OpenSpades-x.y.z-Windows` and copy following files to it.
     * `openspades.exe` and `Resources` from the build directory. `openspades.exe` should be renamed to `OpenSpades.exe`.
     * All `*.dll` files from `Sources/Externals/lib`.
