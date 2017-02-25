@@ -31,6 +31,7 @@ This wiki contains latest information about 0.1.0+ and some historical informati
 
 ## For Developers
  * [[Building]] - How to build openspades
+ * [[PackageInfo.json]]
  * [[Network Protocols]] - Protocols unique to OpenSpades
  * [[Master Server List]] - Information about the master list
  * [[Quick Intro]] - A quick intro inside OpenSpades code
