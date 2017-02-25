@@ -1,5 +1,6 @@
 
 1. Replace each version number in `CMakeLists.txt`, `OpenSpades.h`, `Resources/PackageInfo.json`, `XSpades/PackageInfo.json`, and `XSpades/XSpades-Info.plist` with the new one.
+   Version numbers in `Resources/PackageInfo.json`, `XSpades/PackageInfo.json` must look like `[x, x, x, 4]` for a stable release.
 2. Create a new git commit with the following commit message: "Bump version to x.y.z" (x.y.z is the version you want to publish)
 
 ### Making a Windows binary package
@@ -23,7 +24,8 @@
 
 ### After publishing a new release
 
-Register a new version to [openspades.yvt.jp/api/version.json](https://github.com/yvt/openspades/blob/gh-pages/api/version.json).
+1. Register a new version to [openspades.yvt.jp/api/version.json](https://github.com/yvt/openspades/blob/gh-pages/api/version.json).
+2. Replace version numbers in `Resources/PackageInfo.json`, `XSpades/PackageInfo.json` with `[y, y, y, 0]` and `"pre-y.y.y"` and create a new git commit with some message. (TODO: what message?)
 
 ### References
 
