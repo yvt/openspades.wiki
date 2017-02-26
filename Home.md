@@ -8,7 +8,7 @@ This wiki contains latest information about 0.1.0+ and some historical informati
  * [[Frequently Asked Questions]] - Self-explanatory
  * [[How to Ask Questions]] - Read this, in case you still have doubts on anything
 
-**Note:** This wiki can be edited by anyone, you can add information or improve it if you wish.
+**Note:** If you think something is wrong or missing, you can ask for it to be added in the wiki using our [Issue Tracker](https://github.com/yvt/openspades/issues)
 
 ## External Links
  * ~~[OpenSpades thread](http://buildandshoot.com/viewforum.php?f=57) on Build and Shoot forums~~ **(currently offline)**
