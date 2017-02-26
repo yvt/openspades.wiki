@@ -10,7 +10,8 @@ Gameplay (things that could be considered cheating)
 --------------------------------------------------
 
 * Showing others' (especially the other team members') weapons in the scoreboard
-
+* Reducing weapon spreads (As of the version 0.1.1 OpenSpades' spread/recoil pattern is mostly identical to that of that of the original client.)
+* Rendering cartoon-like outlines around objects.
 
 Protocol Restrictions (.75/.76β Compatible Mode)
 ---------------------
