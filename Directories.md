@@ -12,6 +12,10 @@ These are the locations for each operating system:
 
 This directory is guaranteed to be owned and writable by a user.
 
+### "Portable" mode (since 0.1.1c, Windows only)
+
+"Portable" mode is enabled only if a directory named `UserResources` exists in the directory where `OpenSpades.exe` is located, in which case the `UserResources` will be the default user resource directory. 
+
 ## Global Resource Directory
 The [[Global Resource Directory]] contains all external resources that OpenSpades needs.
 
