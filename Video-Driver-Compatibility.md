@@ -8,6 +8,11 @@ All issues listed here were reported by Windows users unless otherwise noted.
 - Radeon HD 7850 ― `r_occlusionQuery` instability ([#106](https://github.com/yvt/openspades/issues/106)) (seen in 0.0.?)
 - [**Linux**] HD Graphics ???? (Haswell) - X session locks up ([#325](https://github.com/yvt/openspades/issues/325)) (seen in 0.0.?)
 
+Minor Issues
+------------
+
+- [**Linux**] HD Graphics 4600 (Haswell) - Artifacts below text ([#605](https://github.com/yvt/openspades/issues/605))
+
 Fixed Issues
 ------------
 
