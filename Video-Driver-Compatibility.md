@@ -11,7 +11,7 @@ All issues listed here were reported by Windows users unless otherwise noted.
 Minor Issues
 ------------
 
-- [**Linux**] HD Graphics 4600 (Haswell) - Artifacts below text ([#605](https://github.com/yvt/openspades/issues/605)) (*needs confirmation*)
+- [**Linux**] HD Graphics 4600 (Haswell) - Artifacts below text ([#605](https://github.com/yvt/openspades/issues/605))
 
 Fixed Issues
 ------------
