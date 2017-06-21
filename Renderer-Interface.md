@@ -146,8 +146,10 @@ Fast mode (`r_swUndersampling`) can be used to boost the performance up by reduc
 * AMD E-450 (Dual Core, Microsoft Visual C++ 2013, Windows 7)
   * 15FPS @ 800x600
 
-SMP Renderer
-------------
+SMP Renderer (obsolete)
+-----------------------
+
+**Obsolete feature:** This was removed in 0.2.0.
 
 When `cg_smp` is set to 1, multi-threaded rendering architecture is enabled. `Client` issues commands to `AsyncRenderer`, and `AsyncRenderer` sends the commands to `IRenderer` in a separate thread.
 
