@@ -26,7 +26,7 @@ This page will show you how to build OpenSpades
  * Download the [latest source code](https://github.com/yvt/openspades/archive/master.zip)
  * Add external sources and dependencies to OpenSpades
    * Navigate to `Sources/Externals/`
-   * Download [the external source code](https://dl.dropboxusercontent.com/u/37804131/openspades/OpenSpades-Externals-Windows-VS2015-3.zip)
+   * Download [the external source code](https://openspadesmedia.yvt.jp/development-packages/OpenSpades-Externals-Windows-VS2015-3.zip)
    * Extract it inside `Sources/Externals`, merging the `lib` and `include` folders
  * Run CMake
    * Open CMake GUI
