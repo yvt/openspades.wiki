@@ -2,9 +2,7 @@
 
 This file is mandatory since 0.1.1 and OpenSpades fails to launch without one
 
-Example
--------
-
+## Example
 `PackageInfo.json` from OpenSpades 0.1.1 source code distribution is shown below.
 
 ```json
@@ -33,18 +31,13 @@ The following example shows a `PackageInfo.json` without an update channel infor
 
 In this case, a message like "automatic update check is unavailable" will be shown to users.
 
-Version
--------
-
+## Version
 `[major, minor, revision, build]`
 
 ### Standard Scheme for Offical Releases
-
 `build = 0` - pre-release version.
 
 `build >= 4` - offical release version.
 
-Known Issues
-------------
-
-- [#582](https://github.com/yvt/openspades/issues/582) Error message displayed when PackageInfo.json is missing is too obsecure
+## Known previous bugs
+ - **0.1.1b**: Error message displayed when `PackageInfo.json` is missing is too obscure ([#582](https://github.com/yvt/openspades/issues/582))
