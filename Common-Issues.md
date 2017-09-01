@@ -1,3 +1,5 @@
+This page lists OpenSpades most common issues.
+
 **Index:**
  * [Errors](#errors):
    * [Unable to open OpenSpades on macOS](#unable-to-open-openspades-on-macos)
