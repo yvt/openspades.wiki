@@ -13,11 +13,8 @@ This page lists OpenSpades most common issues.
  * [Performance](#performance):
    * [Drastic reduction in frame-rate while firing SMG](#drastic-reduction-in-frame-rate-while-firing-smg)
 
-Errors
-----
-
+## Errors
 ### Unable to open OpenSpades on macOS
-
 Due to recent changes in the security system of Mac OS X, you might see the message that says "it can't opened because it is from an unidentified developer" when you try to launch OpenSpades by double clicking the application icon. This can be circumvented by right-clicking the icon, and then clicking "Open".
 
 <img width="439" alt="screen shot 2016-07-14 at 4 44 42 pm" src="https://cloud.githubusercontent.com/assets/5253988/16831944/d337410e-49e2-11e6-94aa-69fd9c6df2c3.png">
@@ -29,42 +26,35 @@ Another option will pop up. Click "Open" to launch OpenSpades.
 ### Bad allocation
 Bad allocation errors occur when OpenSpades is unable to reserve enough memory for itself.
 
-![bad allocation](https://cloud.githubusercontent.com/assets/24988211/21752404/1fabfd9a-d5cf-11e6-99bb-58ff4cd034fc.png)
+![image of bad allocation error on Windows](https://user-images.githubusercontent.com/4926869/29983056-7f8036ea-8f2a-11e7-98ce-b1ff3f34a9a0.png)
 
 This usually happens if you have too many programs open or your system has insufficient memory to load OpenSpades.
 
 Moving `font-unifont.pak` out of the `Resource` folder (or simply deleting it) might solve this problem, but some special characters will be no longer visible after doing that.
 
-Incorrect behavior
------
-
+## Incorrect behavior
 ### Some keys don't work in-game (Linux)
 If some of your keys don't work in-game, please close OpenSpades and relaunch it with the *English (US)* keyboard layout.
 
-Graphics
------
+See also: [#559](https://github.com/yvt/openspades/issues/559)
 
+## Graphics
 ### Screen is off center
 
 This problem might be caused by HiDPI scaling of a modern version of Windows.
 Right click `OpenSpades.exe`, go to `Properties`, and click the `Compatibility` tab, in which you can find the checkbox to disable the HiDPI scaling.
 
-Installation
------
+## Installation
+### `libpng12.so.0: undefined symbol: _png_set_longjmp_fn` 
+Compile SDL2_image with `--disable-png-shared` and the problem should be solved. 
 
-### `libpng12.so.0: undefined symbol: _png_set_longjmp_fn`
+e.g.
+```bash
+./configure --disable-png-shared && make && sudo make install
+```
+See also: [#252](https://github.com/yvt/openspades/issues/252)
 
->Compile SD2L_image with `--disable-png-shared`. 
->Like this:
->```bash
->./configure --disable-png-shared && make && sudo make install
->```
--- #252
-
-Performance
------
-
+## Performance
 ### Drastic reduction in frame-rate while firing SMG
-
-* `/r_cameraBlur 0` or disable Post-Effects → Custom → Camera Blur.
-* Disable "Hit Detection Debugger", which takes screenshot every time you fire a weapon.
+ - `/r_cameraBlur 0` or disable Post-Effects → Custom → Camera Blur.
+ - Disable "Hit Detection Debugger", which takes screenshot every time you fire a weapon.
