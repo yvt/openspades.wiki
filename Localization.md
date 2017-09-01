@@ -25,8 +25,8 @@ These are the locales available for OpenSpades:
 Setting an invalid locale to `core_locale` or leaving it blank will make OpenSpades default to english language.
 
 ## Known previous bugs
- * **0.0.12b**: Setting an invalid `core_locale` will crash OpenSpades (#468)
- * **0.0.12b**: Translations that could be plural always stay in singular form (#469)
+ * **0.0.12b**: Setting an invalid `core_locale` will crash OpenSpades ([#468](https://github.com/yvt/openspades/issues/468))
+ * **0.0.12b**: Translations that could be plural always stay in singular form ([#469](https://github.com/yvt/openspades/issues/469))
 
 ## Historical information
 Prior to 0.1.0, languages could only be changed by manually setting the `core_locale`, making it an obscure feature.
