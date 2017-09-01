@@ -1,3 +1,16 @@
+**Index:**
+ * [Errors](#errors):
+   * [Unable to open OpenSpades on macOS](#unable-to-open-openspades-on-macos)
+   * [Bad allocation](#bad-allocation)
+ * [Incorrect behavior](#incorrect-behavior):
+   * [Some keys don't work in-game (Linux)](#some-keys-don-t-work-in-game-linux)
+ * [Graphics](#graphics):
+   * [Screen is off center](#screen-is-off-center)
+ * [Installation](#installation):
+   * [`libpng12.so.0: undefined symbol: _png_set_longjmp_fn` (Linux)](#libpng12so0-undefined-symbol-_png_set_longjmp_fn)
+ * [Performance](#performance):
+   * [Drastic reduction in frame-rate while firing SMG](#drastic-reduction-in-frame-rate-while-firing-smg)
+
 Errors
 ----
 
