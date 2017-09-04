@@ -39,6 +39,10 @@ If **Message Type** is `2` and **Text** starts with `N% `, `!% `, or `%% `, then
 - `!% `: Displays a "Error" alert accompanied with a sound.
 - `%% `: Displays a "Warning" alert accompanied with a sound.
 
+(Since 0.1.2) If **Message Type** is `2` and **Text** starts with `C% `, then it will be handled specially by the OpenSpades client. This behavior can be disabled by the user by setting `cg_serverAlert` to `0`.
+
+- `C% `: Displays a center-aligned large message.
+
 The following code snippet from buildandsplat.py shows how to send a global alert message in a pyspades script.
 
 ```python
