@@ -43,7 +43,7 @@ If **Message Type** is `2` and **Text** starts with `N% `, `!% `, or `%% `, then
 
 - `C% `: Displays a center-aligned large message.
 
-(Piqueserver)[github.com/piqueserver/piqueserver] 0.1.0+ natively supports sending these messages.
+[Piqueserver](github.com/piqueserver/piqueserver) 0.1.0+ natively supports sending these messages.
 
 ```python
 # assuming self is a connection
