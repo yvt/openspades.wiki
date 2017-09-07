@@ -43,12 +43,28 @@ If **Message Type** is `2` and **Text** starts with `N% `, `!% `, or `%% `, then
 
 - `C% `: Displays a center-aligned large message.
 
-The following code snippet from buildandsplat.py shows how to send a global alert message in a pyspades script.
+(Piqueserver)[github.com/piqueserver/piqueserver] 0.1.0+ natively supports sending these messages.
+
+```python
+# assuming self is a connection
+self.send_chat_notice("Hi!")
+self.send_chat_warning("don't do that")
+self.send_chat_error("I'm sorry")
+self.send_chat_status("You are the last player")
+
+self.protocol.broadcast_chat_notice("Hi everyone")
+self.protocol.broadcast_chat_warning("airstrike incoming", team=target_team)
+self.protocol.broadcast_chat_error("I have no idea why you'd want this")
+self.protocol.broadcast_chat_status("3 Players remaining")
+```
+
+In older servers, scripts need to code snippet from buildandsplat.py shows how to send a global alert message in a pyspades script.
 
 ```python
 def report_stat(self):
     self.send_chat("N% " + self.get_stat_message())
 ```
+
 
 There are no further differences from the original protocol.
 
