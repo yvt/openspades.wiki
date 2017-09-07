@@ -58,7 +58,7 @@ self.protocol.broadcast_chat_error("I have no idea why you'd want this")
 self.protocol.broadcast_chat_status("3 Players remaining")
 ```
 
-In older servers, scripts need to construct these messages and fallbacks manually. This code snippet from buildandsplat.py shows how to send a global alert message in a pyspades script.
+In older servers, scripts need to construct these messages and possible fallbacks manually. This code snippet from buildandsplat.py shows how to send a global alert message in a pyspades script.
 
 ```python
 def report_stat(self):
