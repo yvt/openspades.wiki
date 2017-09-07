@@ -54,13 +54,17 @@ There are no further differences from the original protocol.
 
 ### 33: Version Get [S2C]
 
+*(Until 0.1.1)* There must be an active loaded map for this packet to be accepted by the client. Otherwise, the client would ignore his packet. (See #644)
+
+*(Since 0.1.2)* The restriction mentioned above is relaxed.
+
 *This is a new packet type introduced in OpenSpades.*
 
 Simple variant:
 
     (empty)
 
-The OpenSpades client will send back a *Version Send* of simple variant upon receiving this packet.
+The client will send back a *Version Send* of simple variant upon receiving this packet.
 
 Enhanced variant: (since 0.1.1)
 
@@ -69,6 +73,8 @@ Enhanced variant: (since 0.1.1)
     +-----------------------+
 
 **Property IDs** contains a list of one or more property IDs represented b unsigned 8-bit integers. The OpenSpades client will send back a *Version Send* of enhanced variant upon receiving this packet.
+
+OpenSpades 
 
 ### 34: Version Send [C2S]
 
@@ -130,7 +136,7 @@ The format of **Payload** differs from one property to another. **Property ID** 
 
 Property IDs contained in a *Version Send* must match those in the corresponding *Version Get* packet. If the client does not support a specified property ID, an empty payload will be returned (and therefore **Payload Length** will be zero).
 
-### Version Info Payload `0`: Application Name and Version (since 0.1.1)
+### Version Info Payload `0`: Application Name and Version
 
     +--------------------+
     |  Major version (8) |
@@ -144,7 +150,7 @@ Property IDs contained in a *Version Send* must match those in the corresponding
 
 **Application Name** is an ASCII-encoded string containing the product name of the game client. This will be `OpenSpades` in the case of the OpenSpades client.
 
-### Version Info Payload `1`: User Locale (since 0.1.1)
+### Version Info Payload `1`: User Locale
 
     +-------------+
     |  Locale...  |
@@ -152,7 +158,7 @@ Property IDs contained in a *Version Send* must match those in the corresponding
 
 **Locale** is an ASCII-encoded string containing a locale identifier defined by ISO 15897, but not including an encoding nor locale variant modifier, thus it follows this format: `[language[_territory]]`. Examples include `ja_JP`, `en`, and `en_us`.
 
-### Version Info Payload `2`: Client Feature Flags 1 (since 0.1.1)
+### Version Info Payload `2`: Client Feature Flags 1
 
     +--------------+----+
     | Reserved (7) | SU |
