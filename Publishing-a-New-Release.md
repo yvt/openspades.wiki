@@ -44,6 +44,8 @@ Open `Resources/PackageInfo.json` in each package and edit it as the following:
 +        "URL": "http://openspades.yvt.jp/api/version.gamejolt.json"
 ```
 
+Add `NotoFonts.pak` to `Resources`.
+
 After doing that, repackage and name them as the following:
 
 - `OpenSpades-x.y.z-Windows-GJ.zip`
