@@ -31,7 +31,7 @@ OpenSpades is distributed through the following channels:
 
 #### 1. GitHub
 
-Make sure to add the "This version is outdated" text to the previous version.
+Make sure to add the "This version is outdated" text to the previous version. This helps users find the latest version if they were directed to the release page via a link pointing to a old version.
 
 #### 2. GameJolt
 
