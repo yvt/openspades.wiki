@@ -22,6 +22,21 @@
 2. Copy `COPYING-*` from the previous release of OpenSpades to the same directory as the built application bundle (`OpenSpades.app`) is located.
 3. Zip `OpenSpades.app` and `COPYING-*` and rename it to `OpenSpades-x.y.z-OSX.zip`.
 
+### Distribution Channels
+
+OpenSpades is distributed through the following channels:
+
+1. [GitHub's "Releases" page](https://github.com/yvt/openspades/releases)
+2. [GameJolt](https://gamejolt.com/games/openspades/46984)
+
+#### 1. GitHub
+
+Make sure to add the "This version is outdated" text to the previous version.
+
+#### 2. GameJolt
+
+TODO
+
 ### After publishing a new release
 
 1. Register a new version to [openspades.yvt.jp/api/version.json](https://github.com/yvt/openspades/blob/gh-pages/api/version.json).
