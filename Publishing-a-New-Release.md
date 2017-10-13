@@ -22,7 +22,7 @@
 2. Copy `COPYING-*` from the previous release of OpenSpades to the same directory as the built application bundle (`OpenSpades.app`) is located.
 3. Zip `OpenSpades.app` and `COPYING-*` and rename it to `OpenSpades-x.y.z-OSX.zip`.
 
-### Distribution Channels
+### Official Distribution Channels
 
 OpenSpades is distributed through the following channels:
 
@@ -35,11 +35,18 @@ Make sure to add the "This version is outdated" text to the previous version. Th
 
 #### 2. GameJolt
 
-TODO
+We use a specialized update channel because the GameJolt client is capable of updating games automatically and therefore we don't want users to see a link to the GitHub releases page.
+
+Open `Resources/PackageInfo.json` in each package and edit it as the following:
+
+```diff
+-        "URL": "http://openspades.yvt.jp/api/version.json"
++        "URL": "http://openspades.yvt.jp/api/version.gamejolt.json"
+```
 
 ### After publishing a new release
 
-1. Register a new version to [openspades.yvt.jp/api/version.json](https://github.com/yvt/openspades/blob/gh-pages/api/version.json).
+1. Register a new version to [`openspades.yvt.jp/api/version.json`](https://github.com/yvt/openspades/blob/gh-pages/api/version.json) and [`openspades.yvt.jp/api/version.gamejolt.json`](https://github.com/yvt/openspades/blob/gh-pages/api/version.gamejolt.json).
 2. Replace version numbers in `Resources/PackageInfo.json`, `XSpades/PackageInfo.json` with `[y, y, y, 0]` and `"pre-y.y.y"` (y.y.y is the next version with the revision number incremented) and create a new git commit with some message. (TODO: what message?)
 3. Update [Trello](https://trello.com/b/3rfpvODj/openspades-roadmap).
 
