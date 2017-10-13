@@ -44,6 +44,11 @@ Open `Resources/PackageInfo.json` in each package and edit it as the following:
 +        "URL": "http://openspades.yvt.jp/api/version.gamejolt.json"
 ```
 
+After doing that, repackage and name them as the following:
+
+- `OpenSpades-x.y.z-Windows-GJ.zip`
+- `OpenSpades-x.y.z-OSX-GJ.zip`
+
 ### After publishing a new release
 
 1. Register a new version to [`openspades.yvt.jp/api/version.json`](https://github.com/yvt/openspades/blob/gh-pages/api/version.json) and [`openspades.yvt.jp/api/version.gamejolt.json`](https://github.com/yvt/openspades/blob/gh-pages/api/version.gamejolt.json).
