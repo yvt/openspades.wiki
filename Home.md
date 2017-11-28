@@ -11,8 +11,9 @@ This wiki contains latest information about 0.1.0+ and some historical informati
 **Note:** If you think something is wrong or missing, you can ask for it to be added in the wiki using our [Issue Tracker](https://github.com/yvt/openspades/issues)
 
 ## External Links
- * ~~[OpenSpades thread](http://buildandshoot.com/viewforum.php?f=57) on Build and Shoot forums~~ **(currently offline)**
+ * [OpenSpades forum](https://www.buildandshoot.com/forums/viewforum.php?f=57) on Build and Shoot forums
  * [OpenSpades Trello Board](https://trello.com/b/3rfpvODj/openspades) - Contains the roadmap and changelogs.
+ * [OpenSpades PPA](https://launchpad.net/~fantoro/+archive/ubuntu/openspades) on Launchpad
 
 ## OpenSpades Manual
  * **[[Getting Started]]** - First time? read this quick intro
