@@ -14,7 +14,7 @@ This page will show you how to build OpenSpades
    * Command-line _(not available yet)_
 
  * GNU/Linux
-   * [Debian, Ubuntu and other debian-derived distros](debian-based-distros)
+   * [Debian, Ubuntu and other debian-derived distros](#debian-based-distros)
    * Generic Linux _(WIP)_
 
  * Mac OS X
