@@ -86,6 +86,6 @@ This page will show you how to build OpenSpades
 
  * Only if you want to install the game from source! Run:
    * Make sure that you're in openspades.mk!
-    * Make sure that `/usr/local/share/games/openspades` doesn't exist, if it already exists then back up your data and run `sudo rm -rf /usr/local/share/games/openspades`.
+    * Make sure that `/usr/local/share/games/openspades` doesn't exist, if it already exists then run `sudo rm -rf /usr/local/share/games/openspades`.
 
 `$ sudo make install`
