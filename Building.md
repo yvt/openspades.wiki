@@ -50,7 +50,9 @@ This page will show you how to build OpenSpades
 **Note:** If you messed up the CMake process, open again the CMake gui, go to `File` and select `Delete cache`.
 
 **Note 2:** Having trouble? Watch [this video](#) (stub))
-# Debian-based distros
+
+# GNU/Linux
+## Debian-based distros
 
  * Open up your terminal of choice.
 
