@@ -14,7 +14,7 @@ This page will show you how to build OpenSpades
    * Command-line _(not available yet)_
 
  * GNU/Linux
-   * Debian, Ubuntu and other debian-derived distros _(WIP)_
+   * [Debian, Ubuntu and other debian-derived distros](debian-based-distros)
    * Generic Linux _(WIP)_
 
  * Mac OS X
@@ -50,4 +50,40 @@ This page will show you how to build OpenSpades
 **Note:** If you messed up the CMake process, open again the CMake gui, go to `File` and select `Delete cache`.
 
 **Note 2:** Having trouble? Watch [this video](#) (stub))
+# Debian-based distros
 
+ * Open up your terminal of choice.
+
+ * Install all the dependencies if you haven't already done that:
+
+`sudo apt-get install pkg-config libglew-dev libcurl3-openssl-dev libsdl2-dev libsdl2-image-dev libalut-dev xdg-utils libfreetype6-dev libopus-dev libopusfile-dev libjpeg-dev libxinerama-dev libxft-dev git cmake`
+
+ * Clone the GitHub repository and `cd` into the repository directory:
+
+`$ git clone https://github.com/yvt/openspades`
+
+`$ cd openspades`
+
+ * Create the build directory and `cd` into that directory:
+
+`$ mkdir openspades.mk`
+
+`$ cd openspades.mk`
+
+ * Build it!
+
+`$ cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo`
+
+`$ make`
+
+ * Copy the `Resources` directory into `bin` (or else the game won't launch):
+   * If you want `make` to install it or you don't plan on distributing ignore this step.
+     * If you do plan on distributing it remember to remove CMake files from `Resources`.
+
+`$ cp ./Resources ./bin/`
+
+ * Only if you want to install the game from source! Run:
+  * Make sure that you're in openspades.mk!
+  * Make sure that `/usr/local/share/games/openspades` doesn't exist, if it already exists then back up your data and run `sudo rm -rf /usr/local/share/games/openspades`.
+
+`$ sudo make install`
