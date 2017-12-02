@@ -13,7 +13,7 @@ It should be like:
 
 `{Modelname}` can be `SMG`, `Rifle`, `Shotgun`, `Grenade` etc.
 
-![Folder structure](https://imgur.com/fvRwJL1)
+![https://i.imgur.com/fvRwJL1.png](Folder Structure)
 ***
 
 ### How to apply
