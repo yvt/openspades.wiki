@@ -4,7 +4,7 @@ This page has answer to commonly asked questions, such as:
 Only `v0.75` and `v0.76`. We also support [extended protocol features](https://github.com/yvt/openspades/wiki/Network-Protocols).
 
 ## I am having trouble, what should I do?
-Read the [[Common Issues] page and check if any of the proposed solutions there solve your problem. If not, read the [[Problem Reporting]] page and open a new issue in our tracker.
+Read the [[Common Issues]] page and check if any of the proposed solutions there solve your problem. If not, read the [[Problem Reporting]] page and open a new issue in our tracker.
 
 ## How do I get the latest development version?
 Read our [[Building]] guide and the README.
