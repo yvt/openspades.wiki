@@ -1,7 +1,5 @@
 ## Applying packaged mods
-OpenSpades supports **pak files**, which consists of `.pak` or `.zip`.
-
-***
+OpenSpades supports **pak files**, which consists of `.pak` or `.zip`. You can insert it _directly_ into the `Resources` folder to apply.
 
 ### How to judge the file if it's a **pak files** or not
 **pak files** have a specific folder structure in it. You can open them with compression programs such as `7-Zip` or `Bandizip` and see if they have such structure.
@@ -15,7 +13,5 @@ It should be like:
 
 ![Image](https://i.imgur.com/fvRwJL1.png)
 
-***
-
-### How to apply
-You can insert it _directly_ into the `Resources` folder to apply.
+## Applying non-packaged mods
+WIP
