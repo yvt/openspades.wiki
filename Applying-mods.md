@@ -23,5 +23,5 @@ Still, most of the OpenSpades mods aren't **pak files**. You can apply it manual
 3. Insert each of the mod files into the correct folder. (ex. `.kv6` into `\Models\SMG\`, `.as` into `\Scripts\Skin\SMG\`)
 
 ### Applying with self-made *.pak
-WIP
+See [Making a custom mod .pak](https://github.com/yvt/openspades/wiki/Making-a-custom-mod-.pak).
  
