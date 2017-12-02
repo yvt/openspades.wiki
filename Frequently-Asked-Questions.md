@@ -23,5 +23,5 @@ These are some ways you can help:
  * Submit useful pull requests if you can
  * Spread the word about OpenSpades
 
-## And what about "Y" or features I didn't know even exists?
+## And what about "Y" or features I didn't know even exist?
 Go to our [wiki homepage](https://github.com/yvt/openspades/wiki) and start exploring the sections :wink:.
