@@ -19,7 +19,7 @@ Still, most of the OpenSpades mods aren't **pak files**. You can apply it manual
 
 ### Applying with custom folder
 1. Make a custom folder in `Resources` directory. (ex. `E:\Downloads\OpenSpades-0.0.42\Resources\CupcakesGunMod`)
-2. Create the same folder structure as you saw in the .pak file as above. (`GFX`, `Models`, `Scripts`, `Sounds` etc)
+2. Create the same folder structure as you saw in the .pak file as above. (`Gfx`, `Models`, `Scripts`, `Sounds` etc)
 3. Insert each of the mod files into the correct folder. (ex. `.kv6` into `\Models\SMG\`, `.as` into `\Scripts\Skin\SMG\`)
 
 ### Applying with self-made *.pak
