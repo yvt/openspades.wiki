@@ -1,6 +1,6 @@
 # Making a custom mod .pak
 Make a folder structure as seen below.
-- `GFX`
+- `Gfx`
 - `Models\Weapons\{WeaponName}`
 - `Scripts\Skin\{WeaponName}`
 - `Sounds\Weapons\{WeaponName}`
