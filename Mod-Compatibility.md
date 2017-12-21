@@ -2,13 +2,13 @@ This page provides a list of mods that have been tested with a newer version of 
 
 Please edit this page if you found a mod that no longer works on a recent version of OpenSpades and believe it has to be supported by [the compatibility package](https://github.com/yvt/openspades/issues/689).
 
-## Rules
+## Conditions
 
 - Mods requiring changes to the source code are not supported. Do not add them here.
 - There must be at least one working OpenSpades version for every mod in this list.
 - Mods which are not properly packaged (that is, installing them requires more complex operation than simply copying `.pak` or `.zip` to the `Resources` folder) are not accepted. (Allowing such mods here would deny the whole purpose of the compatibility package.)
-- Sound mods are currently not accepted. 
-- Non-weapon mods are currently not accepted. 
+- Sound-only mods are currently not accepted.
+- Non-weapon mods are not accepted. Their paths are hard-coded to the program and cannot be changed.
 
 ## List of Mods
 
