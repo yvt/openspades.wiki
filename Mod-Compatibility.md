@@ -1,5 +1,3 @@
-This page provides a list of mods that have been tested with a newer version of OpenSpades than they were originally designed for.
-
 Please edit this page if you found a mod that no longer works on a recent version of OpenSpades and believe it has to be supported by [the compatibility package](https://github.com/yvt/openspades/issues/689).
 
 ## Background
@@ -11,7 +9,7 @@ OpenSpades’ mod system is designed with compatibility in mind. However, there 
 
 Although employing work-arounds is not an especially hard task for proficient users, it would be quite a burden for most end-users to find the solution and carry it out. Therefore, it would be nice if we provide a “compatibility pack” that allows users to use those mods without having to struggle with script files.
 
-## Conditions To Be Supported
+## Conditions To Be Supported By The Compatibility Package
 
 - Mods requiring changes to the source code are not supported. Do not add them here.
 - There must be at least one working OpenSpades version for every mod in this list.
