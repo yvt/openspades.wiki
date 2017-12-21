@@ -1,6 +1,6 @@
 This page provides a list of mods that have been tested with a newer version of OpenSpades than they were originally designed for.
 
-Please edit this page if you found a mod that no longer works on a recent version of OpenSpades, and you believe it was broken due to recent changes and has to be supported by [the compatibility package](https://github.com/yvt/openspades/issues/689).
+Please edit this page if you found a mod that no longer works on a recent version of OpenSpades and believe it has to be supported by [the compatibility package](https://github.com/yvt/openspades/issues/689).
 
 ## Rules
 
