@@ -9,6 +9,7 @@ Some other important topics
  * [[Modding Weapons]]
  * [[Resource Loading Order]]
  * [[Custom Fallback Fonts]]
+ * [[Mod Compatibility]]
  * [[License|Mod License]]
  * [[Troubleshooting|Mod Troubleshooting]]
 
