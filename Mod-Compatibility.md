@@ -24,3 +24,9 @@ Please edit this page if you found a mod that no longer works on a recent versio
 ### v0.0.9
 
 - [[Example: 2D Aim Down Sight]] — no data
+
+### Unsupported
+
+### Uncategorized
+
+- Add here
