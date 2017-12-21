@@ -19,7 +19,7 @@ Please edit this page if you found a mod that no longer works on a recent versio
 
 ### v0.0.10
 
-- [[Example: Reflex Sight]] - **broken** in 0.1.0 (#632)
+- [[Example: Reflex Sight]] - **broken** in 0.1.0 (#632) due to the audio format change
 - [[Example: Reflex Sight 2]] - no data
 - [[Example: Reflex Sight 3]] - no data
 
