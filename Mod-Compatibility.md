@@ -2,7 +2,16 @@ This page provides a list of mods that have been tested with a newer version of 
 
 Please edit this page if you found a mod that no longer works on a recent version of OpenSpades and believe it has to be supported by [the compatibility package](https://github.com/yvt/openspades/issues/689).
 
-## Conditions
+## Background
+
+OpenSpades’ mod system is designed with compatibility in mind. However, there are multiple known instances where weapon mods created for an older version of OpenSpades cease to work properly.  Most of them can be ascribed to the following reasons:
+
+- The mod includes a script file referencing the `.wav` files that no longer exist in the current version of OpenSpades because they were replaced (#491) with `.opus` in a recent version. (e.g., #632)
+- The mod does not include a script file and as a result got broken when the default script file included with OpenSpades was updated.
+
+Although employing work-arounds is not an especially hard task for proficient users, it would be quite a burden for most end-users to find the solution and carry it out. Therefore, it would be nice if we provide a “compatibility pack” that allows users to use those mods without having to struggle with script files.
+
+## Conditions To Be Supported
 
 - Mods requiring changes to the source code are not supported. Do not add them here.
 - There must be at least one working OpenSpades version for every mod in this list.
