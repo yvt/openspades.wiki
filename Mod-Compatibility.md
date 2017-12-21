@@ -7,6 +7,8 @@ Please edit this page if you found a mod that no longer works on a recent versio
 - Mods requiring changes to the source code are not supported. Do not add them here.
 - There must be at least one working OpenSpades version for every mod in this list.
 - Mods which are not properly packaged (that is, installing them requires more complex operation than simply copying `.pak` or `.zip` to the `Resources` folder) are not accepted. (Allowing such mods here would deny the whole purpose of the compatibility package.)
+- Sound mods are currently not accepted. 
+- Non-weapon mods are currently not accepted. 
 
 ## List of Mods
 
