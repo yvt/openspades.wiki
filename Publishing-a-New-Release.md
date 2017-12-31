@@ -1,7 +1,8 @@
 
 1. Replace each version number in `CMakeLists.txt`, `OpenSpades.h`, `Resources/PackageInfo.json`, `XSpades/PackageInfo.json`, and `XSpades/XSpades-Info.plist` with the new one.
    Version numbers in `Resources/PackageInfo.json`, `XSpades/PackageInfo.json` must look like `[x, x, x, 4]` for a stable release.
-2. Create a new git commit with the following commit message: "Bump version to x.y.z" (x.y.z is the version you want to publish)
+2. Create a new git commit with the following commit message: `Bump version to x.y.z` (`x.y.z` is the version you want to publish)
+3. Create a new git tag named `vx.y.z` (`x.y.z` is the version you want to publish)
 
 ### Making a Windows binary package
 
