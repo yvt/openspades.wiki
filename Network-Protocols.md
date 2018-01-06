@@ -128,7 +128,7 @@ Yet to be documented.
 
 Enhanced variant: (since 0.1.1)
 
-*(All known OpenSpades Versions)* The OpenSpades client does not respond to this packet. This is a bug.
+*(All known OpenSpades Versions)* The OpenSpades client does not actually send this packet. This is a bug.
 
     +--------------------+
     |  Magic? 'x' (8)    |
