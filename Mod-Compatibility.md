@@ -22,7 +22,7 @@ Although employing work-arounds is not an especially hard task for proficient us
 ### v0.0.12
 
 - [[Example: 2D Aim Down Sight 2]] — no data
-- [[Example: 2D Aim Down Sight 3]] — no data
+- [[Example: 2D Aim Down Sight 3]] — compatible with 0.1.2 and 0.2.0
 
 ### v0.0.10
 
