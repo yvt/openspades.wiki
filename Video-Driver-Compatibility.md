@@ -11,7 +11,6 @@ All issues listed here were reported by Windows users unless otherwise noted.
 Minor Issues
 ------------
 
-- [**Linux**] HD Graphics 4600 (Haswell) - Artifacts below text ([#605](https://github.com/yvt/openspades/issues/605))
 - [???] Radeon HD 6320 integrated with AMD E-450 APU - Slow GI result uploading ([#34](https://github.com/yvt/openspades/issues/34))
 
 Fixed Issues
@@ -27,3 +26,8 @@ Fixed Issues
     - Some old video drivers don't support `glGetStringi` but OpenSpades still tried to use it, leading to crash.
 - [**Windows, Mac**] Intel HD Graphics 4000 - Graphics Issue with Post Filter "Low" ([#114](https://github.com/yvt/openspades/issues/114)), fixed in [put version here]
     - The alpha channel was messed up
+
+Non-video driver issue
+----------------------
+
+- [**Linux**] HD Graphics 4600 (Haswell) - Artifacts below text ([#605](https://github.com/yvt/openspades/issues/605))
