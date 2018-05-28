@@ -20,4 +20,4 @@ Not supported.
 Starting from 0.0.10:
 
 1. Copy `reflexsight3.pak` into the `Resource` directory.
-2. Have a fun!
+2. Have fun!
