@@ -12,6 +12,7 @@ Minor Issues
 ------------
 
 - [**Linux**] HD Graphics 4600 (Haswell) - Artifacts below text ([#605](https://github.com/yvt/openspades/issues/605))
+- [???] Radeon HD 6320 integrated with AMD E-450 APU - Slow GI result uploading ([#34](https://github.com/yvt/openspades/issues/34))
 
 Fixed Issues
 ------------
