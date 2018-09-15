@@ -3,11 +3,11 @@ Since 0.1.1
 
 OpenSpades 0.1.1 comes with a much improved CPU/GPU time profiler which can be enabled by toggling `r_debugTiming` to `1`. Just like [other config variables](https://github.com/yvt/openspades/wiki/Config-Variables#how-to-update-config-variables), it can be enabled or disabled anytime during gameplay by typing `/r_debugTiming 1` or `/r_debugTiming 0` into the chat window.
 
-Profile output is displayed over the screen like this:
+*Real-time monitoring*: Profile output is displayed over the screen like this:
 
 ![](https://openspadesmedia.yvt.jp/ui-screenshots/0.2.0-pre/RenderingProfiler.jpg)
 
-Writing the profile output to the log file is supported, but it's disabled by default. Set `r_debugTimingOutputLog` to `1` to enable this feature. (**Warning**: The log file gets bloated really fast, so it’s not recommended to enable this for an extended period of time)
+*Logging*: Writing the profile output to the log file is supported, but it's **disabled** by default. Set `r_debugTimingOutputLog` to `1` to enable this feature. (**Warning**: The log file gets bloated really fast, so it’s not recommended to enable this for an extended period of time)
 
 0.0.6-0.1.0
 -----------
