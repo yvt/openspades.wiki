@@ -3,6 +3,10 @@ Since 0.1.1
 
 OpenSpades 0.1.1 comes with a much improved CPU/GPU time profiler which can be enabled by toggling `r_debugTiming` to `1`.
 
+Profile output is displayed over the screen like this:
+
+![](https://openspadesmedia.yvt.jp/ui-screenshots/0.2.0-pre/RenderingProfiler.jpg)
+
 0.0.6-0.1.0
 -----------
 
@@ -52,5 +56,4 @@ Set `r_debugTiming` to `1`. Remember to set it to `0` when you no longer need it
 5. glFinish
 5. Record the current time to C
 6. Output "BLAHBLAH - ${C-A}ms (${B-A}ms w/o glFinish)"
-
 
