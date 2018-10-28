@@ -2,7 +2,7 @@
 
 **Warning:** The game will lag briefly while it saves the image. If you don't know what this is for, don't use it.
 
-Captured image looks like this, and is saved to `HitTestDebugger` inside the [User Resource Directory](https://github.com/yvt/openspades/wiki/Directories#user-resource-directory).
+Captured image looks like this, and is saved to `HitTestDebugger` inside the [User Resource Directory](https://github.com/yvt/openspades/wiki/User-Resource-Directory).
 
 ![20140309-005117-shotgun-0-3hit](https://f.cloud.github.com/assets/5253988/2365746/624d523c-a6db-11e3-972b-cbf8f84db00c.png)
 
