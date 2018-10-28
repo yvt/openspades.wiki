@@ -22,6 +22,7 @@ This is the *(incomplete)* structure of the User Resource Directory, as of 0.1.0
 | `SystemMessages.log`    | Log file from the last instance of OpenSpades | Used for debugging purposes    |
 | `SPConfig.cfg`          | File where OpenSpades stores all settings     | See also: [[Config Variables]] |
 | `favorite_servers.json` | Contains all the user favorite servers        | See also: [[Server Browser]]   |
-| **`NetLogs/`**          | Directory used to store NetLogs               | See also: [[NetLogs]]          |                                              
+| **`NetLogs/`**          | Directory used to store NetLogs               | See also: [[NetLogs]]          | 
+| **`HitTestDebugger/`**  | Output of hit test debugger                   | See also: [[Hit Detection Debugger]] |                                              
 
 **NOTE:** This page is still in a *work-in-progress* state, containing incomplete information.
