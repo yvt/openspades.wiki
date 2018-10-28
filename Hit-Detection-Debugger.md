@@ -9,4 +9,6 @@ Captured image looks like this, and is saved to `[USER RESOURCE DIRECTORY]/HitTe
 Usage
 -------
 
-Enable **Debug Hit Detection** in the Setup window.
+(Since 0.1.?) Set [`cg_debugHitTest`](Config Variables) to `1`. This can be done by typing `/cg_debugHitTest 1` into the chat window.
+
+(Before 0.1.?) Enable **Debug Hit Detection** in the Setup window.
