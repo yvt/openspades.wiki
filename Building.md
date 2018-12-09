@@ -82,7 +82,7 @@ This page will show you how to build OpenSpades
    * If you want `make` to install it or you don't plan on distributing ignore this step.
      * If you do plan on distributing it remember to remove CMake files from `Resources`.
 
-`$ cp ./Resources ./bin/`
+`$ cp -r ./Resources ./bin/`
 
  * Only if you want to install the game from source! Run:
    * Make sure that you're in openspades.mk!
