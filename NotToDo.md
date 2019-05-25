@@ -23,9 +23,9 @@ Protocol Restrictions (.75/.76β Compatible Mode)
 Technical Restrictions
 ----------------------
 
-* Translucent voxel
-  * requires costly order independent transparency or volumetric rendering
-  * use sprite instead
+* Physically-based translucent voxels
+  * Requires costly order independent transparency or volumetric rendering
+  * Alternatives: (a) sprites (b) `ModelRenderParams::ghost`
   * That being said...
     * Possibly could use http://www.iquilezles.org/www/articles/volumesort/volumesort.htm , as the voxels are aligned to a grid, and ordered in a grid.
     * Or any cheap OIT
