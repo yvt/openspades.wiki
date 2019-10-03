@@ -12,6 +12,7 @@ This page lists OpenSpades most common issues.
    * [`libpng12.so.0: undefined symbol: _png_set_longjmp_fn` (Linux)](#libpng12so0-undefined-symbol-_png_set_longjmp_fn)
  * [Performance](#performance):
    * [Drastic reduction in frame-rate while firing SMG](#drastic-reduction-in-frame-rate-while-firing-smg)
+   * [Terrible performance during a few minutes after launch](#terrible-performance-during-a-few-minutes-after-launch)
 
 ## Errors
 ### Unable to open OpenSpades on macOS
@@ -58,3 +59,7 @@ See also: [#252](https://github.com/yvt/openspades/issues/252)
 ### Drastic reduction in frame-rate while firing SMG
  - `/r_cameraBlur 0` or disable Post-Effects → Custom → Camera Blur.
  - Disable "Hit Detection Debugger", which takes screenshot every time you fire a weapon.
+### Terrible performance during a few minutes after launch
+ - Disable [[Global illumination|Global-illumination]]
+ - Known afected GPUs: Intel Graphics 500, ATI Radeon HD 5450, Radeon R7 250x
+ - See also: See also: [#34](https://github.com/yvt/openspades/issues/34)
