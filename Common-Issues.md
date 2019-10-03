@@ -62,4 +62,4 @@ See also: [#252](https://github.com/yvt/openspades/issues/252)
 ### Terrible performance during a few minutes after launch
  - Disable [[Global illumination|Global-illumination]]
  - Known afected GPUs: Intel Graphics 500, ATI Radeon HD 5450, Radeon R7 250x
- - See also: See also: [#34](https://github.com/yvt/openspades/issues/34)
+ - See also: [#34](https://github.com/yvt/openspades/issues/34)
