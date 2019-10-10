@@ -12,6 +12,9 @@ Minor Issues
 ------------
 
 - [???] Radeon HD 6320 integrated with AMD E-450 APU - Slow GI result uploading ([#34](https://github.com/yvt/openspades/issues/34))
+- [???] Radeon HD 5450 - Slow GI result uploading ([#851](https://github.com/yvt/openspades/issues/851))
+- [???] HD Graphics 500 - Slow GI result uploading ([#851](https://github.com/yvt/openspades/issues/851))
+- [???] Radeon R7 250x - Slow GI result uploading ([#742](https://github.com/yvt/openspades/issues/742))
 
 Fixed Issues
 ------------
