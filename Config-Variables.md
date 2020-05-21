@@ -185,6 +185,127 @@ There is a [historical config. variables list](https://sites.google.com/a/yvt.jp
  * s_ysrNumThreads
 
 **Note:** Information below might be outdated, incomplete or incorrect.
+-----
+
+#### `cg_alerts`
+Shows up an alert box below the crosshair when you run out of ammo/grenades or when you try to place a block on a invalid place.
+
+Possible values:
+ * Disabled: `0`
+ * Enabled: `1`
+
+-----
+
+### `cg_blood`
+Enables blood particles when you hit an enemy.
+
+Values:
+ * Disabled: `0`
+ * Enabled: `1`
+
+-----
+
+### `cg_chatBeep`
+Sounds a beep every time someone sends a message.
+
+Values:
+ * Disabled: `0`
+ * Enabled: `1`
+
+-----
+
+### `cg_chatHeight`
+Modifies where the chat box is located.
+
+Values (any number):
+ * Default: `30`
+
+-----
+
+#### `cg_centerMessage`
+Shows up the text `You killed [player]`
+
+Values:
+ * Disabled: `0, 1`
+ * Enabled (Default): `2`
+
+-----
+
+#### `cg_debug[something]`
+Debugging tools
+
+`cg_debugAim` : renders a box around the crosshair, shows the maximum bullet spread area.
+`cg_debugCorpse` : renders a grid in the player body, every square in the grid is one voxel on a .kv6 fiel.
+`cg_debugHitTest` : generates 512x512 screenshots in .tga file. The red cross in the center is the point aimed and the yellow with red square is where the bullet hit. All debugging files are located in `\AppData\Roaming\OpenSpades\Resources\HitTestDebugger`
+
+-----
+
+#### cg_depthOfFieldAmount
+How much depth of field blur will be rendered. **Requires** `r_depthOfField` **be enabled to work.**
+
+Values (any number)
+ * Default: `1`
+-----
+
+#### `cg_ejectBrass`
+Ejects bullet casings.
+
+Values:
+ * Disabled: `0`
+ * Enabled: `1`
+
+-----
+
+#### `cg_environmentalAudio`
+Generates reverb on spacious places.
+
+Values:
+ * Disabled: `0`
+ * Enabled: `1`
+
+-----
+
+#### `cg_fov`
+Changes the field of view (FOV).
+
+Values:
+ * Minimum: `45`
+ * Default: `60`
+ * Maximum: `90`
+
+-----
+
+#### `cg_hideHud`
+Hides the game HUD.
+
+Values:
+ * Disabled: `0`
+ * Enabled: `1`
+
+-----
+
+#### `cg_hitFeedbackSoundGain`
+Changes the volume gain of hit sounds.
+
+Values (any number):
+ * Default: `0.2`
+-----
+
+#### `cg_hitIndicator`
+Render the hit indicator.
+
+Values:
+ * Disabled: `0`
+ * Enabled: `1`
+
+-----
+
+#### `cg_holdAimDownSight`
+If enabled, you must to hold Left Click to keep aiming.
+
+Values:
+ * Disabled: `0`
+ * Enabled: `1`
 
 -----
 
@@ -202,13 +323,6 @@ Possible values:
 Default value is **unknown**.
 
 Related pull request: [#339](https://github.com/yvt/openspades/pull/339)
-
------
-
-#### `cg_centerMessage`
-Currently, it is unknown what exactly it does.
-
-Default value is `2`.
 
 -----
 
