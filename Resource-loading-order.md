@@ -3,8 +3,8 @@ Terminology
 -----------
 
 - **loose files**: files which are not packaged and put directly in a `Resources` directory or one of its subdirectories are called loose files.
-- **pak-ed files**: files packaged into `.pak` are called pak-ed files.
-- **pak files**: packages one or more files. Has the extension `.pak` (or `.zip`, as of 0.0.13).  
+- **packed files**: files packaged into `.pak` are called packed files.
+- **pak files**: packages including one or more packed files. They have the extension `.pak` (or `.zip`, as of 0.0.13).  
 
 Resource Search Order
 ---------------------
