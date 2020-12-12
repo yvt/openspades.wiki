@@ -19,19 +19,28 @@ We didn't choose Euler method to solve the wave equation because of the followin
 Rendering
 ---------
 
-We simulates following properties of the ocean water:
+The OpenGL renderer provides four levels of ocean render quality settings. They are chosen by `r_water` config variable.
+
+### None
+
+In this setting, it doesn't render the ocean in a special way and treats it as if it's a part of the terrain.
+
+### Level 1
+
+This setting simulates the following properties of the ocean water:
 
  * Color (something like fog in an atmosphere)
  * Fresnel Reflection
  * Refraction
 
-Currently only the sky color is considered in simulating reflection. In this case simulating reflection isn't a big deal.
+Currently, only the sky color is considered in simulating reflection.
 
 Refraction is approximated (not physically accurate at all). It only shifts rendered pixels of objects in the water.
 
-TODO: write detail
+### Level 2
 
-Water 2
--------
+This setting simulates reflection using a popular approximate method.
 
-You can enable _Water Renderer 2_ by setting `r_water` to `2`. In this mode reflection is simulated using a popular approximate method.
+### Level 3
+
+This setting is the most advanced setting in OpenSpades, or perhaps in most if not all modern games. It combines the traditional "portal" mirror rendering technique and screen-space raytracing to render physically-accurate reflection and refraction.
