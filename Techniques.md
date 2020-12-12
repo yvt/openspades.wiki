@@ -1,4 +1,4 @@
-Here's a list of techniques used in OpenSpades:
+This page lists the rendering techniques used in OpenSpades.
 
 * [[Ocean Simulation]] - `r_water`
 * [[Soft Sprite]] - `r_softSprite`
