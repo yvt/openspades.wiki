@@ -241,7 +241,7 @@ Debugging tools
 -----
 
 #### cg_depthOfFieldAmount
-How much depth of field blur will be rendered. **Requires** `r_depthOfField` **be enabled to work.**
+Adjusts the intensity of the depth-of-field effect. **Requires** `r_depthOfField` **be enabled to work.**
 
 Values (any number)
  * Default: `1`
@@ -253,6 +253,8 @@ Ejects bullet casings.
 Values:
  * Disabled: `0`
  * Enabled: `1`
+
+Nomenclature: Brass refers to the material often used in a [cartridge case](https://en.wikipedia.org/wiki/Cartridge_(firearms)).
 
 -----
 
@@ -276,7 +278,7 @@ Values:
 -----
 
 #### `cg_hideHud`
-Hides the game HUD.
+Hides the game HUD when enabled.
 
 Values:
  * Disabled: `0`
@@ -285,14 +287,14 @@ Values:
 -----
 
 #### `cg_hitFeedbackSoundGain`
-Changes the volume gain of hit sounds.
+Changes the volume of hit sounds.
 
 Values (any number):
  * Default: `0.2`
 -----
 
 #### `cg_hitIndicator`
-Render the hit indicator.
+Displays the hit indicator when enabled.
 
 Values:
  * Disabled: `0`
@@ -301,11 +303,11 @@ Values:
 -----
 
 #### `cg_holdAimDownSight`
-If enabled, you must to hold Left Click to keep aiming.
+
 
 Values:
- * Disabled: `0`
- * Enabled: `1`
+ * Disabled (each right-mouse-button click toggles ADS): `0`
+ * Enabled (hold the right mouse button to maintain ADS): `1`
 
 -----
 
@@ -329,7 +331,7 @@ Related pull request: [#339](https://github.com/yvt/openspades/pull/339)
 #### `cg_manualFocus` (0.1.0 and later)
 Enables the realistic depth of field mode. Not suitable for the normal gameplay.
 
-The default operation of this mode is autofocus. The focus can be controlled via mouse wheel. Press the mouse wheel to turn it back to autofocus.
+The default operation of this mode is "autofocus". The focal distance can be controlled via mouse wheel. Press the mouse wheel to turn it back to the autofocus mode.
 
 -----
 
