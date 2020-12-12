@@ -1,4 +1,4 @@
-This page lists the map formats used in this project or related projects.
+This page lists the map formats used in this project and related projects.
 
 VXL
 ------
