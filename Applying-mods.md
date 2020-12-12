@@ -14,7 +14,7 @@ It should be like:
 
 ![Image](https://i.imgur.com/fvRwJL1.png)
 
-Please use the `.pak` file extension to clearly indicate the file is a pak file. Otherwise, the users won't be able to tell if it's a pak file or a zip file containing a pak file.
+To pak authors: Please use the `.pak` file extension to clearly indicate the file is a pak file. Otherwise, the users won't be able to tell if it's a pak file or a zip file containing a pak file.
 
 ## Installing non-packaged mods
 Still, most of the OpenSpades mods aren't pak files. There are two ways to apply such mods:
