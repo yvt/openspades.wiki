@@ -1,20 +1,20 @@
+This page lists the map formats used in this project or related projects.
 
 VXL
 ------
 
-Raw dump of VOXLAP's internal structure. Map dimensions are implied to be 512x512x64.
+Raw dump of VOXLAP's internal structure. In this game, the map dimensions are implied to be 512x512x64.
 
-Original VOXLAP Ace of Spades and pyspades use this format.
+The original VOXLAP Ace of Spades and its protocol use this format. This is the only format currently supported by OpenSpades.
 
 ngmap
 ------
 
-Lossy format used by ngspades protocol for faster loading.
+The lossy format used by the now-abandoned *ngspades* protocol for faster loading.
 
-TODO
--------
+Other formats
+-------------
 
-* icemap (or some lossless formats)
-
+* icemap
 
 
