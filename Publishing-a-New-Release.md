@@ -6,20 +6,19 @@
 
 ### Making a Windows binary package
 
-1. Follow the building steps as written in `README.md`. Before building the generated solution, change the build configuration to *RelWithDebugInfo*, and open the property dialog of the project *OpenSpades*, go to *Configuration Properties → General*, and change *Platform Toolset* to *Visual Studio 20xx - Windows XP (v1xx_xp)*. FIXME: changing platform toolset causes compilation to fail, so maybe you shouldn't do it
+1. Follow the building steps in `README.md`. Before building the generated solution, change the build configuration to RelWithDebugInfo.
 2. Create a directory named `OpenSpades-x.y.z-Windows` and copy following files to it.
     * `openspades.exe` and `Resources` from the build directory. `openspades.exe` should be renamed to `OpenSpades.exe`.
-    * All `*.dll` files from `Sources/Externals/lib`.
-    * MSVC runtime DLL(s) (`msvcp140.dll` and `vcruntime140.dll` in case of MSVC 14).
+    * MSVC runtime DLL(s) (`msvcp140.dll` and `vcruntime140.dll` in case of MSVC 16).
     * `COPYING-*`, `YSRSpades.dll`, `pthreadGC2.dll`, `libstdc++-6.dll`, `openal32.dll`, and `libgcc_s_dw2-1.dll` from the previous release of OpenSpades.
-    * The contents of `Nonfree` and `Official Mods` from the non-free pak, to `Resources`.
+    * The contents of `Nonfree` and `Official Mods` from the non-free pak to `Resources`.
 3. Open `Resources/PackageInfo.json` with a text editor and replace `"SourceCode"` with `"Windows"`.
 4. Zip `OpenSpades-x.y.z-Windows` using whatever zip archiver you have. Make sure the root of the created zip archive contains a single directory named `OpenSpades-x.y.z-Windows`, not the contents of it.
 5. Store `openspades.pdb` along with `OpenSpades-x.y.z-Windows.zip`. You'll need it to analyze core dump files sent by users.
 
 ### Making a macOS binary package
 
-1. Follow the building steps as written in `README.md`. Build the project with the *Release* build configuration.
+1. Follow the building steps in `README.md`. Build the project with the *Release* build configuration.
 2. Copy `COPYING-*` from the previous release of OpenSpades to the same directory as the built application bundle (`OpenSpades.app`) is located.
 3. Zip `OpenSpades.app` and `COPYING-*` and rename it to `OpenSpades-x.y.z-OSX.zip`.
 
