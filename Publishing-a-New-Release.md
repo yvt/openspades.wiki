@@ -8,7 +8,7 @@
 
 1. Follow the building steps in `README.md`. Before building the generated solution, change the build configuration to RelWithDebugInfo.
 2. Create a directory named `OpenSpades-x.y.z-Windows` and copy following files to it.
-    * `openspades.exe` and `Resources` from the build directory. `openspades.exe` should be renamed to `OpenSpades.exe`.
+    * `openspades.exe` and `Resources` from the build directory.
     * MSVC runtime DLL(s) (`msvcp140.dll` and `vcruntime140.dll` in case of MSVC 16).
     * `COPYING-*`, `YSRSpades.dll`, `pthreadGC2.dll`, `libstdc++-6.dll`, `openal32.dll`, and `libgcc_s_dw2-1.dll` from the previous release of OpenSpades.
     * The contents of `Nonfree` and `Official Mods` from the non-free pak to `Resources`.
