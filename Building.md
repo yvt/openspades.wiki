@@ -1,4 +1,4 @@
-This page will show you how to build OpenSpades
+This page shows you how to build OpenSpades.
 
 ## Notes
  * If you wish just to download the latest dev snapshot, you can go to the [[Snapshots]] page
