@@ -8,4 +8,4 @@ This page shows you how to build OpenSpades.
 
 ## Building
 
-Please see [`README.md`](https://github.com/yvt/openspades/blob/master/README.md) for the latest build instructions.
+Please see [`READMEX.md`](https://github.com/yvt/openspades/blob/master/README.md) for the latest build instructions.
