@@ -1,6 +1,7 @@
 This page shows you how to build OpenSpades.
 
 ## Notes
+ * Working since 24/08/2023
  * Examples will assume C:\Users\luisa\Desktop\openspades/ is the working directory
  * If you wish just to download the latest dev snapshot, you can go to the [[Snapshots]] page
  * Compiling OpenSpades can take quite some time depending on you computer settings
