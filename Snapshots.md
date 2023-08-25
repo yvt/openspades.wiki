@@ -1,2 +1,2 @@
 ## Latest dev snapshot
-[OpenSpades 0.1.5 MediaFire](https://www.mediafire.com/file/qsqregvfwekyntu/OpenSpades.zip/file)
+[OpenSpades 0.1.5 MediaFire](https://www.mediafire.com/file/qsqregvfwekyntu/OpenSpades.zip/file), The source code has not been modified in any way, the download is completely original.
