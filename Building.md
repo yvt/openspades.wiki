@@ -43,4 +43,4 @@ cmake .. -A Win32 -DCMAKE_BUILD_TYPE=RelWithDebInfo --toolchain C:\users\luisa\d
 cmake --build C:\users\luisa\desktop/openspades/openspades.mk --config RelWithDebInfo --parallel 2
 ```
  * The build will generate the files to C:\Users\luisa\Desktop/openspades/openspades.mk/bin/RelWithDebInfo/, You will need to copy the [assets](https://github.com/yvt/openspades/files/12435222/assets.zip) to the folder, then you are done.
- * This is only an update for compiling for windows, you may want to see README.md instructions if you want to compile for another OS
+ * This is only an update for compiling for windows, you may want to see [`README.md`](https://github.com/yvt/openspades/README.md) instructions if you want to compile for another OS
