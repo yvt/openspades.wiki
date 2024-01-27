@@ -44,3 +44,4 @@ cmake --build C:\users\luisa\desktop/openspades/openspades.mk --config RelWithDe
 ```
  * The build will generate the files to C:\Users\luisa\Desktop/openspades/openspades.mk/bin/RelWithDebInfo/, You will need to copy the [assets](https://github.com/yvt/openspades/files/12435222/assets.zip) to the folder, then you are done.
  * This is only an update for compiling for the shown OS, you may want to see [`README.md`](https://github.com/yvt/openspades/blob/master/README.md) instructions if you want to compile for another OS
+ * Posdata 26/01/2024, if VCPKG Fails to download with error 1, try to cd to vcpkg then run  "git pull origin master", "./vcpkg update", cd.. and re-bootstrap.
